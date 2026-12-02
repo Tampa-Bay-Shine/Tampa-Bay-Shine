@@ -1319,3 +1319,69 @@
 
 #tbs-services-funnel-v1 #pick-your-clean{scroll-margin-top:78px}
 @media(max-width:760px){#tbs-services-funnel-v1 #pick-your-clean{scroll-margin-top:62px}}
+
+/* TBS_SERVICES_COMPACT_HERO_20261202 */
+/* Scope every adjustment to the Services landing page only. */
+#tbs-services-funnel-v1 .f-hero-inner {
+  padding:32px 0 34px;
+  gap:28px;
+}
+#tbs-services-funnel-v1 .f-hero h1 {
+  font-size:clamp(2rem,3.6vw,2.85rem);
+  line-height:1.10;
+  letter-spacing:-.025em;
+  max-width:650px;
+}
+#tbs-services-funnel-v1 .f-hero .f-kicker {margin-bottom:8px;}
+#tbs-services-funnel-v1 .f-hero p {
+  font-size:.96rem;
+  line-height:1.52;
+  margin:10px 0 0;
+  max-width:670px;
+}
+#tbs-services-funnel-v1 .f-hero-actions {margin-top:17px;}
+#tbs-services-funnel-v1 .f-hero-media {
+  height:270px;
+  min-height:0;
+  align-self:center;
+}
+#tbs-services-funnel-v1 .f-hero-media img {
+  height:100%;
+  min-height:0;
+  object-fit:cover;
+}
+/* Overrides the older hero-balance rule on desktop. */
+@media(min-width:921px) {
+  #tbs-services-funnel-v1 .f-hero-inner {
+    grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);
+    gap:30px;
+    align-items:center;
+  }
+  #tbs-services-funnel-v1 .f-hero-media {
+    height:270px;
+    min-height:0;
+    align-self:center;
+  }
+  #tbs-services-funnel-v1 .f-hero-media img {min-height:0;}
+}
+@media(max-width:920px) {
+  #tbs-services-funnel-v1 .f-hero-inner {
+    grid-template-columns:1fr;
+    gap:20px;
+    padding:30px 0;
+  }
+  #tbs-services-funnel-v1 .f-hero-media {
+    height:230px;
+    min-height:0;
+  }
+}
+@media(max-width:620px) {
+  #tbs-services-funnel-v1 .f-hero-inner {padding:25px 0 28px;gap:18px;}
+  #tbs-services-funnel-v1 .f-hero h1 {font-size:clamp(1.9rem,8vw,2.25rem);}
+  #tbs-services-funnel-v1 .f-hero p {font-size:.9rem;line-height:1.5;margin-top:9px;}
+  #tbs-services-funnel-v1 .f-hero-actions {margin-top:15px;}
+  #tbs-services-funnel-v1 .f-hero-media {height:195px;}
+  #tbs-services-funnel-v1 .f-hero-media-copy {left:16px;right:16px;bottom:12px;}
+  #tbs-services-funnel-v1 .f-hero-media-copy strong {font-size:1.05rem;}
+}
+/* /TBS_SERVICES_COMPACT_HERO_20261202 */
