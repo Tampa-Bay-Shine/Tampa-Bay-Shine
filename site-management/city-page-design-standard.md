@@ -65,3 +65,12 @@ This is a reusable **design and information-architecture standard**, not a promi
 - Preserve real comparison tables and current FAQPage JSON-LD; no structured-data ItemLists for removed old sections. Ensure WebPage.hasPart lists only surviving sections.
 - Future city edits: test unique IDs, one H1, FAQ question alignment, 320px mobile table scrolling, all booking links, canonical, and validation scripts.
 - No ZIP extraction required for this content-only update; image assets already exist in production.
+
+
+## Final small refinements — December 2, 2026
+- The seven-section city layout remains the reference; keep every city's real neighborhoods, FAQ answers, local access details, canonical and service URLs distinct.
+- In the **final** `#final-cta`, the `/book/` button label should read **See My Price & Book** (the hero uses the same wording). Do not change booking URLs or rename structured-data actions solely for this copy change.
+- Where an optional `data-tbs-deep-move-link="1"` heavy-buildup notice exists, keep it in `#comparison` after the service comparison, not beneath the final CTA. Retain its established deep move-in/out URL and actual disclosure.
+- Contextual local guides or resource links that previously followed the final CTA should appear **before** `#final-cta`, never after it. Preserve the distinct links; do not add duplicate city-specific text.
+- Shared typography for city supporting links and comparison notes is managed in `assets/css/residential-city-visual.css`. Ensure readable supporting links on desktop/mobile and maintain yellow CTA contrast.
+- Regression check: every city has one canonical H1, visible FAQs match FAQPage JSON-LD, `#final-cta` follows optional supporting sections and booking URLs are unchanged.
