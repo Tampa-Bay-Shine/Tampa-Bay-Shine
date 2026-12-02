@@ -50,3 +50,9 @@ This is a reusable **design and information-architecture standard**, not a promi
 - Reuse the optimized photo assets `/assets/images/residential-city-house-cleaning/tbs-city-house-cleaning-hero-{480,768,1280}.webp` with responsive `srcset`, 1280x713 intrinsic ratio, descriptive generic alt; photograph is illustrative and **must not be represented as an actual customer job**.
 - Per-city H1 and introduction must be local and unique. Keep existing canonical, breadcrumbs, schema areaServed, pricing/disclosures, visible FAQs and their JSON-LD; update primaryImage schema URL/dimensions when changing hero media.
 - These eight cities share this visual hero: South Tampa, Downtown Tampa, Brandon, Riverview, Wesley Chapel, Apollo Beach, Ruskin, Sun City Center. Other city/content sections can be migrated to the seven-section standard individually after visual review.
+
+
+### Wesley Chapel compatibility guard (December 2, 2026)
+- Wesley Chapel historically used a single `.wrap` around the entire main content. The shared split hero **must be placed before** that content wrapper (the wrapper reopens immediately before `#service`), as on Apollo Beach and other city pages. This prevents a boxed, overly narrow navy hero.
+- Older Wesley Chapel page CSS contains `#house-cleaning-wesley-chapel p` and `li` rules, which take precedence over the generic shared hero color selectors. Scoped fixes in `assets/css/pages/house-cleaning-wesley-chapel-fl.css` enforce a yellow eyebrow and white paragraph/benefits text; do not change the site's body-copy defaults.
+- Future city-page installations should verify **computed contrast and container width** at desktop/mobile sizes, not simply the presence of the shared stylesheet or markup. The hero must be edge-to-edge like Apollo Beach, not nested inside a max-width `.wrap`.

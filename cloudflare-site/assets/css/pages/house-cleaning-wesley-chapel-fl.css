@@ -182,3 +182,30 @@
           #house-cleaning-wesley-chapel .hero-copy .btn.ghost{background:#fff;color:var(--royal);border-color:var(--royal)}
           #house-cleaning-wesley-chapel .btn{width:100%}
         }
+
+
+/* TBS_WESLEY_SHARED_CITY_HERO_CONSISTENCY_20261202
+   Specificity guard for Wesley Chapel's older page-level typography.
+   The full-width shared split hero is OUTSIDE the body .wrap container.
+   Keep this scoped: do not modify other residential city pages. */
+#house-cleaning-wesley-chapel .tbs-city-split-hero {
+  width:100%;max-width:none;margin:0;border:0;border-radius:0;box-shadow:none;
+  background:#0c0a64;color:#fff;
+}
+#house-cleaning-wesley-chapel .tbs-city-split-hero .tbs-city-eyebrow {
+  color:#f4c613 !important;
+}
+#house-cleaning-wesley-chapel .tbs-city-split-hero .tbs-city-hero-description,
+#house-cleaning-wesley-chapel .tbs-city-split-hero .tbs-city-hero-benefits li {
+  color:#fff !important;
+}
+#house-cleaning-wesley-chapel .tbs-city-split-hero h1#hero-title {
+  color:#fff !important;
+}
+#house-cleaning-wesley-chapel .tbs-city-split-hero .tbs-city-hero-primary {
+  color:#0b0757 !important;
+}
+#house-cleaning-wesley-chapel .tbs-city-split-hero .tbs-city-hero-secondary {
+  color:#0f0889 !important;
+}
+/* /TBS_WESLEY_SHARED_CITY_HERO_CONSISTENCY_20261202 */
