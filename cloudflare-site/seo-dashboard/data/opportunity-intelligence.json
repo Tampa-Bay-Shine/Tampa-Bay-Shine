@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T03:21:50.579874+00:00",
+  "generated_at": "2026-12-02T11:27:43.495972+00:00",
   "period": {
-    "start": "2026-11-01",
-    "end": "2026-11-28",
+    "start": "2026-11-02",
+    "end": "2026-11-29",
     "days": 28
   },
   "counts": {
-    "total": 40,
-    "high": 26,
-    "medium": 14,
-    "low": 0
+    "total": 39,
+    "high": 27,
+    "medium": 11,
+    "low": 1
   },
   "methodology": {
     "purpose": "Evidence-based weekly SEO/AEO opportunity queue using existing dashboard datasets.",
@@ -46,8 +46,8 @@
       "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
@@ -58,7 +58,7 @@
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
         "observed_days": 27,
         "impressions": 51.0,
@@ -75,10 +75,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -101,8 +101,8 @@
       "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
@@ -113,7 +113,7 @@
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
         "observed_days": 6,
         "impressions": 35.0,
@@ -130,16 +130,71 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
       "recommended_action": "Inspect the ranking page for exact intent coverage, title/snippet alignment, service proof, and relevant internal links. Strengthen the existing page before creating another URL for the same intent.",
       "measurement": {
         "30_days": "Recheck impressions, clicks, CTR, and average position for gym and fitness cleaning services. Confirm that Google is still selecting the intended landing page.",
+        "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
+        "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
+      },
+      "seo_events": []
+    },
+    {
+      "id": "opp-c405d2d6bf6dfcd6",
+      "type": "commercial_striking_distance",
+      "priority": "high",
+      "confidence": "high",
+      "subject": "hoa clubhouse cleaning services",
+      "query": "hoa clubhouse cleaning services",
+      "page": null,
+      "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
+      "evidence": {
+        "gsc_period": {
+          "start": "2026-11-02",
+          "end": "2026-11-29",
+          "days": 28
+        },
+        "clicks": 0.0,
+        "impressions": 46.0,
+        "ctr_percent": 0.0,
+        "position": 4.72,
+        "position_change": 14.8
+      },
+      "post_change_evidence": {
+        "boundary": "2026-10-05",
+        "history_end": "2026-11-29",
+        "status": "post_boundary_evidence_available",
+        "observed_days": 41,
+        "impressions": 81.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "position": 11.11
+      },
+      "decision_status": "actionable",
+      "business_priority": {
+        "status": "active",
+        "matched_term": null,
+        "reason": null
+      },
+      "conversion_context": {
+        "scope": "organic_sitewide",
+        "path": null,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
+        "confirmed_bookings": 0.0,
+        "booking_start_rate": 12.03,
+        "confirmed_booking_rate": 0.0,
+        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
+      },
+      "recommended_action": "Inspect the ranking page for exact intent coverage, title/snippet alignment, service proof, and relevant internal links. Strengthen the existing page before creating another URL for the same intent.",
+      "measurement": {
+        "30_days": "Recheck impressions, clicks, CTR, and average position for hoa clubhouse cleaning services. Confirm that Google is still selecting the intended landing page.",
         "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
         "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
       },
@@ -156,19 +211,19 @@
       "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 147.0,
+        "impressions": 146.0,
         "ctr_percent": 0.0,
-        "position": 12.15,
-        "position_change": -3.14
+        "position": 12.05,
+        "position_change": -2.96
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
         "observed_days": 18,
         "impressions": 333.0,
@@ -185,10 +240,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -211,25 +266,25 @@
       "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
         "impressions": 30.0,
         "ctr_percent": 0.0,
-        "position": 9.53,
-        "position_change": -1.17
+        "position": 9.57,
+        "position_change": -1.59
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 54,
-        "impressions": 69.0,
+        "observed_days": 55,
+        "impressions": 70.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 8.68
+        "position": 8.66
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -240,10 +295,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -266,25 +321,25 @@
       "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
         "impressions": 40.0,
         "ctr_percent": 0.0,
-        "position": 9.65,
-        "position_change": -0.22
+        "position": 10.1,
+        "position_change": -0.69
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 55,
-        "impressions": 83.0,
+        "observed_days": 56,
+        "impressions": 84.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 9.55
+        "position": 9.74
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -295,10 +350,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -321,18 +376,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Striking distance.",
       "evidence": {
         "category": "Striking distance",
-        "gsc_evidence": "Position 14.24; 72 impressions; impressions +44; position improvement +11.65.",
+        "gsc_evidence": "Position 14.60; 77 impressions; impressions +44; position improvement +10.25.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 23,
-        "impressions": 100.0,
+        "observed_days": 24,
+        "impressions": 110.0,
         "clicks": 1.0,
-        "ctr_percent": 1.0,
-        "position": 17.5
+        "ctr_percent": 0.91,
+        "position": 17.67
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -369,18 +424,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Striking distance.",
       "evidence": {
         "category": "Striking distance",
-        "gsc_evidence": "Position 15.20; 45 impressions; impressions +6; position improvement +5.72.",
+        "gsc_evidence": "Position 15.40; 47 impressions; impressions +10; position improvement +4.60.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 37,
-        "impressions": 82.0,
+        "observed_days": 38,
+        "impressions": 84.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 17.37
+        "position": 17.43
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -417,18 +472,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Striking distance.",
       "evidence": {
         "category": "Striking distance",
-        "gsc_evidence": "Position 12.34; 47 impressions; impressions +8; position improvement +1.17.",
+        "gsc_evidence": "Position 12.31; 48 impressions; impressions +10; position improvement +0.80.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 49,
-        "impressions": 85.0,
+        "observed_days": 50,
+        "impressions": 86.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 12.68
+        "position": 12.66
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -439,10 +494,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": "/house-cleaning-wesley-chapel-fl",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -478,10 +533,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": "/blog/airbnb-turnover-cleaning-tampa-bay-guide",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -504,7 +559,7 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Page visibility decline.",
       "evidence": {
         "category": "Page visibility decline",
-        "gsc_evidence": "Page impressions fell from 212 to 135 (-77, 36% decline).",
+        "gsc_evidence": "Page impressions fell from 215 to 136 (-79, 37% decline).",
         "data_level": "high"
       },
       "post_change_evidence": null,
@@ -515,14 +570,14 @@
         "reason": null
       },
       "conversion_context": {
-        "scope": "landing_page",
+        "scope": "organic_sitewide",
         "path": "/house-cleaning-apollo-beach",
-        "sessions": 1.0,
-        "booking_starts": 0.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 0.0,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
-        "note": "GA4 Organic Search landing-page evidence for the ranking URL. Event counts are not unique-user probabilities."
+        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
       "recommended_action": "Review the queries that previously generated visibility for this URL. Check indexing, canonical status, internal links, recent content changes, and competing pages before rewriting it.",
       "measurement": {
@@ -556,10 +611,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": "/house-cleaning-downtown-tampa",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -582,7 +637,7 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Page visibility decline.",
       "evidence": {
         "category": "Page visibility decline",
-        "gsc_evidence": "Page impressions fell from 200 to 122 (-78, 39% decline).",
+        "gsc_evidence": "Page impressions fell from 198 to 123 (-75, 38% decline).",
         "data_level": "high"
       },
       "post_change_evidence": null,
@@ -595,10 +650,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": "/house-cleaning-south-tampa-fl",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -621,18 +676,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Striking distance.",
       "evidence": {
         "category": "Striking distance",
-        "gsc_evidence": "Position 14.32; 34 impressions; impressions +13; position improvement +7.92.",
+        "gsc_evidence": "Position 14.57; 35 impressions; impressions +15; position improvement +4.88.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 15,
-        "impressions": 25.0,
+        "observed_days": 16,
+        "impressions": 27.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 14.12
+        "position": 14.44
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -643,10 +698,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": "/house-cleaning-brandon-fl",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -669,18 +724,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Striking distance.",
       "evidence": {
         "category": "Striking distance",
-        "gsc_evidence": "Position 10.72; 80 impressions; impressions +49; position improvement +10.31.",
+        "gsc_evidence": "Position 10.87; 82 impressions; impressions +50; position improvement +9.22.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 50,
-        "impressions": 110.0,
+        "observed_days": 51,
+        "impressions": 114.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 13.48
+        "position": 13.46
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -691,10 +746,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": "/move-out-cleaning-wesley-chapel",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -717,18 +772,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Striking distance.",
       "evidence": {
         "category": "Striking distance",
-        "gsc_evidence": "Position 16.35; 49 impressions; impressions +15; position improvement +1.68.",
+        "gsc_evidence": "Position 16.12; 49 impressions; impressions +13; position improvement +1.82.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 38,
-        "impressions": 74.0,
+        "observed_days": 39,
+        "impressions": 76.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 16.12
+        "position": 15.99
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -739,10 +794,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": "/move-out-cleaning-wesley-chapel",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -770,7 +825,7 @@
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
         "observed_days": 32,
         "impressions": 52.0,
@@ -787,10 +842,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": "/bathroom-cleaning-services",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -813,18 +868,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Striking distance.",
       "evidence": {
         "category": "Striking distance",
-        "gsc_evidence": "Position 12.25; 64 impressions; impressions +32; position improvement +4.16.",
+        "gsc_evidence": "Position 12.83; 63 impressions; impressions +30; position improvement +3.14.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 39,
-        "impressions": 93.0,
+        "observed_days": 40,
+        "impressions": 96.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 14.01
+        "position": 13.91
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -835,10 +890,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": "/airbnb-cleaning-tampa",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -861,22 +916,22 @@
       "why_flagged": "Broad Local cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 56.0,
+        "impressions": 55.0,
         "ctr_percent": 0.0,
-        "position": 12.39,
-        "position_change": -0.25
+        "position": 12.56,
+        "position_change": -0.6
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 55,
-        "impressions": 129.0,
+        "observed_days": 56,
+        "impressions": 131.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "position": 12.21
@@ -890,10 +945,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -916,25 +971,25 @@
       "why_flagged": "Broad Local cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 35.0,
+        "impressions": 36.0,
         "ctr_percent": 0.0,
-        "position": 9.49,
-        "position_change": 1.14
+        "position": 9.36,
+        "position_change": 1.26
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 37,
-        "impressions": 81.0,
+        "observed_days": 38,
+        "impressions": 82.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 9.0
+        "position": 8.95
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -945,10 +1000,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -971,8 +1026,8 @@
       "why_flagged": "Broad Local cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
@@ -983,7 +1038,7 @@
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
         "observed_days": 6,
         "impressions": 44.0,
@@ -1000,10 +1055,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -1026,19 +1081,19 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 29.0,
+        "impressions": 25.0,
         "ctr_percent": 0.0,
-        "position": 5.93,
-        "position_change": 2.27
+        "position": 6.2,
+        "position_change": 1.62
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
         "observed_days": 11,
         "impressions": 36.0,
@@ -1055,10 +1110,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -1081,25 +1136,25 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 31.0,
+        "impressions": 32.0,
         "ctr_percent": 0.0,
-        "position": 11.42,
-        "position_change": -2.92
+        "position": 11.56,
+        "position_change": -3.62
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 27,
-        "impressions": 46.0,
+        "observed_days": 28,
+        "impressions": 50.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 10.61
+        "position": 10.26
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1110,10 +1165,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -1136,25 +1191,25 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
         "impressions": 41.0,
         "ctr_percent": 0.0,
-        "position": 12.2,
-        "position_change": 2.37
+        "position": 12.24,
+        "position_change": 2.01
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 55,
-        "impressions": 99.0,
+        "observed_days": 56,
+        "impressions": 100.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 13.46
+        "position": 13.43
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1165,10 +1220,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -1191,22 +1246,22 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 41.0,
+        "impressions": 43.0,
         "ctr_percent": 0.0,
-        "position": 11.88,
-        "position_change": 2.78
+        "position": 12.02,
+        "position_change": 2.37
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 53,
-        "impressions": 96.0,
+        "observed_days": 54,
+        "impressions": 99.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "position": 13.36
@@ -1220,10 +1275,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -1246,25 +1301,25 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
         "impressions": 59.0,
         "ctr_percent": 0.0,
-        "position": 14.0,
+        "position": 13.81,
         "position_change": 0.39
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 55,
-        "impressions": 144.0,
+        "observed_days": 56,
+        "impressions": 147.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 14.11
+        "position": 14.05
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1275,10 +1330,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -1301,25 +1356,25 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 43.0,
+        "impressions": 42.0,
         "ctr_percent": 0.0,
-        "position": 14.49,
-        "position_change": 2.75
+        "position": 14.52,
+        "position_change": 2.4
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 52,
-        "impressions": 105.0,
+        "observed_days": 53,
+        "impressions": 106.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 16.02
+        "position": 15.97
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1330,10 +1385,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -1356,25 +1411,25 @@
       "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 66.0,
+        "impressions": 68.0,
         "ctr_percent": 0.0,
-        "position": 19.52,
-        "position_change": -4.46
+        "position": 19.91,
+        "position_change": -5.46
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 45,
-        "impressions": 118.0,
+        "observed_days": 46,
+        "impressions": 121.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 17.29
+        "position": 17.52
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1385,10 +1440,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -1411,25 +1466,25 @@
       "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 94.0,
+        "impressions": 95.0,
         "ctr_percent": 0.0,
-        "position": 19.07,
-        "position_change": 2.45
+        "position": 19.38,
+        "position_change": 1.96
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 49,
-        "impressions": 200.0,
+        "observed_days": 50,
+        "impressions": 202.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 20.35
+        "position": 20.42
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1440,10 +1495,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -1456,28 +1511,28 @@
       "seo_events": []
     },
     {
-      "id": "opp-cd3e25dccb14550b",
+      "id": "opp-491afdd11fec5393",
       "type": "gsc_action",
       "priority": "medium",
       "confidence": "high",
-      "subject": "cleaning services wesley chapel",
-      "query": "cleaning services wesley chapel",
-      "page": "https://tampabayshine.com/house-cleaning-wesley-chapel-fl",
+      "subject": "cleaning services",
+      "query": "cleaning services",
+      "page": "https://tampabayshine.com/house-cleaning-ruskin-fl",
       "why_flagged": "The existing deterministic GSC Action Center classified this as Visibility decline.",
       "evidence": {
         "category": "Visibility decline",
-        "gsc_evidence": "Impressions fell from 44 to 29 (-15, 34% decline); position change -17.45. Current landing page: https://tampabayshine.com/house-cleaning-wesley-chapel-fl.",
+        "gsc_evidence": "Impressions fell from 57 to 39 (-18, 32% decline); position change -1.70. Current landing page: https://tampabayshine.com/house-cleaning-ruskin-fl.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 37,
-        "impressions": 69.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "position": 21.67
+        "observed_days": 53,
+        "impressions": 96.0,
+        "clicks": 1.0,
+        "ctr_percent": 1.04,
+        "position": 15.02
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1486,66 +1541,18 @@
         "reason": null
       },
       "conversion_context": {
-        "scope": "organic_sitewide",
-        "path": "/house-cleaning-wesley-chapel-fl",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "scope": "landing_page",
+        "path": "/house-cleaning-ruskin-fl",
+        "sessions": 1.0,
+        "booking_starts": 1.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 100.0,
         "confirmed_booking_rate": 0.0,
-        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
+        "note": "GA4 Organic Search landing-page evidence for the ranking URL. Event counts are not unique-user probabilities."
       },
       "recommended_action": "Inspect the query and landing-page history before changing content. Determine whether the loss reflects ranking decline, reduced search demand, indexing/canonical changes, or Google selecting a different URL.",
       "measurement": {
-        "30_days": "Recheck impressions, clicks, CTR, and average position for cleaning services wesley chapel. Confirm that Google is still selecting the intended landing page.",
-        "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
-        "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
-      },
-      "seo_events": []
-    },
-    {
-      "id": "opp-1f4e195958b55b29",
-      "type": "gsc_action",
-      "priority": "medium",
-      "confidence": "high",
-      "subject": "commercial cleaning riverview fl",
-      "query": "commercial cleaning riverview fl",
-      "page": "https://tampabayshine.com/office-cleaning-riverview",
-      "why_flagged": "The existing deterministic GSC Action Center classified this as Visibility decline.",
-      "evidence": {
-        "category": "Visibility decline",
-        "gsc_evidence": "Impressions fell from 68 to 44 (-24, 35% decline); position change +7.33. Current landing page: https://tampabayshine.com/office-cleaning-riverview.",
-        "data_level": "high"
-      },
-      "post_change_evidence": {
-        "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
-        "status": "post_boundary_evidence_available",
-        "observed_days": 24,
-        "impressions": 108.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "position": 38.85
-      },
-      "decision_status": "actionable",
-      "business_priority": {
-        "status": "active",
-        "matched_term": null,
-        "reason": null
-      },
-      "conversion_context": {
-        "scope": "organic_sitewide",
-        "path": "/office-cleaning-riverview",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
-        "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
-        "confirmed_booking_rate": 0.0,
-        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
-      },
-      "recommended_action": "Inspect the query and landing-page history before changing content. Determine whether the loss reflects ranking decline, reduced search demand, indexing/canonical changes, or Google selecting a different URL.",
-      "measurement": {
-        "30_days": "Recheck impressions, clicks, CTR, and average position for commercial cleaning riverview fl. Confirm that Google is still selecting the intended landing page.",
+        "30_days": "Recheck impressions, clicks, CTR, and average position for cleaning services. Confirm that Google is still selecting the intended landing page.",
         "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
         "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
       },
@@ -1562,18 +1569,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Emerging opportunity.",
       "evidence": {
         "category": "Emerging opportunity",
-        "gsc_evidence": "Position 39.75; 36 impressions; impressions +17.",
+        "gsc_evidence": "Position 40.00; 37 impressions; impressions +19.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 36,
-        "impressions": 54.0,
+        "observed_days": 37,
+        "impressions": 55.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 41.46
+        "position": 41.6
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1584,64 +1591,16 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": "/house-cleaning-south-tampa-fl",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
       "recommended_action": "Confirm that the best existing service or location page targets this search intent. Strengthen relevant supporting content and internal links. Create a new page only if the search intent is materially different from existing coverage.",
       "measurement": {
         "30_days": "Recheck impressions, clicks, CTR, and average position for deep cleaning services south tampa fl. Confirm that Google is still selecting the intended landing page.",
-        "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
-        "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
-      },
-      "seo_events": []
-    },
-    {
-      "id": "opp-74bd3297b383ffc3",
-      "type": "gsc_action",
-      "priority": "medium",
-      "confidence": "high",
-      "subject": "home cleaning services south tampa fl",
-      "query": "home cleaning services south tampa fl",
-      "page": "https://tampabayshine.com/house-cleaning-south-tampa-fl",
-      "why_flagged": "The existing deterministic GSC Action Center classified this as Emerging opportunity.",
-      "evidence": {
-        "category": "Emerging opportunity",
-        "gsc_evidence": "Position 41.42; 40 impressions; impressions +16.",
-        "data_level": "high"
-      },
-      "post_change_evidence": {
-        "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
-        "status": "post_boundary_evidence_available",
-        "observed_days": 45,
-        "impressions": 64.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "position": 41.77
-      },
-      "decision_status": "actionable",
-      "business_priority": {
-        "status": "active",
-        "matched_term": null,
-        "reason": null
-      },
-      "conversion_context": {
-        "scope": "organic_sitewide",
-        "path": "/house-cleaning-south-tampa-fl",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
-        "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
-        "confirmed_booking_rate": 0.0,
-        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
-      },
-      "recommended_action": "Confirm that the best existing service or location page targets this search intent. Strengthen relevant supporting content and internal links. Create a new page only if the search intent is materially different from existing coverage.",
-      "measurement": {
-        "30_days": "Recheck impressions, clicks, CTR, and average position for home cleaning services south tampa fl. Confirm that Google is still selecting the intended landing page.",
         "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
         "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
       },
@@ -1669,14 +1628,14 @@
         "reason": null
       },
       "conversion_context": {
-        "scope": "landing_page",
+        "scope": "organic_sitewide",
         "path": "/coupons",
-        "sessions": 1.0,
-        "booking_starts": 0.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 0.0,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
-        "note": "GA4 Organic Search landing-page evidence for the ranking URL. Event counts are not unique-user probabilities."
+        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
       "recommended_action": "Review the queries that previously generated visibility for this URL. Check indexing, canonical status, internal links, recent content changes, and competing pages before rewriting it.",
       "measurement": {
@@ -1697,18 +1656,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Emerging opportunity.",
       "evidence": {
         "category": "Emerging opportunity",
-        "gsc_evidence": "Position 37.09; 111 impressions; impressions +41.",
+        "gsc_evidence": "Position 37.74; 108 impressions; impressions +32.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 54,
-        "impressions": 181.0,
+        "observed_days": 55,
+        "impressions": 184.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 41.33
+        "position": 41.44
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1717,73 +1676,18 @@
         "reason": null
       },
       "conversion_context": {
-        "scope": "organic_sitewide",
+        "scope": "landing_page",
         "path": "/move-out-cleaning-tampa",
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 1.0,
+        "booking_starts": 1.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 100.0,
         "confirmed_booking_rate": 0.0,
-        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
+        "note": "GA4 Organic Search landing-page evidence for the ranking URL. Event counts are not unique-user probabilities."
       },
       "recommended_action": "Confirm that the best existing service or location page targets this search intent. Strengthen relevant supporting content and internal links. Create a new page only if the search intent is materially different from existing coverage.",
       "measurement": {
         "30_days": "Recheck impressions, clicks, CTR, and average position for move out cleaning tampa. Confirm that Google is still selecting the intended landing page.",
-        "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
-        "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
-      },
-      "seo_events": []
-    },
-    {
-      "id": "opp-cb41c651d80674ed",
-      "type": "local_striking_distance",
-      "priority": "medium",
-      "confidence": "high",
-      "subject": "cleaning services",
-      "query": "cleaning services",
-      "page": null,
-      "why_flagged": "Broad Local cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
-      "evidence": {
-        "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
-          "days": 28
-        },
-        "clicks": 0.0,
-        "impressions": 39.0,
-        "ctr_percent": 0.0,
-        "position": 15.92,
-        "position_change": -1.6
-      },
-      "post_change_evidence": {
-        "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
-        "status": "post_boundary_evidence_available",
-        "observed_days": 52,
-        "impressions": 94.0,
-        "clicks": 1.0,
-        "ctr_percent": 1.06,
-        "position": 14.99
-      },
-      "decision_status": "actionable",
-      "business_priority": {
-        "status": "active",
-        "matched_term": null,
-        "reason": null
-      },
-      "conversion_context": {
-        "scope": "organic_sitewide",
-        "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
-        "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
-        "confirmed_booking_rate": 0.0,
-        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
-      },
-      "recommended_action": "Inspect the ranking page for exact intent coverage, title/snippet alignment, service proof, and relevant internal links. Strengthen the existing page before creating another URL for the same intent.",
-      "measurement": {
-        "30_days": "Recheck impressions, clicks, CTR, and average position for cleaning services. Confirm that Google is still selecting the intended landing page.",
         "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
         "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
       },
@@ -1800,8 +1704,8 @@
       "why_flagged": "Broad Local cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
@@ -1812,7 +1716,7 @@
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
         "observed_days": 14,
         "impressions": 34.0,
@@ -1829,10 +1733,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -1855,25 +1759,25 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 49.0,
+        "impressions": 48.0,
         "ctr_percent": 0.0,
         "position": 16.65,
-        "position_change": -2.16
+        "position_change": -2.43
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 54,
-        "impressions": 102.0,
+        "observed_days": 55,
+        "impressions": 103.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 15.38
+        "position": 15.35
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1884,10 +1788,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -1910,25 +1814,25 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 34.0,
+        "impressions": 36.0,
         "ctr_percent": 0.0,
-        "position": 17.12,
-        "position_change": -1.37
+        "position": 17.19,
+        "position_change": -2.09
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 31,
-        "impressions": 44.0,
+        "observed_days": 32,
+        "impressions": 46.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 16.66
+        "position": 16.74
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1939,10 +1843,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -1965,25 +1869,25 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-01",
-          "end": "2026-11-28",
+          "start": "2026-11-02",
+          "end": "2026-11-29",
           "days": 28
         },
         "clicks": 0.0,
         "impressions": 46.0,
         "ctr_percent": 0.0,
-        "position": 15.22,
-        "position_change": -0.75
+        "position": 15.33,
+        "position_change": -1.16
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-11-28",
+        "history_end": "2026-11-29",
         "status": "post_boundary_evidence_available",
-        "observed_days": 53,
-        "impressions": 97.0,
+        "observed_days": 54,
+        "impressions": 99.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 14.65
+        "position": 14.71
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1994,10 +1898,10 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
@@ -2019,10 +1923,10 @@
       "page": null,
       "why_flagged": "Organic Search generated booking-start intent during the current 28-day GA4 window, but no confirmed Organic Search booking was recorded.",
       "evidence": {
-        "organic_sessions": 130.0,
-        "booking_starts": 15.0,
+        "organic_sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0
       },
       "post_change_evidence": null,
@@ -2035,16 +1939,64 @@
       "conversion_context": {
         "scope": "organic_sitewide",
         "path": null,
-        "sessions": 130.0,
-        "booking_starts": 15.0,
+        "sessions": 133.0,
+        "booking_starts": 16.0,
         "confirmed_bookings": 0.0,
-        "booking_start_rate": 11.54,
+        "booking_start_rate": 12.03,
         "confirmed_booking_rate": 0.0,
         "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
       },
       "recommended_action": "Do not assume the traffic failed to convert. Verify BookingKoala cross-domain attribution and then review the booking flow for friction. Keep booking starts and confirmed bookings as separate funnel stages.",
       "measurement": {
         "30_days": "Recheck impressions, clicks, CTR, and average position for the affected search opportunity. Confirm that Google is still selecting the intended landing page.",
+        "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
+        "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
+      },
+      "seo_events": []
+    },
+    {
+      "id": "opp-f2911885b923e77f",
+      "type": "gsc_action",
+      "priority": "low",
+      "confidence": "low",
+      "subject": "strip and wax floor service",
+      "query": "strip and wax floor service",
+      "page": "https://tampabayshine.com/floor-stripping-waxing",
+      "why_flagged": "The existing deterministic GSC Action Center classified this as Striking distance.",
+      "evidence": {
+        "category": "Striking distance",
+        "gsc_evidence": "Position 8.37; 19 impressions; impressions +11; position improvement +39.88.",
+        "data_level": "medium"
+      },
+      "post_change_evidence": {
+        "boundary": "2026-10-05",
+        "history_end": "2026-11-29",
+        "status": "post_boundary_evidence_available",
+        "observed_days": 11,
+        "impressions": 19.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "position": 8.37
+      },
+      "decision_status": "actionable",
+      "business_priority": {
+        "status": "deprioritized",
+        "matched_term": "floor stripping",
+        "reason": "Service is not a current business focus."
+      },
+      "conversion_context": {
+        "scope": "organic_sitewide",
+        "path": "/floor-stripping-waxing",
+        "sessions": 133.0,
+        "booking_starts": 16.0,
+        "confirmed_bookings": 0.0,
+        "booking_start_rate": 12.03,
+        "confirmed_booking_rate": 0.0,
+        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
+      },
+      "recommended_action": "Retain measurement, but do not optimize this query while the service is not a current business focus.",
+      "measurement": {
+        "30_days": "Recheck impressions, clicks, CTR, and average position for strip and wax floor service. Confirm that Google is still selecting the intended landing page.",
         "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
         "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
       },
