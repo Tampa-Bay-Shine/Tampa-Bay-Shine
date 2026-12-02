@@ -2601,3 +2601,65 @@ html:has(#tbs-home-promo-sticky-root) {
   #tbs-home-v2 .tbs-service-directory-group {scroll-margin-top:174px;}
 }
 /* /TBS_HOME_SERVICE_DISCOVERY_REFINEMENT_20261202 */
+
+
+/* TBS_HOME_FINAL_UX_POLISH_20261202 */
+/* Turn starting prices into useful, keyboard-accessible service shortcuts. */
+#tbs-home-v2 .tbs-fast-prices > div {padding:0;overflow:hidden;}
+#tbs-home-v2 .tbs-fast-prices .tbs-price-card-link {
+  display:flex;flex-direction:column;justify-content:center;
+  min-height:100%;padding:12px 15px;
+  border-radius:inherit;text-decoration:none;color:#0f0889;
+  transition:background-color .15s ease,box-shadow .15s ease;
+}
+#tbs-home-v2 .tbs-fast-prices .tbs-price-card-link:hover,
+#tbs-home-v2 .tbs-fast-prices .tbs-price-card-link:focus-visible {
+  background:#fff9df;outline:3px solid #0f0889;outline-offset:-3px;
+}
+#tbs-home-v2 .tbs-fast-prices .tbs-price-card-link small {
+  margin-top:4px;color:#3849a3;font-size:.76rem;font-weight:750;line-height:1.25;
+}
+/* A quiet, intentionally short group instead of the previous nine-link row. */
+#tbs-home-v2 .tbs-home-quick-resources {
+  display:flex;align-items:center;justify-content:center;flex-wrap:wrap;
+  gap:10px 18px;margin:15px auto 4px;
+  font-size:.86rem;line-height:1.5;
+}
+#tbs-home-v2 .tbs-home-quick-resources a {
+  margin:0;text-decoration:underline;text-underline-offset:3px;
+  color:#0f0889;font-weight:700;
+}
+#tbs-home-v2 .tbs-home-quick-resources a:focus-visible {
+  outline:3px solid #0f0889;outline-offset:3px;
+}
+/* Mobile: retain sticky menu + promo + bottom CTA, but reclaim vertical space.
+   Update sticky offsets at the same breakpoint as the banner height. */
+@media(max-width:620px) {
+  #tbs-home-promo-sticky-root .tbs-holiday-promo {height:58px;}
+  #tbs-home-promo-sticky-root .tbs-holiday-promo-slide {
+    padding:4px 8px;gap:5px;font-size:.72rem;line-height:1.22;
+  }
+  #tbs-home-promo-sticky-root .tbs-holiday-promo-gift-copy strong {font-size:.82rem;}
+  #tbs-home-promo-sticky-root .tbs-holiday-promo-gift-copy > span {font-size:.68rem;}
+  #tbs-home-promo-sticky-root .tbs-holiday-promo-gift-cta {
+    font-size:.68rem;padding:6px 8px;max-width:105px;
+  }
+  html:has(#tbs-home-promo-sticky-root) {scroll-padding-top:149px;}
+  #tbs-home-v2 .tbs-service-directory-group {scroll-margin-top:149px;}
+  #tbs-home-v2 .mobile-book-bar {
+    gap:7px;padding:7px 10px calc(7px + env(safe-area-inset-bottom));
+  }
+  #tbs-home-v2 .mobile-book-bar .btn {min-height:44px;}
+  #tbs-home-v2 .mobile-book-copy {font-size:.73rem;min-width:0;}
+  #tbs-home-v2 .tbs-fast-prices .tbs-price-card-link {padding:10px 9px;}
+  #tbs-home-v2 .tbs-fast-prices .tbs-price-card-link small {font-size:.69rem;}
+  #tbs-home-v2 .tbs-home-quick-resources {gap:7px 12px;font-size:.82rem;}
+  body:has(#tbs-home-v2) {padding-bottom:calc(72px + env(safe-area-inset-bottom));}
+}
+@media(prefers-reduced-motion:reduce) {
+  #tbs-home-v2 .tbs-fast-prices .tbs-price-card-link {transition:none;}
+  /* Existing reduced-motion styles show both promos rather than rotating. */
+  #tbs-home-promo-sticky-root .tbs-holiday-promo {height:auto;}
+  #tbs-home-promo-sticky-root .tbs-holiday-promo-slide {min-height:54px;}
+}
+/* /TBS_HOME_FINAL_UX_POLISH_20261202 */
