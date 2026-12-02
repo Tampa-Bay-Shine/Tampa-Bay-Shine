@@ -430,3 +430,39 @@
     font-size:.86rem;
   }
 }
+
+/* TBS_CONTACT_EXISTING_CUSTOMER_NOTICE_20261202 */
+/* Visible before the embedded form; uses site palette and mobile-friendly layout. */
+.contact-customer-notice {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+  margin:18px 20px 12px;
+  padding:18px 20px;
+  border:2px solid #d4a500;
+  border-left:6px solid #d4a500;
+  border-radius:12px;
+  background:#fff9e6;
+  color:#1b2538;
+}
+.contact-customer-notice-copy {max-width:760px;}
+.contact-customer-notice h3 {margin:0 0 8px;color:#0f0889;font-size:1.15rem;line-height:1.35;}
+.contact-customer-notice p {margin:0 0 8px;font-size:.94rem;line-height:1.55;}
+.contact-customer-notice p:last-child {margin-bottom:0;}
+.contact-customer-notice a {color:#0b066d;font-weight:800;}
+.contact-customer-notice-new {font-size:.87rem !important;}
+.contact-customer-notice-action {
+  display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;
+  padding:12px 16px;min-height:44px;border-radius:9px;
+  background:#0f0889;color:#fff !important;text-decoration:none;text-align:center;
+  font-size:.9rem;font-weight:800;
+}
+.contact-customer-notice-action:hover,.contact-customer-notice-action:focus-visible {
+  background:#0b066d;text-decoration:underline;
+}
+@media(max-width:760px) {
+  .contact-customer-notice {flex-direction:column;align-items:stretch;margin:12px 12px 8px;padding:15px;gap:12px;}
+  .contact-customer-notice-action {width:100%;}
+}
+/* /TBS_CONTACT_EXISTING_CUSTOMER_NOTICE_20261202 */
