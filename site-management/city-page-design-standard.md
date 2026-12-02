@@ -56,3 +56,12 @@ This is a reusable **design and information-architecture standard**, not a promi
 - Wesley Chapel historically used a single `.wrap` around the entire main content. The shared split hero **must be placed before** that content wrapper (the wrapper reopens immediately before `#service`), as on Apollo Beach and other city pages. This prevents a boxed, overly narrow navy hero.
 - Older Wesley Chapel page CSS contains `#house-cleaning-wesley-chapel p` and `li` rules, which take precedence over the generic shared hero color selectors. Scoped fixes in `assets/css/pages/house-cleaning-wesley-chapel-fl.css` enforce a yellow eyebrow and white paragraph/benefits text; do not change the site's body-copy defaults.
 - Future city-page installations should verify **computed contrast and container width** at desktop/mobile sizes, not simply the presence of the shared stylesheet or markup. The hero must be edge-to-edge like Apollo Beach, not nested inside a max-width `.wrap`.
+
+## Seven-city synchronized content layout — December 2, 2026
+- South Tampa is the reference for the residential body sequence; seven other city pages use the same below-hero layout and shared CSS `/assets/css/residential-city-content-standard.css`.
+- Maintain **city-unique** hero text, service intro, specific neighborhoods, property/access considerations and nearby service links. Avoid templated locality claims and invented reviews.
+- Required order: `#hero`, `#service` (pricing), `#included-services`, `#comparison`, `#why-choose-us` (unique neighborhoods), `#faq` (original local questions and answers), `#final-cta`.
+- Hero stylesheet remains `/assets/css/residential-city-split-hero.css`; the body-specific stylesheet MUST NOT change the hero.
+- Preserve real comparison tables and current FAQPage JSON-LD; no structured-data ItemLists for removed old sections. Ensure WebPage.hasPart lists only surviving sections.
+- Future city edits: test unique IDs, one H1, FAQ question alignment, 320px mobile table scrolling, all booking links, canonical, and validation scripts.
+- No ZIP extraction required for this content-only update; image assets already exist in production.
