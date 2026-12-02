@@ -2413,3 +2413,125 @@
 @media(max-width:940px) {#tbs-home-v2 .tbs-service-directory-grid {grid-template-columns:repeat(2,minmax(0,1fr));}#tbs-home-v2 .tbs-service-directory-home {grid-column:1/-1;}}
 @media(max-width:620px) {#tbs-home-v2 .tbs-service-directory {padding:38px 0 40px;}#tbs-home-v2 .tbs-service-directory-grid {grid-template-columns:1fr;gap:12px;}#tbs-home-v2 .tbs-service-directory-home {grid-column:auto;}#tbs-home-v2 .tbs-service-directory-group {padding:18px;}#tbs-home-v2 #reviews .tbs-bk-reviews-content {padding:10px 8px;}#tbs-home-v2 #reviews .tbs-bk-reviews-summary {padding:13px 12px;}}
 /* /TBS_HOME_SERVICE_DIRECTORY_UX_20261202 */
+
+/* TBS_HOLIDAY_GIFT_CARDS_ROTATING_PROMO_20261202 */
+/* Scoped to the existing homepage coupon strip; other services remain unchanged. */
+#tbs-home-v2 .tbs-holiday-promo {
+  position:relative;
+  height:82px;
+  padding:0;
+  overflow:hidden;
+  isolation:isolate;
+  background:#f4c613;
+  text-align:center;
+}
+#tbs-home-v2 .tbs-holiday-promo-slide {
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  box-sizing:border-box;
+  padding:8px 20px;
+  line-height:1.4;
+  font-size:.95rem;
+  font-weight:700;
+}
+#tbs-home-v2 .tbs-holiday-promo-recurring {
+  color:#111;
+  background:#f4c613;
+  animation:tbs-holiday-offer-first 14s ease-in-out infinite both;
+}
+#tbs-home-v2 .tbs-holiday-promo-recurring strong {font-weight:900;}
+#tbs-home-v2 .tbs-holiday-promo-recurring a {
+  color:#111;
+  text-decoration:underline;
+  font-weight:900;
+}
+#tbs-home-v2 .tbs-holiday-promo-gift {
+  color:#fff !important;
+  background:linear-gradient(105deg,#071e5d 0%,#0f0889 100%);
+  text-decoration:none !important;
+  animation:tbs-holiday-offer-second 14s ease-in-out infinite both;
+}
+#tbs-home-v2 .tbs-holiday-promo-gift img {
+  display:block;
+  width:100px;
+  height:66px;
+  flex:0 0 100px;
+  object-fit:contain;
+  background:#071e5d;
+  border:1px solid rgba(255,255,255,.4);
+  border-radius:5px;
+}
+#tbs-home-v2 .tbs-holiday-promo-gift-copy {
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:2px;
+  text-align:left;
+}
+#tbs-home-v2 .tbs-holiday-promo-gift-copy strong {
+  color:#f4c613;
+  font-size:1.12rem;
+  letter-spacing:.035em;
+  font-weight:900;
+}
+#tbs-home-v2 .tbs-holiday-promo-gift-copy > span {
+  color:#fff;
+  font-size:.87rem;
+  font-weight:700;
+}
+#tbs-home-v2 .tbs-holiday-promo-gift-cta {
+  padding:9px 14px;
+  border-radius:8px;
+  background:#f4c613;
+  color:#101b3a;
+  font-size:.85rem;
+  font-weight:900;
+  white-space:nowrap;
+}
+#tbs-home-v2 .tbs-holiday-promo-gift:hover .tbs-holiday-promo-gift-cta,
+#tbs-home-v2 .tbs-holiday-promo-gift:focus-visible .tbs-holiday-promo-gift-cta {
+  background:#ffe06e;
+}
+#tbs-home-v2 .tbs-holiday-promo a:focus-visible {
+  outline:3px solid #fff;
+  outline-offset:2px;
+}
+#tbs-home-v2 .tbs-holiday-promo:hover .tbs-holiday-promo-slide,
+#tbs-home-v2 .tbs-holiday-promo:focus-within .tbs-holiday-promo-slide {
+  animation-play-state:paused;
+}
+/* Vertical scroll/rotate between the existing recurring coupon and holiday card. */
+@keyframes tbs-holiday-offer-first {
+  0%,43% {transform:translateY(0);opacity:1;visibility:visible;}
+  50%,93% {transform:translateY(-100%);opacity:0;visibility:hidden;}
+  99%,100% {transform:translateY(0);opacity:1;visibility:visible;}
+}
+@keyframes tbs-holiday-offer-second {
+  0%,43% {transform:translateY(100%);opacity:0;visibility:hidden;}
+  50%,93% {transform:translateY(0);opacity:1;visibility:visible;}
+  99%,100% {transform:translateY(100%);opacity:0;visibility:hidden;}
+}
+@media(max-width:620px) {
+  #tbs-home-v2 .tbs-holiday-promo {height:76px;}
+  #tbs-home-v2 .tbs-holiday-promo-slide {gap:6px;padding:6px 12px;font-size:.77rem;}
+  #tbs-home-v2 .tbs-holiday-promo-gift img {display:none;}
+  #tbs-home-v2 .tbs-holiday-promo-gift-copy strong {font-size:.91rem;}
+  #tbs-home-v2 .tbs-holiday-promo-gift-copy > span {font-size:.74rem;}
+  #tbs-home-v2 .tbs-holiday-promo-gift-cta {padding:8px 9px;font-size:.72rem;white-space:normal;max-width:115px;}
+}
+@media(prefers-reduced-motion:reduce) {
+  #tbs-home-v2 .tbs-holiday-promo {height:auto;}
+  #tbs-home-v2 .tbs-holiday-promo-slide {
+    position:static;
+    min-height:54px;
+    transform:none !important;
+    animation:none !important;
+    opacity:1 !important;
+    visibility:visible !important;
+  }
+}
+/* /TBS_HOLIDAY_GIFT_CARDS_ROTATING_PROMO_20261202 */
