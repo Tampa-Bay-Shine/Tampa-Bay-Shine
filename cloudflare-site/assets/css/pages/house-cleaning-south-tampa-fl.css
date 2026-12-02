@@ -279,3 +279,37 @@
     overflow-wrap:normal;
   }
 }
+
+
+/* TBS_SOUTH_TAMPA_SEO_CONVERSION_20261202 */
+/* Clear buying path immediately after the hero; scoped only to the South Tampa page. */
+#house-cleaning-south-tampa .tbs-south-price-guide {
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:15px 0 12px;
+}
+#house-cleaning-south-tampa .tbs-south-price-guide > div {
+  min-width:0;display:flex;flex-direction:column;gap:5px;padding:16px;
+  background:#fff;border:1px solid #dfe5f0;border-radius:12px;
+}
+#house-cleaning-south-tampa .tbs-south-price-guide strong {
+  font-size:.96rem;line-height:1.35;color:#0f0889;
+}
+#house-cleaning-south-tampa .tbs-south-price-guide span {
+  font-weight:900;font-size:1.25rem;line-height:1.25;color:#162165;
+}
+#house-cleaning-south-tampa .tbs-south-price-guide small {
+  color:#475569;font-size:.82rem;line-height:1.4;
+}
+#house-cleaning-south-tampa .tbs-south-pricing-disclaimer,
+#house-cleaning-south-tampa .tbs-south-schedule {
+  margin:10px 0 0;line-height:1.55;color:#334155;
+}
+#house-cleaning-south-tampa .tbs-south-service-intro a {font-weight:800;color:#0f0889;}
+#house-cleaning-south-tampa .tbs-south-hero-actions .btn {min-height:44px;}
+#house-cleaning-south-tampa .tbs-south-mobile-title {margin:0 0 6px;font-weight:900;font-size:1.14rem;line-height:1.25;color:#0f0889;}
+@media(max-width:690px){
+ #house-cleaning-south-tampa .tbs-south-price-guide {grid-template-columns:1fr;gap:9px;}
+ #house-cleaning-south-tampa .tbs-south-price-guide > div {padding:11px 14px;}
+ #house-cleaning-south-tampa .tbs-south-price-guide span {font-size:1.12rem;}
+}
+@media(prefers-reduced-motion:reduce){#house-cleaning-south-tampa .tbs-south-hero-actions .btn{transition:none;}}
+/* /TBS_SOUTH_TAMPA_SEO_CONVERSION_20261202 */
