@@ -1,0 +1,44 @@
+# Tampa Bay Shine — Residential City Page Design Standard (v1)
+
+Reference implementation: `/house-cleaning-south-tampa-fl/` (December 2, 2026).
+This is the canonical **layout blueprint** for future residential city pages, not an instruction to copy South Tampa-specific text. Compare a prospective city-page migration against this page before editing.
+
+## Design system
+- Branding: navy `#0f0889`, yellow `#f4c613`, Arial/Helvetica, light-gray section backgrounds, white cards with restrained borders, rounded corners and clear contrast.
+- Keep the common site header and footer, branded breadcrumbs directly above hero, and mobile sticky **See My Price** CTA.
+- Content centered at ~1100px; short headings, clear visual hierarchy and 44px+ touch targets; responsive 3-column pricing desktop / stacked mobile.
+- Hero: location-specific H1, one authentic service image, maximum two concise sentences, primary booking CTA and phone secondary.
+- No duplicated hero H2, unnecessary link farm, stand-alone generic tips block, repeated booking banner or near-identical neighborhood listings.
+
+## Seven-section content order (stable IDs where applicable)
+1. `#hero` — location H1, short useful description, booking + phone.
+2. `#service` containing `#local-overview` — 'Choose Your Cleaning', starting prices Standard $114 / Deep $199 / Move-In/Out $259, qualification note, frequency and coupon link. Prices must reflect current offers and BookingKoala. Do not claim every local configuration qualifies for the base rate.
+3. `#included-services` — what's included, service scope differences, optional add-ons, concrete room-based examples.
+4. `#comparison` — Standard vs Deep vs Move-Out table, full labels and booking links. Mobile horizontal scroll with visible 'Swipe to compare' hint; table remains a real HTML table.
+5. `#why-choose-us` — verified trust reasons, local-specific property access considerations, one neighborhood coverage list, compact relevant resources and nearby-area links. No invented local jobs, reviews, addresses, or unsupported policies.
+6. `#faq` — concise, unique local FAQs, rendered accessible native details elements; FAQPage JSON-LD must match every visible answer and question.
+7. `#final-cta` — one clear See My Price & Book path, quote/contact alternative, phone.
+
+## Technical contract
+- One H1, semantic H2s/H3s, `<html lang="en">`, proper mobile viewport, unique IDs, meaningful image alt, lazy loading for nonhero images.
+- The Home breadcrumb URL in JSON-LD must be `https://tampabayshine.com/` (not `#organization`); visible and JSON-LD breadcrumb hierarchy identical.
+- Self-referencing canonical; WebPage `dateModified` and sitemap `lastmod` updated on substantive edits. Do not add fake LocalBusiness street addresses for service-area-only operations.
+- Preserve consistent `Organization`, `WebPage`, `BreadcrumbList`, `ImageObject`, `Service`, `FAQPage` JSON-LD with no references to sections removed from the visible page. Keep site-wide business attributes accurate.
+- Preserve internal links to the relevant main service, the city index `/locations/`, and a few appropriate neighboring cities; avoid irrelevant commercial link grids on residential pages.
+- Minimum booking claims: RECUR30 **$100** before discount; 25OFFDEAL **$125** before discount. Do not add inconsistent offer claims to city pages.
+- Validate with `git diff --check`, `tools/validate_site.py`, `tools/seo_regression.py`, and `tools/analytics_regression.py`.
+- Deployment sequence: commit/push `cloudflare-production` → confirm Cloudflare live → `python tools/submit_indexnow.py --live --url /CITY-SLUG/` → request Google indexing for substantively changed URL.
+
+## City-specific substitution checklist
+- [ ] URL, city name, H1, title and meta description match local customer intent.
+- [ ] Neighborhoods, road/access descriptions, service territory are accurate and not a keyword dump.
+- [ ] A relevant photo with accurate alt text (avoid labeling stock imagery as a genuine customer job).
+- [ ] Starting-price disclaimers and offer terms accurate.
+- [ ] City-centric FAQs, visible text, and FAQ JSON-LD synchronized.
+- [ ] JSON-LD `Service.areaServed`, breadcrumb and all absolute URLs updated.
+- [ ] Unique local customer proof only if genuine and authorized.
+- [ ] Desktop, mobile, 320px width, keyboard, table scrolling, sticky CTA, and booking tested.
+- [ ] Run regression suite, review diff, and submit changed URLs post-deploy.
+
+## Scope of this standard
+This is a reusable **design and information-architecture standard**, not a promise that every city page has been migrated. Future city pages should be updated individually, retaining their real local information and existing working schema/booking functionality.
