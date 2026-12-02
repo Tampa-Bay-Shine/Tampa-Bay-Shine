@@ -2332,3 +2332,47 @@
 @media(max-width:480px){.tbs-signature-feature{padding:32px 0}.tbs-signature-feature-link{width:100%;font-size:.88rem}}
 @media(prefers-reduced-motion:reduce){.tbs-signature-feature-link{transition:none}.tbs-signature-feature-link:hover{transform:none}}
 /* /TBS_SIGNATURE_INTERNAL_LINKS_V1 */
+
+/* TBS_BK_LIVE_REVIEWS_HOME_20261202 */
+#tbs-home-v2 #reviews .tbs-bk-reviews {
+  min-width:0;
+  margin:20px 0 0;
+  padding:18px;
+  background:#f7f9fd;
+  border:1px solid #e1e7f1;
+  border-radius:14px;
+}
+#tbs-home-v2 #reviews .tbs-bk-reviews-heading {
+  margin:0 0 6px;
+  font-size:1.16rem;
+  line-height:1.35;
+  color:#0f0889;
+}
+#tbs-home-v2 #reviews .tbs-bk-reviews-intro {
+  margin:0 0 12px;
+  font-size:.88rem;
+  line-height:1.5;
+  color:#46546b;
+}
+#tbs-home-v2 #reviews .tbs-bk-reviews iframe {
+  display:block;
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  border:0;
+  background:#fff;
+}
+#tbs-home-v2 #reviews .tbs-bk-reviews-fallback {
+  margin:10px 0 0;
+  color:#46546b;
+  font-size:.83rem;
+}
+#tbs-home-v2 #reviews .tbs-bk-reviews-fallback a {
+  color:#0f0889;
+  font-weight:750;
+}
+@media(max-width:560px) {
+  #tbs-home-v2 #reviews .tbs-bk-reviews {padding:12px;margin-top:16px;}
+  #tbs-home-v2 #reviews .tbs-bk-reviews-heading {font-size:1.06rem;}
+}
+/* /TBS_BK_LIVE_REVIEWS_HOME_20261202 */
