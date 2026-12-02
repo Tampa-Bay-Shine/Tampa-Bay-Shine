@@ -42,3 +42,11 @@ This is the canonical **layout blueprint** for future residential city pages, no
 
 ## Scope of this standard
 This is a reusable **design and information-architecture standard**, not a promise that every city page has been migrated. Future city pages should be updated individually, retaining their real local information and existing working schema/booking functionality.
+
+## Shared split-hero implementation — December 2, 2026 (v2)
+- Reuse `/assets/css/residential-city-split-hero.css` on residential city pages.
+- Hero must have **solid navy background** `#0c0a64`, white heading/body, yellow eyebrow and primary CTA. NO gradient or text overlay on the image.
+- Desktop: split grid, text LEFT and rounded **photo RIGHT**, similar to `/services/`. Mobile: text and buttons first, photo below; never overlay the wording on the photo.
+- Reuse the optimized photo assets `/assets/images/residential-city-house-cleaning/tbs-city-house-cleaning-hero-{480,768,1280}.webp` with responsive `srcset`, 1280x713 intrinsic ratio, descriptive generic alt; photograph is illustrative and **must not be represented as an actual customer job**.
+- Per-city H1 and introduction must be local and unique. Keep existing canonical, breadcrumbs, schema areaServed, pricing/disclosures, visible FAQs and their JSON-LD; update primaryImage schema URL/dimensions when changing hero media.
+- These eight cities share this visual hero: South Tampa, Downtown Tampa, Brandon, Riverview, Wesley Chapel, Apollo Beach, Ruskin, Sun City Center. Other city/content sections can be migrated to the seven-section standard individually after visual review.

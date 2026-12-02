@@ -1,0 +1,35 @@
+/* TBS_RESIDENTIAL_CITY_SPLIT_HERO_20261202
+Shared hero layout modelled after /services/: wording LEFT, image RIGHT.
+The photograph has NO overlay or gradient; navy background gives text contrast.
+*/
+.tbs-city-split-hero{background:#0c0a64;color:#fff;margin:0;padding:36px 20px 38px;isolation:isolate}
+.tbs-city-split-hero,.tbs-city-split-hero *{box-sizing:border-box}
+.tbs-city-split-hero .tbs-city-hero-shell{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,0.92fr);align-items:center;gap:clamp(22px,4vw,62px)}
+.tbs-city-split-hero .tbs-city-hero-text{min-width:0}
+.tbs-city-split-hero .tbs-city-eyebrow{margin:0 0 10px;color:#f4c613;font:800 .82rem/1.35 Arial,Helvetica,sans-serif;letter-spacing:.11em;text-transform:uppercase}
+.tbs-city-split-hero h1#hero-title{margin:0 0 15px!important;color:#fff!important;font:900 clamp(1.85rem,3.35vw,3.25rem)/1.12 Arial,Helvetica,sans-serif!important;letter-spacing:-.025em}
+.tbs-city-split-hero .tbs-city-hero-description{margin:0 0 18px;color:#fff;font:400 clamp(.98rem,1.45vw,1.13rem)/1.6 Arial,Helvetica,sans-serif;max-width:60ch}
+.tbs-city-split-hero .tbs-city-hero-benefits{display:flex;flex-wrap:wrap;align-items:center;gap:8px 15px;list-style:none;padding:0;margin:0 0 22px}
+.tbs-city-split-hero .tbs-city-hero-benefits li{color:#fff;font:700 .89rem/1.45 Arial,Helvetica,sans-serif;display:flex;align-items:center;gap:6px}
+.tbs-city-split-hero .tbs-city-hero-benefits li:before{content:'✓';display:inline-grid;place-items:center;color:#0c0a64;font-weight:900;background:#f4c613;border-radius:50%;width:20px;height:20px;flex:none}
+.tbs-city-split-hero .tbs-city-hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.tbs-city-split-hero .tbs-city-hero-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 18px;border-radius:10px;text-decoration:none!important;font:900 1rem/1.3 Arial,Helvetica,sans-serif!important}
+.tbs-city-split-hero .tbs-city-hero-primary{background:#f4c613;color:#0b0757!important;border:2px solid #f4c613}
+.tbs-city-split-hero .tbs-city-hero-secondary{background:#fff;color:#0f0889!important;border:2px solid #fff}
+.tbs-city-split-hero .tbs-city-hero-actions a:hover{filter:brightness(.96)}
+.tbs-city-split-hero .tbs-city-hero-actions a:focus-visible{outline:3px solid #f4c613;outline-offset:4px}
+.tbs-city-split-hero .tbs-city-hero-visual{margin:0;min-width:0}
+.tbs-city-split-hero .tbs-city-hero-visual img{display:block;width:100%;height:auto;aspect-ratio:1280/713;object-fit:cover;border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.2)}
+@media(max-width:780px){
+ .tbs-city-split-hero{padding:27px 16px 30px}
+ .tbs-city-split-hero .tbs-city-hero-shell{grid-template-columns:1fr;gap:22px}
+ .tbs-city-split-hero h1#hero-title{font-size:clamp(1.75rem,6.6vw,2.5rem)!important}
+ .tbs-city-split-hero .tbs-city-hero-visual img{aspect-ratio:16/9;object-fit:cover}
+}
+@media(max-width:420px){
+ .tbs-city-split-hero .tbs-city-hero-actions a{width:100%;min-height:46px}
+ .tbs-city-split-hero .tbs-city-hero-benefits{gap:8px 12px}
+ .tbs-city-split-hero .tbs-city-hero-benefits li{font-size:.81rem}
+}
+@media(prefers-reduced-motion:reduce){.tbs-city-split-hero .tbs-city-hero-actions a{transition:none}}
+/* /TBS_RESIDENTIAL_CITY_SPLIT_HERO_20261202 */
