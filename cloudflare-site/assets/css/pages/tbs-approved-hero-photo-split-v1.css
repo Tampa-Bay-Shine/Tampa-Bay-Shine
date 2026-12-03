@@ -101,3 +101,70 @@
   #office-cleaning-hub.office-modern-v1 .hero .hero-media,
   .tbs-funnel-v1 .f-hero .f-hero-media{height:260px!important}
 }
+
+/* TBS_HERO_RIVERVIEW_STANDARD_20261203_V2 */
+/* Align 15 residential and commercial heroes to the centered, rounded
+   Office Cleaning Riverview reference. Keep text left and photo right. */
+@media (min-width:851px) {
+  /* Same maximum visible hero width and card treatment on every page. */
+  .tbs-city-split-hero:has(.tbs-city-hero-visual),
+  :is(#office-cleaning-tampa-south-tampa,#office-cleaning-brandon,#office-cleaning-riverview,#office-cleaning-apollo-beach,#office-cleaning-wesley-chapel).office-city-modern-v1 .hero.panel,
+  #office-cleaning-hub.office-modern-v1 .hero,
+  .tbs-funnel-v1 .f-hero {
+    width: min(1120px,calc(100% - 40px))!important;
+    max-width:1120px!important;
+    margin:10px auto 0!important;
+    border-radius:18px!important;
+    overflow:hidden!important;
+    min-height:440px!important;
+    box-shadow:0 13px 35px rgba(15,23,42,.085)!important;
+  }
+  /* Office pages already sit within an internally padded .wrap container. */
+  :is(#office-cleaning-tampa-south-tampa,#office-cleaning-brandon,#office-cleaning-riverview,#office-cleaning-apollo-beach,#office-cleaning-wesley-chapel).office-city-modern-v1 .hero.panel,
+  #office-cleaning-hub.office-modern-v1 .hero {width:100%!important;}
+  .tbs-city-split-hero .tbs-city-hero-shell,
+  :is(#office-cleaning-tampa-south-tampa,#office-cleaning-brandon,#office-cleaning-riverview,#office-cleaning-apollo-beach,#office-cleaning-wesley-chapel).office-city-modern-v1 .hero.panel,
+  #office-cleaning-hub.office-modern-v1 .hero,
+  .tbs-funnel-v1 .f-hero .f-shell.f-hero-inner {
+    grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)!important;
+    gap:0!important;
+    align-items:stretch!important;
+  }
+  .tbs-city-split-hero .tbs-city-hero-text,
+  .tbs-funnel-v1 .f-hero .f-shell.f-hero-inner > div:first-child {
+    min-height:440px!important;
+    padding:clamp(26px,3vw,44px)!important;
+  }
+  :is(#office-cleaning-tampa-south-tampa,#office-cleaning-brandon,#office-cleaning-riverview,#office-cleaning-apollo-beach,#office-cleaning-wesley-chapel).office-city-modern-v1 .hero.panel .hero-text,
+  #office-cleaning-hub.office-modern-v1 .hero .hero-text {padding:clamp(26px,3vw,44px)!important;}
+  .tbs-city-split-hero .tbs-city-hero-visual,
+  :is(#office-cleaning-tampa-south-tampa,#office-cleaning-brandon,#office-cleaning-riverview,#office-cleaning-apollo-beach,#office-cleaning-wesley-chapel).office-city-modern-v1 .hero.panel .hero-media,
+  #office-cleaning-hub.office-modern-v1 .hero .hero-media,
+  .tbs-funnel-v1 .f-hero .f-hero-media {min-height:440px!important;}
+  .tbs-funnel-v1 .f-hero .f-shell.f-hero-inner {max-width:none!important;width:100%!important;}
+  .tbs-funnel-v1 .f-hero h1 {font-size:clamp(2rem,3.5vw,3.1rem)!important;line-height:1.09!important;}
+}
+@media (max-width:850px) {
+  /* Consistent, inset card on tablets and phones; preserve vertical stacking. */
+  .tbs-city-split-hero:has(.tbs-city-hero-visual),
+  :is(#office-cleaning-tampa-south-tampa,#office-cleaning-brandon,#office-cleaning-riverview,#office-cleaning-apollo-beach,#office-cleaning-wesley-chapel).office-city-modern-v1 .hero.panel,
+  #office-cleaning-hub.office-modern-v1 .hero,
+  .tbs-funnel-v1 .f-hero {
+    width:calc(100% - 28px)!important;
+    max-width:1120px!important;
+    margin:8px auto 0!important;
+    border-radius:16px!important;
+    overflow:hidden!important;
+  }
+  /* City office and office hub already live in a padded .wrap. */
+  :is(#office-cleaning-tampa-south-tampa,#office-cleaning-brandon,#office-cleaning-riverview,#office-cleaning-apollo-beach,#office-cleaning-wesley-chapel).office-city-modern-v1 .hero.panel,
+  #office-cleaning-hub.office-modern-v1 .hero {width:100%!important;}
+  .tbs-city-split-hero .tbs-city-hero-text,
+  .tbs-funnel-v1 .f-hero .f-shell.f-hero-inner > div:first-child {padding:28px 22px!important;}
+  .tbs-city-split-hero .tbs-city-hero-visual,
+  :is(#office-cleaning-tampa-south-tampa,#office-cleaning-brandon,#office-cleaning-riverview,#office-cleaning-apollo-beach,#office-cleaning-wesley-chapel).office-city-modern-v1 .hero.panel .hero-media,
+  #office-cleaning-hub.office-modern-v1 .hero .hero-media,
+  .tbs-funnel-v1 .f-hero .f-hero-media {height:clamp(250px,52vw,380px)!important;}
+  .tbs-funnel-v1 .f-hero h1 {font-size:clamp(1.9rem,6.6vw,2.5rem)!important;}
+}
+/* /TBS_HERO_RIVERVIEW_STANDARD_20261203_V2 */
