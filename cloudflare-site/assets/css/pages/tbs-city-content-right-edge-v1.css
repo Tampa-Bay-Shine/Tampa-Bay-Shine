@@ -1,0 +1,67 @@
+/* TBS_CITY_RIGHT_EDGE_20261203_V1
+   Narrowly scoped fix: same centered 1120px content frame as approved city heroes.
+   IMPORTANT: does not modify hero, header, breadcrumbs, footer, CTA or global styles.
+   Keep local background panels contained; align the visible inner contents.
+*/
+:root{--tbs-city-align-frame:1120px;}
+/* House city: old below-hero max-width:1100px and intro max-width:82ch caused
+   the early right-hand edge visible under the Brandon hero. */
+.tbs-city-content-v1 section.wrap.tbs-city-standard-section,
+.tbs-city-content-v1 section.wrap#faq,
+.tbs-city-content-v1 section.wrap#final-cta,
+[id^="house-cleaning-"] section.wrap:not(.tbs-city-split-hero){
+  box-sizing:border-box!important;
+  width:min(var(--tbs-city-align-frame),calc(100% - 40px))!important;
+  max-width:var(--tbs-city-align-frame)!important;
+  margin-left:auto!important;margin-right:auto!important;
+}
+.tbs-city-content-v1 section.wrap.tbs-city-standard-section{
+  padding:26px 24px!important;
+}
+.tbs-city-content-v1 .tbs-city-intro{
+  width:100%!important;
+  max-width:none!important;
+}
+/* South Tampa and other house pages that use a separate .wrap structure. */
+[id^="house-cleaning-"] section.wrap > p:not([class*="price"]),
+[id^="house-cleaning-"] section.wrap > .tbs-city-intro{
+  max-width:none!important;
+}
+/* Keep in-page colored panels aligned to the same exterior frame, not the
+   viewport. Existing interior .container keeps readable padding. */
+:is([id^="tbs-airbnb-"],[id^="tbs-apartment-"],[id^="tbs-moveout-"]) section.section:not(.hero){
+  box-sizing:border-box!important;
+  width:min(var(--tbs-city-align-frame),calc(100% - 40px))!important;
+  max-width:var(--tbs-city-align-frame)!important;
+  margin-inline:auto!important;
+}
+:is([id^="tbs-airbnb-"],[id^="tbs-apartment-"],[id^="tbs-moveout-"]) section.section:not(.hero) > .container{
+  box-sizing:border-box!important;
+  width:calc(100% - 48px)!important;
+  max-width:none!important;
+  margin-inline:auto!important;
+}
+/* Office pages already have a correct .wrap; enforce a consistent centered
+   1120px exterior without touching the approved Riverview hero. */
+.office-city-modern-v1 > .wrap{
+  box-sizing:border-box!important;
+  width:min(1160px,100%)!important;
+  max-width:1160px!important;
+  margin-inline:auto!important;
+}
+@media(max-width:650px){
+  .tbs-city-content-v1 section.wrap.tbs-city-standard-section,
+  .tbs-city-content-v1 section.wrap#faq,
+  .tbs-city-content-v1 section.wrap#final-cta,
+  [id^="house-cleaning-"] section.wrap:not(.tbs-city-split-hero){
+    width:calc(100% - 24px)!important;
+  }
+  .tbs-city-content-v1 section.wrap.tbs-city-standard-section{padding:22px 12px!important;}
+  :is([id^="tbs-airbnb-"],[id^="tbs-apartment-"],[id^="tbs-moveout-"]) section.section:not(.hero){
+    width:calc(100% - 24px)!important;
+  }
+  :is([id^="tbs-airbnb-"],[id^="tbs-apartment-"],[id^="tbs-moveout-"]) section.section:not(.hero) > .container{
+    width:calc(100% - 28px)!important;
+  }
+}
+/* /TBS_CITY_RIGHT_EDGE_20261203_V1 */
