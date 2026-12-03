@@ -1,0 +1,137 @@
+/* TBS_PHASE5_SECTION_ORDER_WIDTH_20261203_V1
+   Keep content sections aligned with the approved centered hero footprint.
+   No navigation/footer/sticky CTA rules. FAQ/CTA ordering is in page HTML.
+*/
+#tbs-standard section.section,
+#tbs-standard section.section.soft,
+#tbs-standard section.tbs-v26-conversion,
+#tbs-standard section.tbs-apartment-polish,
+#tbs-standard section.tbs-ai-service-answer,
+#tbs-standard section.tbs-answer-block,
+#tbs-standard section.tbs-apartment-answer,
+#gym-cleaning-tampa section.gym-section,
+#gym-cleaning-tampa section.gym-proof,
+#gym-cleaning-tampa section.gym-final,
+#gym-cleaning-tampa section.tbs-ai-service-answer,
+#tbs-window-cleaning section.section,
+#tbs-window-cleaning section.tbs-ai-service-answer,
+#tbs-deep-v2 section.section,
+#tbs-deep-v2 section.section.soft,
+#tbs-deep-v2 section.tbs-v26-conversion,
+#tbs-deep-v2 section.tbs-apartment-polish,
+#tbs-deep-v2 section.tbs-ai-service-answer,
+#tbs-deep-v2 section.tbs-answer-block,
+#tbs-deep-v2 section.tbs-apartment-answer,
+#tbs-moveout-hub-v2 section.section,
+#tbs-moveout-hub-v2 section.section.soft,
+#tbs-moveout-hub-v2 section.tbs-v26-conversion,
+#tbs-moveout-hub-v2 section.tbs-apartment-polish,
+#tbs-moveout-hub-v2 section.tbs-ai-service-answer,
+#tbs-moveout-hub-v2 section.tbs-answer-block,
+#tbs-moveout-hub-v2 section.tbs-apartment-answer,
+#tbs-moveout-checklist-v2 section.section,
+#tbs-moveout-checklist-v2 section.section.soft,
+#tbs-moveout-checklist-v2 section.tbs-v26-conversion,
+#tbs-moveout-checklist-v2 section.tbs-apartment-polish,
+#tbs-moveout-checklist-v2 section.tbs-ai-service-answer,
+#tbs-moveout-checklist-v2 section.tbs-answer-block,
+#tbs-moveout-checklist-v2 section.tbs-apartment-answer,
+#tbs-moveout-cost-guide-v2 section.section,
+#tbs-moveout-cost-guide-v2 section.section.soft,
+#tbs-moveout-cost-guide-v2 section.tbs-v26-conversion,
+#tbs-moveout-cost-guide-v2 section.tbs-apartment-polish,
+#tbs-moveout-cost-guide-v2 section.tbs-ai-service-answer,
+#tbs-moveout-cost-guide-v2 section.tbs-answer-block,
+#tbs-moveout-cost-guide-v2 section.tbs-apartment-answer,
+#tbs-apartment-v2 section.section,
+#tbs-apartment-v2 section.section.soft,
+#tbs-apartment-v2 section.tbs-v26-conversion,
+#tbs-apartment-v2 section.tbs-apartment-polish,
+#tbs-apartment-v2 section.tbs-ai-service-answer,
+#tbs-apartment-v2 section.tbs-answer-block,
+#tbs-apartment-v2 section.tbs-apartment-answer,
+#tbs-apartment-moveout-v2 section.section,
+#tbs-apartment-moveout-v2 section.section.soft,
+#tbs-apartment-moveout-v2 section.tbs-v26-conversion,
+#tbs-apartment-moveout-v2 section.tbs-apartment-polish,
+#tbs-apartment-moveout-v2 section.tbs-ai-service-answer,
+#tbs-apartment-moveout-v2 section.tbs-answer-block,
+#tbs-apartment-moveout-v2 section.tbs-apartment-answer {
+  box-sizing:border-box!important;
+  width:min(1120px,calc(100% - 40px))!important;
+  max-width:1120px!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  border-radius:16px;
+}
+@media(max-width:600px){
+#tbs-standard section.section,
+#tbs-standard section.section.soft,
+#tbs-standard section.tbs-v26-conversion,
+#tbs-standard section.tbs-apartment-polish,
+#tbs-standard section.tbs-ai-service-answer,
+#tbs-standard section.tbs-answer-block,
+#tbs-standard section.tbs-apartment-answer,
+#gym-cleaning-tampa section.gym-section,
+#gym-cleaning-tampa section.gym-proof,
+#gym-cleaning-tampa section.gym-final,
+#gym-cleaning-tampa section.tbs-ai-service-answer,
+#tbs-window-cleaning section.section,
+#tbs-window-cleaning section.tbs-ai-service-answer,
+#tbs-deep-v2 section.section,
+#tbs-deep-v2 section.section.soft,
+#tbs-deep-v2 section.tbs-v26-conversion,
+#tbs-deep-v2 section.tbs-apartment-polish,
+#tbs-deep-v2 section.tbs-ai-service-answer,
+#tbs-deep-v2 section.tbs-answer-block,
+#tbs-deep-v2 section.tbs-apartment-answer,
+#tbs-moveout-hub-v2 section.section,
+#tbs-moveout-hub-v2 section.section.soft,
+#tbs-moveout-hub-v2 section.tbs-v26-conversion,
+#tbs-moveout-hub-v2 section.tbs-apartment-polish,
+#tbs-moveout-hub-v2 section.tbs-ai-service-answer,
+#tbs-moveout-hub-v2 section.tbs-answer-block,
+#tbs-moveout-hub-v2 section.tbs-apartment-answer,
+#tbs-moveout-checklist-v2 section.section,
+#tbs-moveout-checklist-v2 section.section.soft,
+#tbs-moveout-checklist-v2 section.tbs-v26-conversion,
+#tbs-moveout-checklist-v2 section.tbs-apartment-polish,
+#tbs-moveout-checklist-v2 section.tbs-ai-service-answer,
+#tbs-moveout-checklist-v2 section.tbs-answer-block,
+#tbs-moveout-checklist-v2 section.tbs-apartment-answer,
+#tbs-moveout-cost-guide-v2 section.section,
+#tbs-moveout-cost-guide-v2 section.section.soft,
+#tbs-moveout-cost-guide-v2 section.tbs-v26-conversion,
+#tbs-moveout-cost-guide-v2 section.tbs-apartment-polish,
+#tbs-moveout-cost-guide-v2 section.tbs-ai-service-answer,
+#tbs-moveout-cost-guide-v2 section.tbs-answer-block,
+#tbs-moveout-cost-guide-v2 section.tbs-apartment-answer,
+#tbs-apartment-v2 section.section,
+#tbs-apartment-v2 section.section.soft,
+#tbs-apartment-v2 section.tbs-v26-conversion,
+#tbs-apartment-v2 section.tbs-apartment-polish,
+#tbs-apartment-v2 section.tbs-ai-service-answer,
+#tbs-apartment-v2 section.tbs-answer-block,
+#tbs-apartment-v2 section.tbs-apartment-answer,
+#tbs-apartment-moveout-v2 section.section,
+#tbs-apartment-moveout-v2 section.section.soft,
+#tbs-apartment-moveout-v2 section.tbs-v26-conversion,
+#tbs-apartment-moveout-v2 section.tbs-apartment-polish,
+#tbs-apartment-moveout-v2 section.tbs-ai-service-answer,
+#tbs-apartment-moveout-v2 section.tbs-answer-block,
+#tbs-apartment-moveout-v2 section.tbs-apartment-answer {
+  width:calc(100% - 20px)!important;
+  border-radius:12px;
+}
+}
+#tbs-standard section.tbs-resource-link {box-sizing:border-box;width:min(1120px,calc(100% - 40px));margin-inline:auto;border-radius:14px;}
+#tbs-window-cleaning section.tbs-resource-link {box-sizing:border-box;width:min(1120px,calc(100% - 40px));margin-inline:auto;border-radius:14px;}
+#tbs-deep-v2 section.tbs-resource-link {box-sizing:border-box;width:min(1120px,calc(100% - 40px));margin-inline:auto;border-radius:14px;}
+#tbs-moveout-hub-v2 section.tbs-resource-link {box-sizing:border-box;width:min(1120px,calc(100% - 40px));margin-inline:auto;border-radius:14px;}
+#tbs-apartment-v2 section.tbs-resource-link {box-sizing:border-box;width:min(1120px,calc(100% - 40px));margin-inline:auto;border-radius:14px;}
+main > section.tbs-resource-link{box-sizing:border-box;width:min(1120px,calc(100% - 40px));margin-inline:auto;}
+@media print{
+  #tbs-moveout-checklist-v2 section.section,
+  #tbs-moveout-cost-guide-v2 section.section{width:100%!important;max-width:none!important;margin:0!important;border-radius:0!important;}
+}
+/* /TBS_PHASE5_SECTION_ORDER_WIDTH_20261203_V1 */
