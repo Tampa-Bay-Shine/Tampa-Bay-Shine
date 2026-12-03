@@ -1,0 +1,112 @@
+/* TBS_AIRBNB_CITY_HERO_OFFICE_RIVERVIEW_20261203_V1
+   Airbnb city hero standard: Office Cleaning Riverview.
+   Deliberately scoped to five Airbnb city wrappers; does not alter content
+   sections, breadcrumbs, booking CTAs, FAQ blocks or structured data.
+*/
+:is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero {
+  box-sizing:border-box!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)!important;
+  align-items:stretch!important;
+  gap:0!important;
+  position:relative!important;
+  width:min(1120px,calc(100% - 40px))!important;
+  max-width:1120px!important;
+  min-height:440px!important;
+  height:auto!important;
+  margin:10px auto 0!important;
+  padding:0!important;
+  border-radius:18px!important;
+  overflow:hidden!important;
+  background:#110c65!important;
+  box-shadow:0 13px 35px rgba(15,23,42,.085)!important;
+}
+:is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero::after{content:none!important;display:none!important}
+:is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero > .container{
+  box-sizing:border-box!important;
+  grid-column:1!important;
+  grid-row:1!important;
+  position:relative!important;
+  z-index:1!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  margin:0!important;
+  padding:clamp(26px,3vw,44px)!important;
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:center!important;
+}
+:is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero .hero-content{
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  margin:0!important;
+  padding:0!important;
+  position:relative!important;
+}
+:is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero h1{
+  font-size:clamp(1.9rem,3.45vw,3.1rem)!important;
+  line-height:1.1!important;
+  letter-spacing:-.03em!important;
+  overflow-wrap:break-word;
+}
+:is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero .hero-lede{font-size:clamp(.98rem,1.25vw,1.07rem)!important;line-height:1.55!important}
+:is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero .hero-image{
+  box-sizing:border-box!important;
+  grid-column:2!important;
+  grid-row:1!important;
+  position:relative!important;
+  inset:auto!important;
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:440px!important;
+  align-self:stretch!important;
+  overflow:hidden!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+:is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero .hero-image img{
+  display:block!important;
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  max-width:none!important;
+  height:100%!important;
+  min-height:100%!important;
+  object-fit:cover!important;
+  object-position:center!important;
+  border-radius:0!important;
+}
+:is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero .hero-proof{gap:7px!important;margin-top:14px!important}
+:is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero .proof{font-size:.78rem!important;padding:5px 9px!important}
+@media(max-width:850px){
+  :is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero{
+    width:calc(100% - 28px)!important;
+    min-height:0!important;
+    margin:8px auto 0!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    border-radius:16px!important;
+  }
+  :is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero > .container{
+    grid-column:1!important;
+    grid-row:1!important;
+    padding:28px 22px!important;
+  }
+  :is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero .hero-image{
+    grid-column:1!important;
+    grid-row:2!important;
+    height:clamp(250px,52vw,380px)!important;
+    min-height:0!important;
+  }
+  :is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero .hero-image img{min-height:0!important}
+  :is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero h1{font-size:clamp(1.85rem,6vw,2.5rem)!important}
+}
+@media(max-width:480px){
+  :is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero{width:calc(100% - 20px)!important}
+  :is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero > .container{padding:25px 18px!important}
+  :is(#tbs-airbnb-apollo-v2,#tbs-airbnb-brandon-v2,#tbs-airbnb-riverview-v2,#tbs-airbnb-tampa-v2,#tbs-airbnb-wesley-v2) .hero .hero-image{height:260px!important}
+}
+/* /TBS_AIRBNB_CITY_HERO_OFFICE_RIVERVIEW_20261203_V1 */
