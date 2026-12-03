@@ -1,0 +1,137 @@
+/* TBS_PHASE5_MEDICAL_HERO_COMPACT_V1 — medical-office pages only.
+   Keep service content, links, trust signals and existing hero imagery intact. */
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero {
+  box-sizing:border-box!important;
+  width:min(1120px,calc(100% - 40px))!important;
+  max-width:1120px!important;
+  margin:14px auto 0!important;
+  padding:0!important;
+  background:transparent!important;
+  min-height:0!important;
+  border-radius:18px;
+  overflow:hidden;
+}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero > .wrap {
+  display:block;
+  box-sizing:border-box;
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:clamp(24px,2.8vw,38px)!important;
+  border-radius:18px!important;
+  box-shadow:none!important;
+}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero .hero-grid {
+  display:grid!important;
+  grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)!important;
+  gap:clamp(20px,2.6vw,34px)!important;
+  align-items:center!important;
+}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero .hero-grid > div {min-width:0}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero h1 {
+  font-size:clamp(1.9rem,3.1vw,2.9rem)!important;
+  line-height:1.12!important;
+  margin-bottom:14px!important;
+}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero .lead {
+  font-size:clamp(.96rem,1.12vw,1.06rem)!important;
+  line-height:1.6!important;
+  margin-bottom:16px!important;
+}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero .hero-actions {
+  margin-top:16px!important;
+}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero .hero-media,
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero .hero-card {
+  min-width:0;
+  height:clamp(345px,28vw,420px)!important;
+  min-height:0!important;
+  max-height:420px!important;
+}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero .hero-card img {
+  display:block;
+  width:100%!important;
+  height:100%!important;
+  min-height:0!important;
+  max-height:none!important;
+  object-fit:cover!important;
+  object-position:center!important;
+}
+/* Preserve long-form highlights and contextual links in a separate readable section. */
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 .tbs-medical-hero-support {
+  box-sizing:border-box;
+  width:min(1120px,calc(100% - 40px));
+  max-width:1120px;
+  margin:16px auto 20px;
+  padding:20px clamp(18px,3vw,30px);
+  border:1px solid #e3e9f4;
+  border-radius:15px;
+  background:#f6f8fd;
+  color:#253650;
+}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 .tbs-medical-hero-support .hero-points {
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px 18px;
+  margin:0 0 14px;
+  padding:0;
+  list-style:none;
+}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 .tbs-medical-hero-support .hero-points li {
+  display:flex;
+  gap:9px;
+  align-items:flex-start;
+  min-width:0;
+  font-size:.9rem;
+  line-height:1.55;
+  color:#263a55;
+}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 .tbs-medical-hero-support .hero-points .check {
+  display:inline-flex;
+  flex:0 0 24px;
+  align-items:center;
+  justify-content:center;
+  width:24px;height:24px;
+  background:#e7f6eb;color:#126136;
+  border-radius:50%;font-weight:900;
+}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 .tbs-medical-hero-support .micro {
+  color:#465771;
+  font-size:.88rem;
+  line-height:1.65;
+  margin:10px 0 0;
+}
+:is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 .tbs-medical-hero-support a {
+  color:#163d91;
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+@media(max-width:979px) {
+  :is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero .hero-grid {
+    grid-template-columns:1fr!important;
+  }
+  :is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero .hero-media,
+  :is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero .hero-card {
+    height:clamp(250px,40vw,350px)!important;
+    max-height:350px!important;
+  }
+  :is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 .tbs-medical-hero-support .hero-points {
+    grid-template-columns:1fr;
+  }
+}
+@media(max-width:620px) {
+  :is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero {
+    width:calc(100% - 28px)!important;
+    margin-top:10px!important;
+  }
+  :is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero > .wrap {padding:20px!important;}
+  :is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero .hero-media,
+  :is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 section.hero#hero .hero-card {
+    height:240px!important;
+    max-height:240px!important;
+  }
+  :is(#medical-office-cleaning-tampa-page,#medical-office-cleaning-brandon-page,#medical-office-cleaning-wesley-chapel-page).tbs-medical-modern-v1 .tbs-medical-hero-support {
+    width:calc(100% - 28px);
+    padding:18px;
+  }
+}
