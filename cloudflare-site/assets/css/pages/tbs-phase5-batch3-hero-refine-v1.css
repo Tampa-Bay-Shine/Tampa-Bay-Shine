@@ -1,0 +1,53 @@
+/* TBS_PHASE5_BATCH3_HERO_REFINEMENT_V1
+   Three purpose-specific service heroes aligned to the 1120px centered standard.
+   Medical Office city's already-modern split heroes are intentionally unchanged.
+   Standard's recurring offer card is intentionally retained, not replaced with an image.
+*/
+/* Standard Cleaning: contain existing split offer hero without changing offer content. */
+#tbs-standard .hero {box-sizing:border-box;width:min(1120px,calc(100% - 40px))!important;
+  margin:10px auto 0!important;padding:0!important;border-radius:18px!important;
+  overflow:hidden!important;background:#110c65!important;}
+#tbs-standard .hero > .container.hero-grid {box-sizing:border-box;width:100%!important;max-width:none!important;
+  padding:clamp(24px,3vw,40px)!important;gap:clamp(18px,2.5vw,28px)!important;
+  grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)!important;}
+#tbs-standard .hero h1 {font-size:clamp(1.9rem,3.25vw,2.85rem)!important;line-height:1.12!important;}
+#tbs-standard .hero .offer-card {min-width:0!important;}
+#tbs-standard .hero .hero-proof {gap:6px!important;margin-top:12px!important;}
+#tbs-standard .hero .proof {padding:5px 9px!important;font-size:.79rem!important;}
+/* Gym: change only the hero band to a centered rounded card; keep its photo and tag. */
+#gym-cleaning-tampa .gym-hero {box-sizing:border-box;width:min(1120px,calc(100% - 40px))!important;
+  margin:10px auto 0!important;padding:0!important;border-radius:18px!important;
+  overflow:hidden!important;background:#110c65!important;}
+#gym-cleaning-tampa .gym-hero > .gym-shell.gym-hero-grid {box-sizing:border-box;width:100%!important;
+  max-width:none!important;padding:clamp(24px,3vw,40px)!important;gap:clamp(18px,2.8vw,30px)!important;
+  grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)!important;}
+#gym-cleaning-tampa .gym-hero h1 {font-size:clamp(1.9rem,3.2vw,2.9rem)!important;line-height:1.12!important;margin-bottom:12px!important;}
+#gym-cleaning-tampa .gym-hero .gym-lead {line-height:1.55!important;}
+#gym-cleaning-tampa .gym-hero .gym-hero-image {border-radius:14px!important;}
+#gym-cleaning-tampa .gym-hero .gym-hero-image img {height:clamp(280px,30vw,380px)!important;object-fit:cover!important;}
+/* Window Cleaning: retain existing light editorial design; align width and footprint. */
+#tbs-window-cleaning .hero {padding:10px 0 0!important;}
+#tbs-window-cleaning .hero > .hero-card {box-sizing:border-box;width:min(1120px,calc(100% - 40px))!important;
+  max-width:1120px!important;margin:0 auto!important;border-radius:18px!important;
+  grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)!important;
+  gap:clamp(18px,2.5vw,28px)!important;padding:clamp(22px,2.7vw,34px)!important;}
+#tbs-window-cleaning .hero .hero-title {font-size:clamp(1.9rem,3.1vw,2.85rem)!important;}
+#tbs-window-cleaning .hero .hero-points {gap:7px!important;margin-bottom:14px!important;}
+#tbs-window-cleaning .hero .hero-points li {padding:8px 10px!important;font-size:.89rem!important;}
+#tbs-window-cleaning .hero .hero-image {box-sizing:border-box;aspect-ratio:4/5!important;
+  min-height:330px!important;border-radius:14px!important;}
+@media(max-width:850px){
+  #tbs-standard .hero,#gym-cleaning-tampa .gym-hero {width:calc(100% - 28px)!important;border-radius:16px!important;}
+  #tbs-standard .hero > .container.hero-grid,#gym-cleaning-tampa .gym-hero > .gym-shell.gym-hero-grid {
+    grid-template-columns:minmax(0,1fr)!important;padding:26px 22px!important;}
+  #gym-cleaning-tampa .gym-hero .gym-hero-image img {height:auto!important;aspect-ratio:3/2!important;}
+  #tbs-window-cleaning .hero > .hero-card {width:calc(100% - 28px)!important;
+    grid-template-columns:minmax(0,1fr)!important;padding:24px 20px!important;}
+  #tbs-window-cleaning .hero .hero-image {min-height:0!important;aspect-ratio:3/2!important;height:auto!important;}
+}
+@media(max-width:480px){
+  #tbs-standard .hero,#gym-cleaning-tampa .gym-hero,#tbs-window-cleaning .hero > .hero-card {width:calc(100% - 20px)!important;}
+  #tbs-standard .hero > .container.hero-grid,#gym-cleaning-tampa .gym-hero > .gym-shell.gym-hero-grid {padding:24px 18px!important;}
+  #tbs-window-cleaning .hero > .hero-card {padding:22px 18px!important;}
+}
+/* /TBS_PHASE5_BATCH3_HERO_REFINEMENT_V1 */
