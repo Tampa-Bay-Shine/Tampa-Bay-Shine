@@ -1,0 +1,135 @@
+/* Tampa Bay Shine apartment layout v1 — overrides only the scoped pages. */
+/* Split-image apartment heroes. The photo is a separate grid cell, NOT behind text. */
+#tbs-apartment-v2 .hero,#tbs-apartment-moveout-v2 .hero{
+  display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+  align-items:stretch!important;min-height:460px!important;background:linear-gradient(120deg,#09065d,#1218a7)!important;
+  position:relative!important;overflow:hidden!important;
+}
+#tbs-apartment-v2 .hero::after,#tbs-apartment-moveout-v2 .hero::after{display:none!important;content:none!important}
+#tbs-apartment-v2 .hero .hero-image,#tbs-apartment-moveout-v2 .hero .hero-image{
+  grid-column:2!important;grid-row:1!important;position:relative!important;inset:auto!important;
+  width:100%!important;min-height:460px!important;overflow:hidden!important;z-index:0!important;
+}
+#tbs-apartment-v2 .hero .hero-image img,#tbs-apartment-moveout-v2 .hero .hero-image img{
+  position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+  object-fit:cover!important;object-position:center!important;display:block!important;
+}
+#tbs-apartment-v2 .hero>.container,#tbs-apartment-moveout-v2 .hero>.container{
+  grid-column:1!important;grid-row:1!important;position:relative!important;z-index:1!important;
+  margin:0!important;width:100%!important;max-width:none!important;
+  padding:clamp(42px,5vw,70px) clamp(22px,3.5vw,60px) clamp(42px,5vw,70px) max(24px,calc((100vw - 1100px)/2))!important;
+  display:flex!important;align-items:center!important;
+}
+#tbs-apartment-v2 .hero .hero-content,#tbs-apartment-moveout-v2 .hero .hero-content{
+  width:100%!important;max-width:610px!important;position:relative!important;inset:auto!important;
+  margin:0!important;padding:0!important;transform:none!important;text-align:left!important;
+}
+#tbs-apartment-v2 .hero h1,#tbs-apartment-moveout-v2 .hero h1{color:#fff!important;font-size:clamp(2rem,3.5vw,3.45rem)!important;line-height:1.09!important}
+#tbs-apartment-v2 .hero p,#tbs-apartment-moveout-v2 .hero p{color:#eef2ff!important}
+#tbs-apartment-v2 .hero .hero-price,#tbs-apartment-moveout-v2 .hero .hero-price{max-width:100%}
+#tbs-apartment-v2 .hero .hero-proof,#tbs-apartment-moveout-v2 .hero .hero-proof{max-width:100%;flex-wrap:wrap}
+/* Avoid an over-small skyline image on the Locations hero. */
+.tbs-funnel-v1 .f-hero-inner{grid-template-columns:minmax(0,1fr) minmax(360px,43%)!important;gap:clamp(28px,4vw,56px)!important}
+.tbs-funnel-v1 .f-hero-media{min-height:clamp(300px,29vw,390px)!important;width:100%!important}
+.tbs-funnel-v1 .f-hero-media img{width:100%!important;height:100%!important;object-fit:cover!important}
+/* Trust section on Locations: match existing cards, no unsupported claims. */
+.tbs-apartment-trust{padding:42px 0;background:#fff;color:#10147d}
+.tbs-apartment-trust .tbs-ap-trust-shell{width:min(1100px,calc(100% - 40px));margin:auto}
+.tbs-apartment-trust .tbs-ap-trust-kicker{font-weight:800;color:#1743a9;letter-spacing:.1em;text-transform:uppercase;font-size:12px}
+.tbs-apartment-trust h2{margin:8px 0 20px;font-weight:900;font-size:clamp(23px,2.7vw,32px);color:#10147d}
+.tbs-apartment-trust .tbs-ap-trust-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tbs-apartment-trust .tbs-ap-trust-grid>div{background:#f3f6fc;border:1px solid #dfe5f1;border-top:3px solid #f4c613;padding:18px;border-radius:10px}
+.tbs-apartment-trust strong{display:block;font-size:16px;color:#10147d}
+.tbs-apartment-trust p{margin:8px 0 0;color:#33436a;font-size:14px;line-height:1.5}
+@media(max-width:850px){
+  .tbs-funnel-v1 .f-hero-inner{grid-template-columns:minmax(0,1fr) minmax(260px,42%)!important;gap:24px!important}
+  .tbs-apartment-trust .tbs-ap-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  #tbs-apartment-v2 .hero,#tbs-apartment-moveout-v2 .hero{grid-template-columns:minmax(0,1fr)!important;min-height:0!important}
+  #tbs-apartment-v2 .hero>.container,#tbs-apartment-moveout-v2 .hero>.container{
+    grid-column:1!important;grid-row:1!important;min-height:0!important;
+    padding:42px 22px 34px!important;
+  }
+  #tbs-apartment-v2 .hero .hero-image,#tbs-apartment-moveout-v2 .hero .hero-image{
+    grid-column:1!important;grid-row:2!important;min-height:0!important;height:clamp(230px,58vw,390px)!important;
+  }
+  #tbs-apartment-v2 .hero h1,#tbs-apartment-moveout-v2 .hero h1{font-size:clamp(2rem,7vw,2.75rem)!important}
+  .tbs-funnel-v1 .f-hero-inner{grid-template-columns:1fr!important}
+  .tbs-funnel-v1 .f-hero-media{min-height:300px!important}
+}
+@media(max-width:480px){
+  #tbs-apartment-v2 .hero>.container,#tbs-apartment-moveout-v2 .hero>.container{padding:34px 16px 28px!important}
+  #tbs-apartment-v2 .hero .hero-image,#tbs-apartment-moveout-v2 .hero .hero-image{height:250px!important}
+  .tbs-apartment-trust .tbs-ap-trust-grid{grid-template-columns:1fr}
+  .tbs-apartment-trust .tbs-ap-trust-shell{width:calc(100% - 28px)}
+}
+
+/* TBS_LOCATIONS_HERO_COMPLETE_MATCH_20261203_START */
+/* Locations hero: same two-column geometry and text scale as Apartment heroes. */
+@media(min-width:761px){
+  #tbs-locations-funnel-v1 .f-hero-inner{
+    width:100%!important;max-width:none!important;margin:0!important;padding:0!important;
+    display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+    gap:0!important;align-items:stretch!important;min-height:460px!important;
+  }
+  #tbs-locations-funnel-v1 .f-hero-inner>:first-child{
+    min-width:0!important;align-self:center!important;
+    padding:clamp(42px,5vw,70px) clamp(22px,3.5vw,60px) clamp(42px,5vw,70px) max(24px,calc((100vw - 1100px)/2))!important;
+  }
+  #tbs-locations-funnel-v1 .f-hero-media{
+    width:100%!important;height:100%!important;min-height:460px!important;
+    margin:0!important;border:0!important;border-radius:0!important;
+    box-shadow:none!important;align-self:stretch!important;
+  }
+  #tbs-locations-funnel-v1 .f-hero-media img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+}
+/* Readable type aligned with Apartment/Move-Out split heroes. */
+#tbs-locations-funnel-v1 .f-hero{
+  background:linear-gradient(120deg,#09065d,#1218a7)!important;
+}
+#tbs-locations-funnel-v1 .f-hero h1{
+  font-family:Arial,Helvetica,sans-serif!important;font-size:clamp(2rem,3.5vw,3.45rem)!important;
+ line-height:1.09!important;letter-spacing:-.025em!important;font-weight:900!important;color:#fff!important;
+}
+#tbs-locations-funnel-v1 .f-hero .f-kicker{
+  font-family:Arial,Helvetica,sans-serif!important;color:#f4c613!important;
+  font-size:.75rem!important;font-weight:900!important;letter-spacing:.13em!important;
+}
+#tbs-locations-funnel-v1 .f-hero p{
+  font-family:Arial,Helvetica,sans-serif!important;font-size:clamp(.98rem,1.15vw,1.08rem)!important;
+  line-height:1.65!important;color:#eef2ff!important;max-width:580px!important;
+}
+#tbs-locations-funnel-v1 .f-hero .f-btn-gold{
+  background:#f4c613!important;border-color:#f4c613!important;color:#101142!important;
+  font-family:Arial,Helvetica,sans-serif!important;font-weight:900!important;
+}
+/* The image itself, not an overlaid caption, communicates the service area. */
+#tbs-locations-funnel-v1 .f-hero-media::after,
+#tbs-locations-funnel-v1 .f-hero-media-copy{display:none!important;content:none!important;}
+@media(max-width:760px){
+  #tbs-locations-funnel-v1 .f-hero-inner{
+    width:100%!important;max-width:none!important;margin:0!important;padding:0!important;
+    display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:0!important;
+  }
+  #tbs-locations-funnel-v1 .f-hero-inner>:first-child{
+    min-width:0!important;padding:42px 22px 34px!important;
+  }
+  #tbs-locations-funnel-v1 .f-hero-media{
+    width:100%!important;min-height:0!important;height:clamp(230px,58vw,390px)!important;
+    margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+  }
+  #tbs-locations-funnel-v1 .f-hero-media img{
+    position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+    object-fit:cover!important;object-position:center!important;
+  }
+  #tbs-locations-funnel-v1 .f-hero h1{font-size:clamp(2rem,7vw,2.75rem)!important;}
+}
+@media(max-width:480px){
+  #tbs-locations-funnel-v1 .f-hero-inner>:first-child{padding:34px 16px 28px!important;}
+  #tbs-locations-funnel-v1 .f-hero-media{height:250px!important;}
+}
+/* TBS_LOCATIONS_HERO_COMPLETE_MATCH_20261203_END */

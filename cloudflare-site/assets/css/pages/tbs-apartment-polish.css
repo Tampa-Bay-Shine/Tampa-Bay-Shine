@@ -1,0 +1,115 @@
+/* TBS apartment cluster visual integration — 2026-12-03. Scoped to .tbs-apartment-polish. */
+.tbs-apartment-polish{padding:clamp(42px,5vw,66px) 0;background:#f3f6fc;color:#14245a;}
+.tbs-apartment-polish .tbs-ap-shell{width:min(1100px,calc(100% - 40px));margin-inline:auto;}
+.tbs-apartment-polish .tbs-ap-eyebrow{display:block;margin-bottom:9px;font-size:12px;line-height:1.4;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#1642b0;}
+.tbs-apartment-polish h2{margin:0 0 12px;font-size:clamp(25px,2.7vw,34px);line-height:1.16;letter-spacing:-.025em;color:#10147d;}
+.tbs-apartment-polish .tbs-ap-intro{max-width:760px;margin:0 0 24px;font-size:16px;line-height:1.65;color:#33436a;}
+.tbs-apartment-polish .tbs-ap-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 22px;}
+.tbs-apartment-polish .tbs-ap-links a{min-width:0;min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border:1px solid #dfe5f1;border-radius:12px;background:#fff;color:#0b1684;font-size:15px;line-height:1.4;font-weight:700;text-decoration:none;box-shadow:0 5px 16px rgba(13,30,85,.04);transition:border-color .15s ease,transform .15s ease;}
+.tbs-apartment-polish .tbs-ap-links a:after{content:'→';flex:0 0 auto;font-weight:800;color:#1743a9;}
+.tbs-apartment-polish .tbs-ap-links a:hover,.tbs-apartment-polish .tbs-ap-links a:focus-visible{border-color:#1743a9;transform:translateY(-1px);}
+.tbs-apartment-polish .tbs-ap-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.tbs-apartment-polish .tbs-ap-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 17px;border-radius:8px;background:#11168d;color:#fff;font-weight:700;text-decoration:none;font-size:14px;line-height:1.3;}
+.tbs-apartment-polish .tbs-ap-actions a.tbs-ap-secondary{background:#fff;color:#11168d;border:1px solid #11168d;}
+.tbs-apartment-polish .tbs-ap-actions a:hover,.tbs-apartment-polish .tbs-ap-actions a:focus-visible{outline:2px solid #f5bd13;outline-offset:2px;}
+.tbs-apartment-answer{padding:24px 0;background:#fff;}
+.tbs-apartment-answer .tbs-ap-answer-card{max-width:1100px;margin:0 auto;padding:22px 26px;border:1px solid #dfe5f1;border-left:4px solid #f5bd13;border-radius:12px;background:#fff;}
+.tbs-apartment-answer .tbs-ap-answer-card h2{margin:0 0 7px;font-size:clamp(19px,2vw,24px);color:#10147d;line-height:1.3;}
+.tbs-apartment-answer .tbs-ap-answer-card p{margin:0;line-height:1.65;color:#33436a;font-size:15px;}
+.tbs-apartment-answer .tbs-ap-answer-card a{color:#10147d;text-decoration:underline;text-underline-offset:3px;font-weight:700;}
+.tbs-apartment-answer .tbs-ap-answer-shell{width:min(1100px,calc(100% - 40px));margin:auto;}
+.tbs-apartment-polish--locations{background:#f3f6fc;}
+.tbs-apartment-deep-notice{padding:36px 20px;background:#fff;}
+.tbs-apartment-deep-notice .tbs-ap-deep-shell{max-width:1100px;margin:auto;border:1px solid #dfe5f1;border-left:4px solid #f5bd13;border-radius:12px;padding:22px 26px;background:#f8faff;}
+.tbs-apartment-deep-notice h2{margin:0 0 10px;color:#10147d;font-size:clamp(20px,2.1vw,27px);line-height:1.25;}
+.tbs-apartment-deep-notice p{color:#33436a;line-height:1.65;}
+.tbs-apartment-deep-notice a{color:#10147d;font-weight:700;text-underline-offset:3px;}
+
+@media(max-width:760px){.tbs-apartment-polish .tbs-ap-links{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:540px){.tbs-apartment-polish .tbs-ap-shell,.tbs-apartment-answer .tbs-ap-answer-shell{width:calc(100% - 28px)}.tbs-apartment-polish .tbs-ap-links{grid-template-columns:1fr;gap:9px}.tbs-apartment-polish .tbs-ap-links a{min-height:50px}.tbs-apartment-answer .tbs-ap-answer-card{padding:17px 18px;}}
+@media(prefers-reduced-motion:reduce){.tbs-apartment-polish .tbs-ap-links a{transition:none;}}
+
+/* TBS_APARTMENT_CONTRAST_BREADCRUMB_V2_START */
+/* Existing apartment page styles contain high-specificity generic anchor colors.
+   Override those ONLY for the newly introduced college actions and cards. */
+#tbs-apartment-v2 .tbs-apartment-polish .tbs-ap-actions a.tbs-ap-primary,
+#tbs-apartment-moveout-v2 .tbs-apartment-polish .tbs-ap-actions a.tbs-ap-primary,
+.tbs-apartment-polish--locations .tbs-ap-actions a.tbs-ap-primary{
+  background:#10147d;color:#fff !important;border:2px solid #10147d;
+  font-weight:800;text-decoration:none;min-height:46px;
+}
+#tbs-apartment-v2 .tbs-apartment-polish .tbs-ap-actions a.tbs-ap-secondary,
+#tbs-apartment-moveout-v2 .tbs-apartment-polish .tbs-ap-actions a.tbs-ap-secondary,
+.tbs-apartment-polish--locations .tbs-ap-actions a.tbs-ap-secondary{
+  background:#fff;color:#10147d !important;border:2px solid #10147d;
+  font-weight:800;text-decoration:none;min-height:46px;
+}
+#tbs-apartment-v2 .tbs-apartment-polish .tbs-ap-links a,
+#tbs-apartment-moveout-v2 .tbs-apartment-polish .tbs-ap-links a,
+.tbs-apartment-polish--locations .tbs-ap-links a{
+  color:#10147d !important;background:#fff;font-weight:700;text-decoration:none;
+}
+#tbs-apartment-v2 .tbs-apartment-polish .tbs-ap-actions a:hover,
+#tbs-apartment-moveout-v2 .tbs-apartment-polish .tbs-ap-actions a:hover,
+.tbs-apartment-polish--locations .tbs-ap-actions a:hover{
+  outline:2px solid #f4c613;outline-offset:2px;
+}
+#tbs-apartment-v2 .tbs-apartment-polish a:focus-visible,
+#tbs-apartment-moveout-v2 .tbs-apartment-polish a:focus-visible,
+.tbs-apartment-polish--locations a:focus-visible{
+  outline:3px solid #cc9c00;outline-offset:3px;
+}
+/* One breadcrumb treatment across the apartment hub and specialty page;
+   the same slash separator and compact height used by Locations. */
+#tbs-apartment-v2 .breadcrumbs,
+#tbs-apartment-moveout-v2 .breadcrumbs{
+  background:#fff;border-bottom:1px solid #e7eaf0;
+}
+#tbs-apartment-v2 .breadcrumbs .container,
+#tbs-apartment-moveout-v2 .breadcrumbs .container{
+  padding-top:14px;padding-bottom:14px;
+}
+#tbs-apartment-v2 .breadcrumbs ol,
+#tbs-apartment-moveout-v2 .breadcrumbs ol{
+  display:flex;align-items:center;flex-wrap:wrap;gap:8px;
+  font-size:.83rem;line-height:1.4;color:#667085;
+}
+#tbs-apartment-v2 .breadcrumbs li+li::before,
+#tbs-apartment-moveout-v2 .breadcrumbs li+li::before{
+  content:"/";margin-right:8px;color:#98a2b3;
+}
+#tbs-apartment-v2 .breadcrumbs a,
+#tbs-apartment-moveout-v2 .breadcrumbs a{
+  color:#10147d;font-weight:800;text-decoration:none;
+}
+#tbs-apartment-v2 .breadcrumbs .current,
+#tbs-apartment-moveout-v2 .breadcrumbs .current{
+  color:#475467;font-weight:600;
+}
+/* Style the existing standard-versus-deep guidance to match the main cards. */
+#tbs-apartment-moveout-v2 .tbs-apartment-level-guidance{
+  background:#f3f6fc;padding:26px 20px;border-bottom:0;color:#243747;
+}
+#tbs-apartment-moveout-v2 .tbs-apartment-level-guidance .tbs-ap-level-shell{
+  max-width:1100px;margin:auto;background:#fff;border:1px solid #dfe5f1;
+  border-left:4px solid #f4c613;border-radius:12px;padding:21px 25px;
+  box-shadow:0 5px 16px rgba(13,30,85,.05);
+}
+#tbs-apartment-moveout-v2 .tbs-apartment-level-guidance .tbs-ap-level-heading{
+  display:block;font-size:clamp(18px,2vw,23px);font-weight:900;
+  line-height:1.3;color:#10147d;margin-bottom:9px;
+}
+#tbs-apartment-moveout-v2 .tbs-apartment-level-guidance .tbs-ap-level-copy{
+  display:block;color:#33436a;font-size:15px;line-height:1.65;
+}
+#tbs-apartment-moveout-v2 .tbs-apartment-level-guidance a{
+  color:#10147d !important;text-decoration:underline;text-underline-offset:3px;font-weight:800;
+}
+@media(max-width:540px){
+  #tbs-apartment-moveout-v2 .tbs-apartment-level-guidance{padding:20px 14px;}
+  #tbs-apartment-moveout-v2 .tbs-apartment-level-guidance .tbs-ap-level-shell{padding:17px 18px;}
+  #tbs-apartment-v2 .tbs-apartment-polish .tbs-ap-actions a,
+  #tbs-apartment-moveout-v2 .tbs-apartment-polish .tbs-ap-actions a,
+  .tbs-apartment-polish--locations .tbs-ap-actions a{width:100%;}
+}
+/* TBS_APARTMENT_CONTRAST_BREADCRUMB_V2_END */
