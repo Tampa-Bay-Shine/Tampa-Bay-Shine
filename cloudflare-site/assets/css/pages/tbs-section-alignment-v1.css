@@ -1,0 +1,52 @@
+/* TBS_SITEWIDE_SECTION_ALIGNMENT_20261203_V1
+   Align city-service section boundaries and content with the Office Riverview
+   centered layout. Hero and breadcrumbs intentionally excluded. Do not apply to
+   booking, legal, blog, or special landing-page templates.
+*/
+/* City pages with full-bleed section backgrounds: align the entire section
+   within a centered frame; inner .container retains its existing alignment.
+   1160 outer - 20px sides = 1120 content, matching other service areas. */
+:is([id^="tbs-airbnb-"],[id^="tbs-apartment-"],[id^="tbs-moveout-"]) section.section:not(.hero) {
+  box-sizing:border-box!important;
+  width:min(1160px,calc(100% - 32px))!important;
+  max-width:1160px!important;
+  margin-inline:auto!important;
+  border-radius:16px!important;
+}
+:is([id^="tbs-airbnb-"],[id^="tbs-apartment-"],[id^="tbs-moveout-"]) section.section:not(.hero) > .container {
+  box-sizing:border-box!important;
+  width:calc(100% - 40px)!important;
+  max-width:1120px!important;
+  margin-inline:auto!important;
+}
+/* House city content: match hero and office template's centered outer width.
+   No blanket panel or text styling changes. */
+:is([id^="house-cleaning-"],.tbs-city-content-v1) section.wrap:not(.tbs-city-split-hero),
+:is([id^="house-cleaning-"],.tbs-city-content-v1) .tbs-city-standard-section {
+  box-sizing:border-box!important;
+  width:calc(100% - 32px)!important;
+  max-width:1120px!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+/* Office city .wrap already limits sections; normalize outer gutters only. */
+.office-city-modern-v1 > .wrap {
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:1160px!important;
+  margin-inline:auto!important;
+}
+/* Header and footer, hero/media, breadcrumbs, sticky CTA, legal pages and
+   intentional full-bleed backgrounds elsewhere are unaffected. */
+@media(max-width:650px){
+  :is([id^="tbs-airbnb-"],[id^="tbs-apartment-"],[id^="tbs-moveout-"]) section.section:not(.hero){
+    width:calc(100% - 20px)!important;border-radius:12px!important;
+  }
+  :is([id^="tbs-airbnb-"],[id^="tbs-apartment-"],[id^="tbs-moveout-"]) section.section:not(.hero) > .container{
+    width:calc(100% - 28px)!important;
+  }
+  :is([id^="house-cleaning-"],.tbs-city-content-v1) section.wrap:not(.tbs-city-split-hero),
+  :is([id^="house-cleaning-"],.tbs-city-content-v1) .tbs-city-standard-section{
+    width:calc(100% - 20px)!important;
+  }
+}
