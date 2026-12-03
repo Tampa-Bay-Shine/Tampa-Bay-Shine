@@ -113,3 +113,26 @@
   #tbs-airbnb-v2 .hero .hero-image{height:260px!important}
 }
 /* /TBS_AIRBNB_HUB_HERO_OFFICE_RIVERVIEW_20261203_V1 */
+
+/* TBS_AIRBNB_HERO_CONTENT_COMPACT_20261203_V2_START */
+/* Keep the approved 56/44 split; tighten only interior content spacing. */
+@media (min-width:851px) {
+  #tbs-airbnb-v2 .hero > .container {padding:23px 27px!important;}
+  #tbs-airbnb-v2 .hero h1 {font-size:clamp(1.82rem,2.65vw,2.50rem)!important;line-height:1.075!important;margin:0 0 10px!important;letter-spacing:-.025em!important;}
+  #tbs-airbnb-v2 .hero .eyebrow {font-size:.73rem!important;line-height:1.25!important;margin:0 0 8px!important;}
+  #tbs-airbnb-v2 .hero .hero-lede {font-size:.975rem!important;line-height:1.42!important;margin:0 0 12px!important;}
+  #tbs-airbnb-v2 .hero .actions {gap:8px!important;margin:0!important;}
+  #tbs-airbnb-v2 .hero .actions .btn {font-size:.87rem!important;min-height:43px!important;padding:9px 11px!important;line-height:1.22!important;white-space:normal!important;}
+  #tbs-airbnb-v2 .hero .hero-proof {gap:6px!important;margin-top:11px!important;}
+  #tbs-airbnb-v2 .hero .proof {font-size:.72rem!important;line-height:1.25!important;padding:5px 8px!important;}
+}
+/* On tablet/mobile preserve natural text flow and full-width tappable CTAs. */
+@media (max-width:850px) {
+  #tbs-airbnb-v2 .hero > .container {padding:24px 20px!important;}
+  #tbs-airbnb-v2 .hero h1 {font-size:clamp(1.8rem,5.8vw,2.35rem)!important;line-height:1.12!important;margin-bottom:10px!important;}
+  #tbs-airbnb-v2 .hero .hero-lede {font-size:1rem!important;line-height:1.5!important;}
+  #tbs-airbnb-v2 .hero .actions .btn {min-height:46px!important;line-height:1.3!important;}
+  #tbs-airbnb-v2 .hero .hero-proof {gap:6px!important;margin-top:12px!important;}
+  #tbs-airbnb-v2 .hero .proof {font-size:.76rem!important;}
+}
+/* TBS_AIRBNB_HERO_CONTENT_COMPACT_20261203_V2_END */
