@@ -1,0 +1,12 @@
+/* TBS Phase 2: compact AI-readable answers, scoped to their own wrapper. */
+.tbs-ai-service-answer{padding:clamp(20px,3.3vw,36px) 0;background:#f5f7fc;color:#24334f;}
+.tbs-ai-service-answer .tbs-ai-answer-inner{width:min(1100px,calc(100% - 40px));margin:0 auto;}
+.tbs-ai-service-answer .tbs-ai-answer-card{padding:clamp(20px,3vw,32px);background:#fff;border:1px solid #dfe5f1;border-left:5px solid #f4c613;border-radius:16px;box-shadow:0 7px 22px rgba(17,25,68,.04);}
+.tbs-ai-service-answer .tbs-ai-answer-label{display:block;margin-bottom:9px;font-size:12px;font-weight:800;line-height:1.45;letter-spacing:.09em;text-transform:uppercase;color:#1741a0;}
+.tbs-ai-service-answer .tbs-ai-answer-card h2{margin:0 0 12px;color:#111477;font-size:clamp(21px,2.5vw,29px);font-weight:850;line-height:1.2;letter-spacing:-.018em;}
+.tbs-ai-service-answer .tbs-ai-answer-card p{margin:0 0 11px;font-size:clamp(15px,1.25vw,16px);line-height:1.7;color:#33415d;}
+.tbs-ai-service-answer .tbs-ai-answer-card p:last-of-type{margin-bottom:0;}
+.tbs-ai-service-answer .tbs-ai-answer-links{display:flex;gap:11px 17px;flex-wrap:wrap;margin-top:17px;}
+.tbs-ai-service-answer .tbs-ai-answer-links a{display:inline-flex;align-items:center;min-height:38px;padding:8px 12px;border:1px solid #cbd7ed;border-radius:8px;color:#10147d!important;background:#fff!important;font-size:14px;font-weight:800;text-decoration:none!important;line-height:1.35;}
+.tbs-ai-service-answer .tbs-ai-answer-links a:hover,.tbs-ai-service-answer .tbs-ai-answer-links a:focus-visible{background:#eef3ff!important;border-color:#1642a8;outline:2px solid #f4c613;outline-offset:2px;}
+@media(max-width:600px){.tbs-ai-service-answer .tbs-ai-answer-inner{width:calc(100% - 28px)}.tbs-ai-service-answer .tbs-ai-answer-card{padding:19px}.tbs-ai-service-answer .tbs-ai-answer-links{flex-direction:column}.tbs-ai-service-answer .tbs-ai-answer-links a{width:100%;justify-content:center;text-align:center}}
