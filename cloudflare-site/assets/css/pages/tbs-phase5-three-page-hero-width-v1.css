@@ -1,0 +1,162 @@
+/* Phase 5 follow-up: scoped, bounded hero and section content widths.
+   Intentional full-viewport header, footer, mobile fixed CTA and site navigation are untouched. */
+
+/* College apartment move-out: bounded split hero and consistent photo crop. */
+.student-page .student-photo-hero {
+  width:min(1120px,calc(100% - 40px));
+  margin:12px auto 0;
+  border-radius:18px;
+  overflow:hidden;
+  background:#092765;
+}
+.student-page .student-photo-hero .student-hero-layout {
+  display:grid;
+  grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  min-height:420px;
+  height:auto;
+}
+.student-page .student-photo-hero .student-hero-copy {
+  padding:clamp(26px,3vw,44px);
+  min-width:0;
+}
+.student-page .student-photo-hero picture {
+  position:relative;
+  display:block;
+  align-self:stretch;
+  height:auto;
+  min-height:420px;
+  max-height:none;
+  overflow:hidden;
+}
+.student-page .student-photo-hero picture img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+.student-page .student-content-layout,
+.student-page .student-promo-band {
+  max-width:1120px;
+  box-sizing:border-box;
+}
+/* The service-level information strip can keep a soft background, but never bleed edge to edge. */
+.student-page > section[aria-label="Choose the right move-out cleaning level"] {
+  width:min(1120px,calc(100% - 40px));
+  margin:14px auto 0;
+  border-radius:14px;
+  overflow:hidden;
+  box-sizing:border-box;
+}
+
+/* Ruskin already uses the approved image and split markup: enforce its frame only. */
+#house-cleaning-ruskin .tbs-city-split-hero {
+  width:min(1120px,calc(100% - 40px))!important;
+  max-width:1120px!important;
+  margin:12px auto 0!important;
+  border-radius:18px!important;
+  overflow:hidden!important;
+  box-sizing:border-box!important;
+}
+#house-cleaning-ruskin section.wrap:not(.tbs-city-split-hero),
+#house-cleaning-ruskin section.tbs-resource-link {
+  width:min(1120px,calc(100% - 40px))!important;
+  max-width:1120px!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  box-sizing:border-box!important;
+}
+#house-cleaning-ruskin .tbs-city-hero-visual img {object-fit:cover!important;}
+
+/* Deep move cleaning: convert background-image overlay to a navy/photo split. */
+#tbs-deep-move .hero {
+  position:relative;
+  display:grid;
+  grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  width:min(1120px,calc(100% - 40px));
+  max-width:1120px;
+  min-height:420px;
+  height:auto;
+  margin:12px auto 0;
+  padding:0;
+  border-radius:18px;
+  overflow:hidden;
+  background:#092765;
+  align-items:stretch;
+}
+#tbs-deep-move .hero>.overlay {display:none;}
+#tbs-deep-move .hero>img {
+  position:relative;
+  inset:auto;
+  grid-column:2;
+  grid-row:1;
+  width:100%;
+  height:100%;
+  min-height:420px;
+  object-fit:cover;
+  object-position:center;
+  align-self:stretch;
+}
+#tbs-deep-move .hero>.hero-copy {
+  grid-column:1;
+  grid-row:1;
+  align-self:center;
+  min-width:0;
+  width:auto;
+  max-width:none;
+  margin:0;
+  padding:clamp(26px,3vw,44px);
+  color:#fff;
+}
+#tbs-deep-move .hero>.hero-copy h1 {font-size:clamp(1.85rem,3.25vw,3.05rem);line-height:1.12;}
+#tbs-deep-move .hero>.hero-copy p {font-size:clamp(1rem,1.15vw,1.1rem);line-height:1.6;}
+#tbs-deep-move .hero>.hero-copy .actions {gap:10px;}
+#tbs-deep-move .quick,
+#tbs-deep-move .section,
+#tbs-deep-move .final {
+  width:min(1120px,calc(100% - 40px));
+  max-width:1120px;
+  margin:16px auto 0;
+  border-radius:14px;
+  box-sizing:border-box;
+}
+#tbs-deep-move .quick>.container,
+#tbs-deep-move .section>.container,
+#tbs-deep-move .final>.container {width:min(100% - 36px,1040px);}
+
+@media(max-width:850px) {
+  .student-page .student-photo-hero,
+  .student-page > section[aria-label="Choose the right move-out cleaning level"],
+  #house-cleaning-ruskin .tbs-city-split-hero,
+  #house-cleaning-ruskin section.wrap:not(.tbs-city-split-hero),
+  #house-cleaning-ruskin section.tbs-resource-link,
+  #tbs-deep-move .hero,
+  #tbs-deep-move .quick,
+  #tbs-deep-move .section,
+  #tbs-deep-move .final {width:calc(100% - 28px)!important;}
+  .student-page .student-photo-hero .student-hero-layout,
+  #tbs-deep-move .hero {grid-template-columns:1fr;min-height:0;}
+  .student-page .student-photo-hero picture {
+    min-height:0;
+    height:clamp(220px,48vw,340px);
+  }
+  #tbs-deep-move .hero>.hero-copy {
+    grid-column:1;grid-row:1;
+    padding:30px 23px;
+  }
+  #tbs-deep-move .hero>img {
+    grid-column:1;grid-row:2;
+    min-height:0;
+    height:clamp(220px,48vw,340px);
+  }
+}
+@media(max-width:480px) {
+  .student-page .student-photo-hero .student-hero-copy,
+  #tbs-deep-move .hero>.hero-copy {padding:25px 19px;}
+  .student-page .student-photo-hero picture,
+  #tbs-deep-move .hero>img {height:245px;}
+  #tbs-deep-move .quick>.container,
+  #tbs-deep-move .section>.container,
+  #tbs-deep-move .final>.container {width:calc(100% - 28px);}
+}
