@@ -1,0 +1,12 @@
+/* TBS Phase 7: editorial components, scoped to three refreshed guides. */
+.blog-page .tbs-p7-figure{width:min(900px,100%);max-width:900px;margin:22px auto 30px;overflow:hidden;border:1px solid #dce3f2;border-radius:20px;background:#f5f8fc;box-shadow:0 14px 32px rgba(15,23,42,.07)}
+.blog-page .tbs-p7-figure img{display:block;width:100%;height:auto;aspect-ratio:16/8;object-fit:cover}
+.blog-page .tbs-p7-figure figcaption{padding:11px 17px;color:#475569;line-height:1.5;font-size:.9rem}
+.blog-page .tbs-p7-note{box-sizing:border-box;width:min(900px,100%);max-width:900px;margin:24px auto;padding:19px 22px;background:#f5f8ff;border:1px solid #d8e2f1;border-left:5px solid #f4c613;border-radius:12px}
+.blog-page .tbs-p7-note strong{color:#102576}
+.blog-page .tbs-p7-note p:last-child{margin-bottom:0}
+.blog-page .tbs-p7-table{width:min(900px,100%);max-width:900px;margin:22px auto 30px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.blog-page .tbs-p7-table table{width:100%;min-width:560px}
+.blog-page .tbs-p7-list{box-sizing:border-box;width:min(900px,100%);max-width:900px;margin:12px auto 28px;padding-left:24px}
+.blog-page .tbs-p7-list li{margin:6px 0}
+@media(max-width:760px){.blog-page .tbs-p7-figure img{aspect-ratio:16/10}.blog-page .tbs-p7-note{padding:16px}.blog-page .tbs-p7-figure figcaption{padding:10px 13px}}
