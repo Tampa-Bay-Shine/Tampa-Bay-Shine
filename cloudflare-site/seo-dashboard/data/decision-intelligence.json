@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T21:19:19.222660+00:00",
-  "data_through": "2026-12-01",
+  "generated_at": "2026-12-05T21:01:49.494133+00:00",
+  "data_through": "2026-12-02",
   "methodology": {
     "comparison": "current 28 days vs previous 28 days",
     "executive_default": "top 12 consolidated actions",
@@ -11,16 +11,16 @@
     "indexing": "live GSC inspection/index coverage not yet wired"
   },
   "summary": {
-    "qualifying_signals": 106,
-    "consolidated_actions": 90,
-    "high": 22,
+    "qualifying_signals": 107,
+    "consolidated_actions": 91,
+    "high": 23,
     "core20": 10,
-    "strategic": 62,
-    "discovered": 18,
-    "striking_distance": 40,
+    "strategic": 60,
+    "discovered": 21,
+    "striking_distance": 41,
     "ctr_gaps": 12,
-    "declines": 42,
-    "positive_momentum": 10
+    "declines": 41,
+    "positive_momentum": 11
   },
   "items": [
     {
@@ -30,22 +30,22 @@
       "confidence": "high",
       "relevance": "core20",
       "metrics": {
-        "position": 38.35,
-        "impressions": 303.0,
+        "position": 38.76,
+        "impressions": 318.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 28,
-        "position_improvement": -19.52,
-        "impressions_change_pct": 144.4
+        "position_improvement": -20.9,
+        "impressions_change_pct": 154.4
       },
-      "evidence": "Average position declined 19.5 places versus the previous 28-day window.",
+      "evidence": "Average position declined 20.9 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 3,
-      "score": 154.9,
+      "score": 155,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 19.5 places versus the previous 28-day window."
+          "evidence": "Average position declined 20.9 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -57,22 +57,22 @@
       "confidence": "high",
       "relevance": "core_page",
       "metrics": {
-        "position": 31.12,
-        "impressions": 273.0,
+        "position": 31.87,
+        "impressions": 268.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 28,
-        "position_improvement": -10.27,
-        "impressions_change_pct": -35.9
+        "position_improvement": -11.26,
+        "impressions_change_pct": -36.5
       },
-      "evidence": "Impressions declined 35.9% and ranking did not improve enough to offset the loss.",
+      "evidence": "Impressions declined 36.5% and ranking did not improve enough to offset the loss.",
       "recommended_action": "Review recent page changes, indexing/canonical status, internal links, and previously visible queries. Avoid creating a replacement page.",
       "relevance_weight": 3,
-      "score": 154.5,
+      "score": 154.4,
       "signals": [
         {
           "type": "page_decay",
-          "evidence": "Impressions declined 35.9% and ranking did not improve enough to offset the loss."
+          "evidence": "Impressions declined 36.5% and ranking did not improve enough to offset the loss."
         }
       ],
       "signal_count": 1
@@ -84,22 +84,22 @@
       "confidence": "high",
       "relevance": "core20",
       "metrics": {
-        "position": 41.34,
-        "impressions": 172.0,
+        "position": 40.71,
+        "impressions": 190.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 27,
-        "position_improvement": -13.78,
-        "impressions_change_pct": 145.7
+        "observed_days": 28,
+        "position_improvement": -13.74,
+        "impressions_change_pct": 187.9
       },
-      "evidence": "Average position declined 13.8 places versus the previous 28-day window.",
+      "evidence": "Average position declined 13.7 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 3,
-      "score": 152.9,
+      "score": 153.2,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 13.8 places versus the previous 28-day window."
+          "evidence": "Average position declined 13.7 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -111,22 +111,22 @@
       "confidence": "high",
       "relevance": "core_page",
       "metrics": {
-        "position": 44.35,
-        "impressions": 141.0,
+        "position": 45.69,
+        "impressions": 144.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 28,
-        "position_improvement": -28.73,
-        "impressions_change_pct": -36.8
+        "position_improvement": -30.48,
+        "impressions_change_pct": -35.4
       },
-      "evidence": "Impressions declined 36.8% and ranking did not improve enough to offset the loss.",
+      "evidence": "Impressions declined 35.4% and ranking did not improve enough to offset the loss.",
       "recommended_action": "Review recent page changes, indexing/canonical status, internal links, and previously visible queries. Avoid creating a replacement page.",
       "relevance_weight": 3,
-      "score": 152.2,
+      "score": 152.3,
       "signals": [
         {
           "type": "page_decay",
-          "evidence": "Impressions declined 36.8% and ranking did not improve enough to offset the loss."
+          "evidence": "Impressions declined 35.4% and ranking did not improve enough to offset the loss."
         }
       ],
       "signal_count": 1
@@ -138,22 +138,22 @@
       "confidence": "high",
       "relevance": "core20",
       "metrics": {
-        "position": 52.25,
-        "impressions": 120.0,
+        "position": 52.38,
+        "impressions": 126.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 27,
-        "position_improvement": -25.0,
-        "impressions_change_pct": 100.0
+        "position_improvement": -25.99,
+        "impressions_change_pct": 121.1
       },
-      "evidence": "Average position declined 25.0 places versus the previous 28-day window.",
+      "evidence": "Average position declined 26.0 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 3,
-      "score": 151.6,
+      "score": 151.8,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 25.0 places versus the previous 28-day window."
+          "evidence": "Average position declined 26.0 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -165,22 +165,22 @@
       "confidence": "high",
       "relevance": "core_page",
       "metrics": {
-        "position": 34.06,
-        "impressions": 99.0,
+        "position": 34.29,
+        "impressions": 105.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 20,
-        "position_improvement": -17.21,
-        "impressions_change_pct": -61.0
+        "observed_days": 21,
+        "position_improvement": -17.79,
+        "impressions_change_pct": -58.0
       },
-      "evidence": "Impressions declined 61.0% and ranking did not improve enough to offset the loss.",
+      "evidence": "Impressions declined 58.0% and ranking did not improve enough to offset the loss.",
       "recommended_action": "Review recent page changes, indexing/canonical status, internal links, and previously visible queries. Avoid creating a replacement page.",
       "relevance_weight": 3,
-      "score": 151.0,
+      "score": 151.2,
       "signals": [
         {
           "type": "page_decay",
-          "evidence": "Impressions declined 61.0% and ranking did not improve enough to offset the loss."
+          "evidence": "Impressions declined 58.0% and ranking did not improve enough to offset the loss."
         }
       ],
       "signal_count": 1
@@ -192,22 +192,22 @@
       "confidence": "high",
       "relevance": "core20",
       "metrics": {
-        "position": 37.73,
-        "impressions": 85.0,
+        "position": 37.31,
+        "impressions": 89.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 19,
-        "position_improvement": -5.72,
-        "impressions_change_pct": 23.2
+        "observed_days": 20,
+        "position_improvement": -6.09,
+        "impressions_change_pct": 36.9
       },
-      "evidence": "Average position declined 5.7 places versus the previous 28-day window.",
+      "evidence": "Average position declined 6.1 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 3,
-      "score": 150.4,
+      "score": 150.6,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 5.7 places versus the previous 28-day window."
+          "evidence": "Average position declined 6.1 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -219,56 +219,25 @@
       "confidence": "high",
       "relevance": "core20",
       "metrics": {
-        "position": 46.67,
-        "impressions": 80.0,
+        "position": 46.49,
+        "impressions": 81.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 28,
-        "position_improvement": -9.84,
-        "impressions_change_pct": 70.2
+        "position_improvement": -8.67,
+        "impressions_change_pct": 80.0
       },
-      "evidence": "Average position declined 9.8 places versus the previous 28-day window.",
+      "evidence": "Average position declined 8.7 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 3,
-      "score": 150.2,
+      "score": 150.3,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 9.8 places versus the previous 28-day window."
+          "evidence": "Average position declined 8.7 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
-    },
-    {
-      "type": "striking_distance",
-      "subject": "house cleaning near me",
-      "priority": "high",
-      "confidence": "high",
-      "relevance": "core20",
-      "metrics": {
-        "position": 14.02,
-        "impressions": 59.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 28,
-        "position_improvement": -0.38,
-        "impressions_change_pct": -29.8
-      },
-      "evidence": "Average position 14.0 on 59 impressions in the current 28-day window. 59 impressions at position 14.0 with 0.00% CTR.",
-      "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
-      "relevance_weight": 3,
-      "score": 142.2,
-      "signals": [
-        {
-          "type": "striking_distance",
-          "evidence": "Average position 14.0 on 59 impressions in the current 28-day window."
-        },
-        {
-          "type": "ctr_gap",
-          "evidence": "59 impressions at position 14.0 with 0.00% CTR."
-        }
-      ],
-      "signal_count": 2
     },
     {
       "type": "striking_distance",
@@ -277,26 +246,57 @@
       "confidence": "high",
       "relevance": "core20",
       "metrics": {
-        "position": 12.6,
-        "impressions": 58.0,
+        "position": 12.87,
+        "impressions": 61.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 28,
-        "position_improvement": -0.95,
-        "impressions_change_pct": -18.3
+        "position_improvement": -1.39,
+        "impressions_change_pct": -11.6
       },
-      "evidence": "Average position 12.6 on 58 impressions in the current 28-day window. 58 impressions at position 12.6 with 0.00% CTR.",
+      "evidence": "Average position 12.9 on 61 impressions in the current 28-day window. 61 impressions at position 12.9 with 0.00% CTR.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 3,
-      "score": 142.1,
+      "score": 142.3,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 12.6 on 58 impressions in the current 28-day window."
+          "evidence": "Average position 12.9 on 61 impressions in the current 28-day window."
         },
         {
           "type": "ctr_gap",
-          "evidence": "58 impressions at position 12.6 with 0.00% CTR."
+          "evidence": "61 impressions at position 12.9 with 0.00% CTR."
+        }
+      ],
+      "signal_count": 2
+    },
+    {
+      "type": "striking_distance",
+      "subject": "house cleaning near me",
+      "priority": "high",
+      "confidence": "high",
+      "relevance": "core20",
+      "metrics": {
+        "position": 13.88,
+        "impressions": 59.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 28,
+        "position_improvement": -0.42,
+        "impressions_change_pct": -28.9
+      },
+      "evidence": "Average position 13.9 on 59 impressions in the current 28-day window. 59 impressions at position 13.9 with 0.00% CTR.",
+      "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
+      "relevance_weight": 3,
+      "score": 142.2,
+      "signals": [
+        {
+          "type": "striking_distance",
+          "evidence": "Average position 13.9 on 59 impressions in the current 28-day window."
+        },
+        {
+          "type": "ctr_gap",
+          "evidence": "59 impressions at position 13.9 with 0.00% CTR."
         }
       ],
       "signal_count": 2
@@ -308,26 +308,26 @@
       "confidence": "high",
       "relevance": "core20",
       "metrics": {
-        "position": 10.46,
+        "position": 10.67,
         "impressions": 39.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 27,
-        "position_improvement": -1.0,
-        "impressions_change_pct": -9.3
+        "position_improvement": -1.22,
+        "impressions_change_pct": -7.1
       },
-      "evidence": "Average position 10.5 on 39 impressions in the current 28-day window. 39 impressions at position 10.5 with 0.00% CTR.",
+      "evidence": "Average position 10.7 on 39 impressions in the current 28-day window. 39 impressions at position 10.7 with 0.00% CTR.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 3,
       "score": 140.7,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 10.5 on 39 impressions in the current 28-day window."
+          "evidence": "Average position 10.7 on 39 impressions in the current 28-day window."
         },
         {
           "type": "ctr_gap",
-          "evidence": "39 impressions at position 10.5 with 0.00% CTR."
+          "evidence": "39 impressions at position 10.7 with 0.00% CTR."
         }
       ],
       "signal_count": 2
@@ -339,22 +339,22 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 25.59,
-        "impressions": 182.0,
+        "position": 26.17,
+        "impressions": 194.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 28,
-        "position_improvement": -10.95,
-        "impressions_change_pct": 93.6
+        "position_improvement": -12.09,
+        "impressions_change_pct": 110.9
       },
-      "evidence": "Average position declined 10.9 places versus the previous 28-day window.",
+      "evidence": "Average position declined 12.1 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 138.1,
+      "score": 138.3,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 10.9 places versus the previous 28-day window."
+          "evidence": "Average position declined 12.1 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -366,22 +366,22 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 30.41,
-        "impressions": 164.0,
+        "position": 31.85,
+        "impressions": 171.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 27,
-        "position_improvement": -14.64,
-        "impressions_change_pct": 46.4
+        "position_improvement": -17.0,
+        "impressions_change_pct": 51.3
       },
-      "evidence": "Average position declined 14.6 places versus the previous 28-day window.",
+      "evidence": "Average position declined 17.0 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 137.7,
+      "score": 137.9,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 14.6 places versus the previous 28-day window."
+          "evidence": "Average position declined 17.0 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -393,22 +393,22 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 34.94,
-        "impressions": 78.0,
+        "position": 36.43,
+        "impressions": 83.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 27,
-        "position_improvement": -11.09,
-        "impressions_change_pct": 69.6
+        "observed_days": 28,
+        "position_improvement": -13.09,
+        "impressions_change_pct": 88.6
       },
-      "evidence": "Average position declined 11.1 places versus the previous 28-day window.",
+      "evidence": "Average position declined 13.1 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 135.1,
+      "score": 135.4,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 11.1 places versus the previous 28-day window."
+          "evidence": "Average position declined 13.1 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -420,22 +420,22 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 20.84,
-        "impressions": 74.0,
+        "position": 21.26,
+        "impressions": 77.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 24,
-        "position_improvement": -7.49,
-        "impressions_change_pct": 42.3
+        "observed_days": 25,
+        "position_improvement": -8.54,
+        "impressions_change_pct": 54.0
       },
-      "evidence": "Average position declined 7.5 places versus the previous 28-day window.",
+      "evidence": "Average position declined 8.5 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 135.0,
+      "score": 135.1,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 7.5 places versus the previous 28-day window."
+          "evidence": "Average position declined 8.5 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -447,22 +447,22 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 27.79,
-        "impressions": 67.0,
+        "position": 28.22,
+        "impressions": 73.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 19,
-        "position_improvement": -16.05,
-        "impressions_change_pct": 71.8
+        "observed_days": 20,
+        "position_improvement": -19.56,
+        "impressions_change_pct": 108.6
       },
-      "evidence": "Average position declined 16.0 places versus the previous 28-day window.",
+      "evidence": "Average position declined 19.6 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 134.6,
+      "score": 134.9,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 16.0 places versus the previous 28-day window."
+          "evidence": "Average position declined 19.6 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -474,60 +474,52 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 34.9,
-        "impressions": 61.0,
+        "position": 36.58,
+        "impressions": 72.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 17,
-        "position_improvement": -7.46,
-        "impressions_change_pct": 79.4
+        "observed_days": 18,
+        "position_improvement": -9.86,
+        "impressions_change_pct": 125.0
       },
-      "evidence": "Average position declined 7.5 places versus the previous 28-day window.",
+      "evidence": "Average position declined 9.9 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 134.3,
+      "score": 134.9,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 7.5 places versus the previous 28-day window."
+          "evidence": "Average position declined 9.9 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
     },
     {
-      "type": "striking_distance",
-      "subject": "move out cleaning",
+      "type": "ranking_decline",
+      "subject": "unit turn cleaning services",
       "priority": "high",
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 11.14,
-        "impressions": 80.0,
+        "position": 47.28,
+        "impressions": 53.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 28,
-        "position_improvement": 6.75,
-        "impressions_change_pct": 116.2
+        "observed_days": 18,
+        "position_improvement": -11.89,
+        "impressions_change_pct": 71.0
       },
-      "evidence": "Average position 11.1 on 80 impressions in the current 28-day window. 80 impressions at position 11.1 with 0.00% CTR.",
-      "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
+      "evidence": "Average position declined 11.9 places versus the previous 28-day window.",
+      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 131.2,
+      "score": 133.8,
       "signals": [
         {
-          "type": "striking_distance",
-          "evidence": "Average position 11.1 on 80 impressions in the current 28-day window."
-        },
-        {
-          "type": "ctr_gap",
-          "evidence": "80 impressions at position 11.1 with 0.00% CTR."
-        },
-        {
-          "type": "ranking_momentum",
-          "evidence": "Average position improved 6.8 places versus the previous 28-day window."
+          "type": "ranking_decline",
+          "evidence": "Average position declined 11.9 places versus the previous 28-day window."
         }
       ],
-      "signal_count": 3
+      "signal_count": 1
     },
     {
       "type": "striking_distance",
@@ -536,33 +528,64 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 10.76,
-        "impressions": 59.0,
+        "position": 11.82,
+        "impressions": 62.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 25,
-        "position_improvement": 7.94,
-        "impressions_change_pct": 78.8
+        "position_improvement": 5.59,
+        "impressions_change_pct": 93.8
       },
-      "evidence": "Average position 10.8 on 59 impressions in the current 28-day window. 59 impressions at position 10.8 with 0.00% CTR.",
+      "evidence": "Average position 11.8 on 62 impressions in the current 28-day window. 62 impressions at position 11.8 with 0.00% CTR.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 2,
-      "score": 130.2,
+      "score": 130.3,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 10.8 on 59 impressions in the current 28-day window."
+          "evidence": "Average position 11.8 on 62 impressions in the current 28-day window."
         },
         {
           "type": "ctr_gap",
-          "evidence": "59 impressions at position 10.8 with 0.00% CTR."
+          "evidence": "62 impressions at position 11.8 with 0.00% CTR."
         },
         {
           "type": "ranking_momentum",
-          "evidence": "Average position improved 7.9 places versus the previous 28-day window."
+          "evidence": "Average position improved 5.6 places versus the previous 28-day window."
         }
       ],
       "signal_count": 3
+    },
+    {
+      "type": "striking_distance",
+      "subject": "move out cleaning",
+      "priority": "high",
+      "confidence": "high",
+      "relevance": "strategic",
+      "metrics": {
+        "position": 11.09,
+        "impressions": 80.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 28,
+        "position_improvement": 4.1,
+        "impressions_change_pct": 122.2
+      },
+      "evidence": "Average position 11.1 on 80 impressions in the current 28-day window. 80 impressions at position 11.1 with 0.00% CTR.",
+      "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
+      "relevance_weight": 2,
+      "score": 128.2,
+      "signals": [
+        {
+          "type": "striking_distance",
+          "evidence": "Average position 11.1 on 80 impressions in the current 28-day window."
+        },
+        {
+          "type": "ctr_gap",
+          "evidence": "80 impressions at position 11.1 with 0.00% CTR."
+        }
+      ],
+      "signal_count": 2
     },
     {
       "type": "striking_distance",
@@ -638,7 +661,7 @@
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 27,
-        "position_improvement": -1.18,
+        "position_improvement": -1.08,
         "impressions_change_pct": -20.0
       },
       "evidence": "Average position 9.4 on 32 impressions in the current 28-day window. 32 impressions at position 9.4 with 0.00% CTR.",
@@ -664,76 +687,22 @@
       "confidence": "high",
       "relevance": "core20",
       "metrics": {
-        "position": 56.94,
-        "impressions": 239.0,
+        "position": 55.98,
+        "impressions": 238.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 28,
-        "position_improvement": 9.39,
-        "impressions_change_pct": 59.3
+        "position_improvement": 10.1,
+        "impressions_change_pct": 57.6
       },
-      "evidence": "Average position improved 9.4 places versus the previous 28-day window.",
+      "evidence": "Average position improved 10.1 places versus the previous 28-day window.",
       "recommended_action": "Protect the gain and verify the intended page is ranking.",
       "relevance_weight": 3,
       "score": 114.0,
       "signals": [
         {
           "type": "ranking_momentum",
-          "evidence": "Average position improved 9.4 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "ranking_decline",
-      "subject": "unit turn cleaning services",
-      "priority": "medium",
-      "confidence": "high",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 47.2,
-        "impressions": 49.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 17,
-        "position_improvement": -11.2,
-        "impressions_change_pct": 53.1
-      },
-      "evidence": "Average position declined 11.2 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 2,
-      "score": 113.5,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 11.2 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "ranking_decline",
-      "subject": "home cleaning services riverview fl",
-      "priority": "medium",
-      "confidence": "high",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 44.93,
-        "impressions": 46.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 27,
-        "position_improvement": -11.14,
-        "impressions_change_pct": 35.3
-      },
-      "evidence": "Average position declined 11.1 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 2,
-      "score": 113.3,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 11.1 places versus the previous 28-day window."
+          "evidence": "Average position improved 10.1 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -745,22 +714,49 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 51.14,
-        "impressions": 44.0,
+        "position": 51.91,
+        "impressions": 45.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 26,
-        "position_improvement": -21.62,
-        "impressions_change_pct": 76.0
+        "position_improvement": -22.55,
+        "impressions_change_pct": 80.0
       },
-      "evidence": "Average position declined 21.6 places versus the previous 28-day window.",
+      "evidence": "Average position declined 22.5 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 113.1,
+      "score": 113.2,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 21.6 places versus the previous 28-day window."
+          "evidence": "Average position declined 22.5 places versus the previous 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "ranking_decline",
+      "subject": "home cleaning services riverview fl",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "strategic",
+      "metrics": {
+        "position": 45.69,
+        "impressions": 45.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 27,
+        "position_improvement": -12.2,
+        "impressions_change_pct": 21.6
+      },
+      "evidence": "Average position declined 12.2 places versus the previous 28-day window.",
+      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
+      "relevance_weight": 2,
+      "score": 113.2,
+      "signals": [
+        {
+          "type": "ranking_decline",
+          "evidence": "Average position declined 12.2 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -772,22 +768,22 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 57.51,
-        "impressions": 43.0,
+        "position": 57.98,
+        "impressions": 44.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 25,
-        "position_improvement": -22.2,
-        "impressions_change_pct": 65.4
+        "position_improvement": -22.36,
+        "impressions_change_pct": 69.2
       },
-      "evidence": "Average position declined 22.2 places versus the previous 28-day window.",
+      "evidence": "Average position declined 22.4 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
       "score": 113.1,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 22.2 places versus the previous 28-day window."
+          "evidence": "Average position declined 22.4 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -799,49 +795,22 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 48.98,
-        "impressions": 42.0,
+        "position": 50.72,
+        "impressions": 43.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 16,
-        "position_improvement": -27.34,
-        "impressions_change_pct": 200.0
+        "position_improvement": -30.36,
+        "impressions_change_pct": 207.1
       },
-      "evidence": "Average position declined 27.3 places versus the previous 28-day window.",
+      "evidence": "Average position declined 30.4 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 113.0,
+      "score": 113.1,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 27.3 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "ranking_decline",
-      "subject": "home cleaning services south tampa fl",
-      "priority": "medium",
-      "confidence": "high",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 44.3,
-        "impressions": 40.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 26,
-        "position_improvement": -5.49,
-        "impressions_change_pct": 53.8
-      },
-      "evidence": "Average position declined 5.5 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 2,
-      "score": 112.8,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 5.5 places versus the previous 28-day window."
+          "evidence": "Average position declined 30.4 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -853,103 +822,22 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 24.82,
-        "impressions": 39.0,
+        "position": 24.07,
+        "impressions": 42.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 19,
-        "position_improvement": -11.82,
-        "impressions_change_pct": 160.0
+        "observed_days": 20,
+        "position_improvement": -11.93,
+        "impressions_change_pct": 200.0
       },
-      "evidence": "Average position declined 11.8 places versus the previous 28-day window.",
+      "evidence": "Average position declined 11.9 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 112.7,
+      "score": 113.0,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 11.8 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "ranking_decline",
-      "subject": "house cleaning services apollo beach fl",
-      "priority": "medium",
-      "confidence": "high",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 44.13,
-        "impressions": 39.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 24,
-        "position_improvement": -12.74,
-        "impressions_change_pct": 18.2
-      },
-      "evidence": "Average position declined 12.7 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 2,
-      "score": 112.7,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 12.7 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "ranking_decline",
-      "subject": "house cleaning services in riverview fl",
-      "priority": "medium",
-      "confidence": "high",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 52.51,
-        "impressions": 39.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 26,
-        "position_improvement": -15.18,
-        "impressions_change_pct": 62.5
-      },
-      "evidence": "Average position declined 15.2 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 2,
-      "score": 112.7,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 15.2 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "ranking_decline",
-      "subject": "deep cleaning services south tampa fl",
-      "priority": "medium",
-      "confidence": "high",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 44.84,
-        "impressions": 38.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 22,
-        "position_improvement": -5.08,
-        "impressions_change_pct": 81.0
-      },
-      "evidence": "Average position declined 5.1 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 2,
-      "score": 112.6,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 5.1 places versus the previous 28-day window."
+          "evidence": "Average position declined 11.9 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -961,22 +849,103 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 64.0,
-        "impressions": 38.0,
+        "position": 65.15,
+        "impressions": 41.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 21,
-        "position_improvement": -20.09,
-        "impressions_change_pct": 65.2
+        "position_improvement": -20.9,
+        "impressions_change_pct": 70.8
       },
-      "evidence": "Average position declined 20.1 places versus the previous 28-day window.",
+      "evidence": "Average position declined 20.9 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 112.6,
+      "score": 112.9,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 20.1 places versus the previous 28-day window."
+          "evidence": "Average position declined 20.9 places versus the previous 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "ranking_decline",
+      "subject": "house cleaning services apollo beach fl",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "strategic",
+      "metrics": {
+        "position": 44.46,
+        "impressions": 41.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 25,
+        "position_improvement": -13.43,
+        "impressions_change_pct": 28.1
+      },
+      "evidence": "Average position declined 13.4 places versus the previous 28-day window.",
+      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
+      "relevance_weight": 2,
+      "score": 112.9,
+      "signals": [
+        {
+          "type": "ranking_decline",
+          "evidence": "Average position declined 13.4 places versus the previous 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "ranking_decline",
+      "subject": "house cleaning services in riverview fl",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "strategic",
+      "metrics": {
+        "position": 52.65,
+        "impressions": 40.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 26,
+        "position_improvement": -14.82,
+        "impressions_change_pct": 66.7
+      },
+      "evidence": "Average position declined 14.8 places versus the previous 28-day window.",
+      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
+      "relevance_weight": 2,
+      "score": 112.8,
+      "signals": [
+        {
+          "type": "ranking_decline",
+          "evidence": "Average position declined 14.8 places versus the previous 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "ranking_decline",
+      "subject": "home cleaning services south tampa fl",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "strategic",
+      "metrics": {
+        "position": 45.26,
+        "impressions": 39.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 26,
+        "position_improvement": -7.85,
+        "impressions_change_pct": 44.4
+      },
+      "evidence": "Average position declined 7.9 places versus the previous 28-day window.",
+      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
+      "relevance_weight": 2,
+      "score": 112.7,
+      "signals": [
+        {
+          "type": "ranking_decline",
+          "evidence": "Average position declined 7.9 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -988,49 +957,22 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 52.76,
+        "position": 52.68,
         "impressions": 37.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 25,
-        "position_improvement": -17.39,
+        "position_improvement": -17.31,
         "impressions_change_pct": 5.7
       },
-      "evidence": "Average position declined 17.4 places versus the previous 28-day window.",
+      "evidence": "Average position declined 17.3 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
       "score": 112.5,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 17.4 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "ranking_decline",
-      "subject": "cleaning service riverview fl",
-      "priority": "medium",
-      "confidence": "high",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 60.6,
-        "impressions": 35.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 20,
-        "position_improvement": -19.5,
-        "impressions_change_pct": 250.0
-      },
-      "evidence": "Average position declined 19.5 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 2,
-      "score": 112.4,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 19.5 places versus the previous 28-day window."
+          "evidence": "Average position declined 17.3 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -1047,17 +989,17 @@
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 19,
-        "position_improvement": -18.27,
+        "position_improvement": -18.79,
         "impressions_change_pct": 39.1
       },
-      "evidence": "Average position declined 18.3 places versus the previous 28-day window.",
+      "evidence": "Average position declined 18.8 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
       "score": 112.0,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 18.3 places versus the previous 28-day window."
+          "evidence": "Average position declined 18.8 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -1069,49 +1011,22 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 49.32,
-        "impressions": 31.0,
+        "position": 49.4,
+        "impressions": 30.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 23,
-        "position_improvement": -8.94,
-        "impressions_change_pct": 19.2
+        "observed_days": 22,
+        "position_improvement": -9.44,
+        "impressions_change_pct": 15.4
       },
-      "evidence": "Average position declined 8.9 places versus the previous 28-day window.",
+      "evidence": "Average position declined 9.4 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 111.9,
+      "score": 111.8,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 8.9 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "ranking_decline",
-      "subject": "cleaning services brandon fl",
-      "priority": "medium",
-      "confidence": "medium",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 59.96,
-        "impressions": 27.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 19,
-        "position_improvement": -10.66,
-        "impressions_change_pct": 17.4
-      },
-      "evidence": "Average position declined 10.7 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 2,
-      "score": 111.5,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 10.7 places versus the previous 28-day window."
+          "evidence": "Average position declined 9.4 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -1123,22 +1038,22 @@
       "confidence": "high",
       "relevance": "core20",
       "metrics": {
-        "position": 38.07,
-        "impressions": 116.0,
+        "position": 37.99,
+        "impressions": 125.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 28,
-        "position_improvement": 8.0,
-        "impressions_change_pct": 58.9
+        "position_improvement": 7.02,
+        "impressions_change_pct": 64.5
       },
-      "evidence": "Average position improved 8.0 places versus the previous 28-day window.",
+      "evidence": "Average position improved 7.0 places versus the previous 28-day window.",
       "recommended_action": "Protect the gain and verify the intended page is ranking.",
       "relevance_weight": 3,
-      "score": 111.5,
+      "score": 111.8,
       "signals": [
         {
           "type": "ranking_momentum",
-          "evidence": "Average position improved 8.0 places versus the previous 28-day window."
+          "evidence": "Average position improved 7.0 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -1150,49 +1065,22 @@
       "confidence": "medium",
       "relevance": "strategic",
       "metrics": {
-        "position": 52.85,
-        "impressions": 26.0,
+        "position": 53.38,
+        "impressions": 29.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 18,
-        "position_improvement": -15.62,
-        "impressions_change_pct": 100.0
+        "observed_days": 19,
+        "position_improvement": -16.21,
+        "impressions_change_pct": 141.7
       },
-      "evidence": "Average position declined 15.6 places versus the previous 28-day window.",
+      "evidence": "Average position declined 16.2 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 111.3,
+      "score": 111.7,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 15.6 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "ranking_decline",
-      "subject": "cleaning services wesley chapel",
-      "priority": "medium",
-      "confidence": "medium",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 33.24,
-        "impressions": 25.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 16,
-        "position_improvement": -17.19,
-        "impressions_change_pct": -40.5
-      },
-      "evidence": "Average position declined 17.2 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 2,
-      "score": 111.2,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 17.2 places versus the previous 28-day window."
+          "evidence": "Average position declined 16.2 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -1204,29 +1092,56 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 12.13,
-        "impressions": 45.0,
+        "position": 12.47,
+        "impressions": 47.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 27,
-        "position_improvement": 1.75,
-        "impressions_change_pct": -13.5
+        "observed_days": 28,
+        "position_improvement": 1.37,
+        "impressions_change_pct": -6.0
       },
-      "evidence": "45 impressions at position 12.1 with 0.00% CTR. Average position 12.1 on 45 impressions in the current 28-day window.",
+      "evidence": "47 impressions at position 12.5 with 0.00% CTR. Average position 12.5 on 47 impressions in the current 28-day window.",
       "recommended_action": "Review search-snippet and intent alignment; improve title/meta messaging and page relevance before expanding scope.",
       "relevance_weight": 2,
-      "score": 111.2,
+      "score": 111.4,
       "signals": [
         {
           "type": "ctr_gap",
-          "evidence": "45 impressions at position 12.1 with 0.00% CTR."
+          "evidence": "47 impressions at position 12.5 with 0.00% CTR."
         },
         {
           "type": "striking_distance",
-          "evidence": "Average position 12.1 on 45 impressions in the current 28-day window."
+          "evidence": "Average position 12.5 on 47 impressions in the current 28-day window."
         }
       ],
       "signal_count": 2
+    },
+    {
+      "type": "ranking_decline",
+      "subject": "cleaning services brandon fl",
+      "priority": "medium",
+      "confidence": "medium",
+      "relevance": "strategic",
+      "metrics": {
+        "position": 60.04,
+        "impressions": 26.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 18,
+        "position_improvement": -10.78,
+        "impressions_change_pct": 13.0
+      },
+      "evidence": "Average position declined 10.8 places versus the previous 28-day window.",
+      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
+      "relevance_weight": 2,
+      "score": 111.3,
+      "signals": [
+        {
+          "type": "ranking_decline",
+          "evidence": "Average position declined 10.8 places versus the previous 28-day window."
+        }
+      ],
+      "signal_count": 1
     },
     {
       "type": "ctr_gap",
@@ -1235,53 +1150,53 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 14.74,
-        "impressions": 42.0,
+        "position": 14.35,
+        "impressions": 43.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 25,
-        "position_improvement": 1.14,
-        "impressions_change_pct": -30.0
+        "position_improvement": 1.2,
+        "impressions_change_pct": -25.9
       },
-      "evidence": "42 impressions at position 14.7 with 0.00% CTR. Average position 14.7 on 42 impressions in the current 28-day window.",
+      "evidence": "43 impressions at position 14.3 with 0.00% CTR. Average position 14.3 on 43 impressions in the current 28-day window.",
       "recommended_action": "Review search-snippet and intent alignment; improve title/meta messaging and page relevance before expanding scope.",
       "relevance_weight": 2,
-      "score": 111.0,
+      "score": 111.1,
       "signals": [
         {
           "type": "ctr_gap",
-          "evidence": "42 impressions at position 14.7 with 0.00% CTR."
+          "evidence": "43 impressions at position 14.3 with 0.00% CTR."
         },
         {
           "type": "striking_distance",
-          "evidence": "Average position 14.7 on 42 impressions in the current 28-day window."
+          "evidence": "Average position 14.3 on 43 impressions in the current 28-day window."
         }
       ],
       "signal_count": 2
     },
     {
       "type": "ranking_decline",
-      "subject": "move in cleaning service wesley chapel fl",
+      "subject": "cleaning services wesley chapel",
       "priority": "medium",
       "confidence": "medium",
       "relevance": "strategic",
       "metrics": {
-        "position": 39.27,
-        "impressions": 22.0,
+        "position": 35.09,
+        "impressions": 23.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 21,
-        "position_improvement": -6.36,
-        "impressions_change_pct": -4.3
+        "observed_days": 15,
+        "position_improvement": -19.23,
+        "impressions_change_pct": -47.7
       },
-      "evidence": "Average position declined 6.4 places versus the previous 28-day window.",
+      "evidence": "Average position declined 19.2 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 2,
-      "score": 110.7,
+      "score": 110.9,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 6.4 places versus the previous 28-day window."
+          "evidence": "Average position declined 19.2 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -1293,29 +1208,56 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 12.29,
-        "impressions": 38.0,
+        "position": 12.41,
+        "impressions": 39.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 19,
-        "position_improvement": -0.64,
-        "impressions_change_pct": 123.5
+        "position_improvement": -0.99,
+        "impressions_change_pct": 105.3
       },
-      "evidence": "38 impressions at position 12.3 with 0.00% CTR. Average position 12.3 on 38 impressions in the current 28-day window.",
+      "evidence": "39 impressions at position 12.4 with 0.00% CTR. Average position 12.4 on 39 impressions in the current 28-day window.",
       "recommended_action": "Review search-snippet and intent alignment; improve title/meta messaging and page relevance before expanding scope.",
       "relevance_weight": 2,
-      "score": 110.6,
+      "score": 110.7,
       "signals": [
         {
           "type": "ctr_gap",
-          "evidence": "38 impressions at position 12.3 with 0.00% CTR."
+          "evidence": "39 impressions at position 12.4 with 0.00% CTR."
         },
         {
           "type": "striking_distance",
-          "evidence": "Average position 12.3 on 38 impressions in the current 28-day window."
+          "evidence": "Average position 12.4 on 39 impressions in the current 28-day window."
         }
       ],
       "signal_count": 2
+    },
+    {
+      "type": "ranking_decline",
+      "subject": "move in cleaning service wesley chapel fl",
+      "priority": "medium",
+      "confidence": "medium",
+      "relevance": "strategic",
+      "metrics": {
+        "position": 38.73,
+        "impressions": 22.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 21,
+        "position_improvement": -5.9,
+        "impressions_change_pct": -8.3
+      },
+      "evidence": "Average position declined 5.9 places versus the previous 28-day window.",
+      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
+      "relevance_weight": 2,
+      "score": 110.7,
+      "signals": [
+        {
+          "type": "ranking_decline",
+          "evidence": "Average position declined 5.9 places versus the previous 28-day window."
+        }
+      ],
+      "signal_count": 1
     },
     {
       "type": "ctr_gap",
@@ -1349,60 +1291,6 @@
       "signal_count": 2
     },
     {
-      "type": "ranking_decline",
-      "subject": "tampa commercial cleaning services",
-      "priority": "medium",
-      "confidence": "medium",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 75.86,
-        "impressions": 21.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 12,
-        "position_improvement": -6.86,
-        "impressions_change_pct": -8.7
-      },
-      "evidence": "Average position declined 6.9 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 2,
-      "score": 110.6,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 6.9 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "ranking_decline",
-      "subject": "window cleaning tampa fl",
-      "priority": "medium",
-      "confidence": "medium",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 65.1,
-        "impressions": 20.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 14,
-        "position_improvement": -10.01,
-        "impressions_change_pct": -9.1
-      },
-      "evidence": "Average position declined 10.0 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 2,
-      "score": 110.4,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 10.0 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
       "type": "striking_distance",
       "subject": "deep cleaning",
       "priority": "medium",
@@ -1414,8 +1302,8 @@
         "clicks": 1.0,
         "ctr_percent": 1.43,
         "observed_days": 16,
-        "position_improvement": 4.36,
-        "impressions_change_pct": 45.8
+        "position_improvement": -2.18,
+        "impressions_change_pct": 62.8
       },
       "evidence": "Average position 15.6 on 70 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
@@ -1431,108 +1319,54 @@
     },
     {
       "type": "striking_distance",
-      "subject": "move out cleaning services",
+      "subject": "house cleaning services",
       "priority": "medium",
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 15.98,
-        "impressions": 48.0,
+        "position": 16.53,
+        "impressions": 47.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 26,
-        "position_improvement": -0.56,
-        "impressions_change_pct": 45.5
+        "observed_days": 28,
+        "position_improvement": -3.22,
+        "impressions_change_pct": -4.1
       },
-      "evidence": "Average position 16.0 on 48 impressions in the current 28-day window.",
+      "evidence": "Average position 16.5 on 47 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 2,
       "score": 103.4,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 16.0 on 48 impressions in the current 28-day window."
+          "evidence": "Average position 16.5 on 47 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
     },
     {
       "type": "striking_distance",
-      "subject": "house cleaning services",
+      "subject": "move out cleaning services",
       "priority": "medium",
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 16.74,
-        "impressions": 46.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 28,
-        "position_improvement": -3.11,
-        "impressions_change_pct": -11.5
-      },
-      "evidence": "Average position 16.7 on 46 impressions in the current 28-day window.",
-      "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
-      "relevance_weight": 2,
-      "score": 103.3,
-      "signals": [
-        {
-          "type": "striking_distance",
-          "evidence": "Average position 16.7 on 46 impressions in the current 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "striking_distance",
-      "subject": "cleaning services",
-      "priority": "medium",
-      "confidence": "high",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 16.49,
-        "impressions": 41.0,
+        "position": 15.73,
+        "impressions": 48.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 26,
-        "position_improvement": -2.58,
-        "impressions_change_pct": -24.1
+        "position_improvement": -0.19,
+        "impressions_change_pct": 37.1
       },
-      "evidence": "Average position 16.5 on 41 impressions in the current 28-day window.",
+      "evidence": "Average position 15.7 on 48 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 2,
-      "score": 102.9,
+      "score": 103.4,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 16.5 on 41 impressions in the current 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "striking_distance",
-      "subject": "move out cleaning services near me",
-      "priority": "medium",
-      "confidence": "high",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 16.93,
-        "impressions": 40.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 25,
-        "position_improvement": -1.55,
-        "impressions_change_pct": 400.0
-      },
-      "evidence": "Average position 16.9 on 40 impressions in the current 28-day window.",
-      "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
-      "relevance_weight": 2,
-      "score": 102.8,
-      "signals": [
-        {
-          "type": "striking_distance",
-          "evidence": "Average position 16.9 on 40 impressions in the current 28-day window."
+          "evidence": "Average position 15.7 on 48 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
@@ -1544,22 +1378,103 @@
       "confidence": "high",
       "relevance": "discovered",
       "metrics": {
-        "position": 22.8,
-        "impressions": 163.0,
+        "position": 23.07,
+        "impressions": 173.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 26,
-        "position_improvement": -10.76,
-        "impressions_change_pct": 106.3
+        "observed_days": 27,
+        "position_improvement": -11.62,
+        "impressions_change_pct": 130.7
       },
-      "evidence": "Average position declined 10.8 places versus the previous 28-day window.",
+      "evidence": "Average position declined 11.6 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 1,
-      "score": 102.7,
+      "score": 102.9,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 10.8 places versus the previous 28-day window."
+          "evidence": "Average position declined 11.6 places versus the previous 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "striking_distance",
+      "subject": "cleaning services",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "strategic",
+      "metrics": {
+        "position": 16.57,
+        "impressions": 40.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 26,
+        "position_improvement": -2.72,
+        "impressions_change_pct": -24.5
+      },
+      "evidence": "Average position 16.6 on 40 impressions in the current 28-day window.",
+      "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
+      "relevance_weight": 2,
+      "score": 102.8,
+      "signals": [
+        {
+          "type": "striking_distance",
+          "evidence": "Average position 16.6 on 40 impressions in the current 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "striking_distance",
+      "subject": "move out cleaning services near me",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "strategic",
+      "metrics": {
+        "position": 16.69,
+        "impressions": 39.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 25,
+        "position_improvement": -0.69,
+        "impressions_change_pct": 333.3
+      },
+      "evidence": "Average position 16.7 on 39 impressions in the current 28-day window.",
+      "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
+      "relevance_weight": 2,
+      "score": 102.7,
+      "signals": [
+        {
+          "type": "striking_distance",
+          "evidence": "Average position 16.7 on 39 impressions in the current 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "ranking_decline",
+      "subject": "apartment common area cleaning",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "discovered",
+      "metrics": {
+        "position": 35.4,
+        "impressions": 133.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 27,
+        "position_improvement": -21.95,
+        "impressions_change_pct": 303.0
+      },
+      "evidence": "Average position declined 21.9 places versus the previous 28-day window.",
+      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
+      "relevance_weight": 1,
+      "score": 102.0,
+      "signals": [
+        {
+          "type": "ranking_decline",
+          "evidence": "Average position declined 21.9 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -1592,33 +1507,6 @@
       "signal_count": 1
     },
     {
-      "type": "ranking_decline",
-      "subject": "apartment common area cleaning",
-      "priority": "medium",
-      "confidence": "high",
-      "relevance": "discovered",
-      "metrics": {
-        "position": 33.1,
-        "impressions": 116.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 26,
-        "position_improvement": -17.99,
-        "impressions_change_pct": 213.5
-      },
-      "evidence": "Average position declined 18.0 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 1,
-      "score": 101.5,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 18.0 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
       "type": "striking_distance",
       "subject": "restroom cleaning services",
       "priority": "medium",
@@ -1646,6 +1534,33 @@
       "signal_count": 1
     },
     {
+      "type": "ranking_decline",
+      "subject": "apartment community cleaning",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "discovered",
+      "metrics": {
+        "position": 28.2,
+        "impressions": 100.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 25,
+        "position_improvement": -9.83,
+        "impressions_change_pct": 233.3
+      },
+      "evidence": "Average position declined 9.8 places versus the previous 28-day window.",
+      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
+      "relevance_weight": 1,
+      "score": 101.0,
+      "signals": [
+        {
+          "type": "ranking_decline",
+          "evidence": "Average position declined 9.8 places versus the previous 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
       "type": "striking_distance",
       "subject": "apartment cleaning services near me",
       "priority": "medium",
@@ -1657,8 +1572,8 @@
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 18,
-        "position_improvement": -1.59,
-        "impressions_change_pct": 35.3
+        "position_improvement": -1.82,
+        "impressions_change_pct": 53.3
       },
       "evidence": "Average position 16.4 on 23 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
@@ -1673,55 +1588,28 @@
       "signal_count": 1
     },
     {
-      "type": "ranking_decline",
-      "subject": "apartment community cleaning",
-      "priority": "medium",
-      "confidence": "high",
-      "relevance": "discovered",
-      "metrics": {
-        "position": 27.9,
-        "impressions": 95.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 24,
-        "position_improvement": -8.15,
-        "impressions_change_pct": 196.9
-      },
-      "evidence": "Average position declined 8.1 places versus the previous 28-day window.",
-      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
-      "relevance_weight": 1,
-      "score": 100.8,
-      "signals": [
-        {
-          "type": "ranking_decline",
-          "evidence": "Average position declined 8.1 places versus the previous 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
       "type": "striking_distance",
       "subject": "commercial cleaning services",
       "priority": "medium",
       "confidence": "medium",
       "relevance": "strategic",
       "metrics": {
-        "position": 12.76,
+        "position": 12.48,
         "impressions": 21.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 18,
-        "position_improvement": 1.49,
-        "impressions_change_pct": 5.0
+        "position_improvement": 1.85,
+        "impressions_change_pct": 0.0
       },
-      "evidence": "Average position 12.8 on 21 impressions in the current 28-day window.",
+      "evidence": "Average position 12.5 on 21 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 2,
       "score": 100.6,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 12.8 on 21 impressions in the current 28-day window."
+          "evidence": "Average position 12.5 on 21 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
@@ -1733,22 +1621,22 @@
       "confidence": "medium",
       "relevance": "strategic",
       "metrics": {
-        "position": 10.85,
-        "impressions": 20.0,
+        "position": 10.81,
+        "impressions": 21.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 14,
-        "position_improvement": -2.37,
-        "impressions_change_pct": -25.9
+        "observed_days": 15,
+        "position_improvement": -2.33,
+        "impressions_change_pct": -22.2
       },
-      "evidence": "Average position 10.8 on 20 impressions in the current 28-day window.",
+      "evidence": "Average position 10.8 on 21 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 2,
-      "score": 100.4,
+      "score": 100.6,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 10.8 on 20 impressions in the current 28-day window."
+          "evidence": "Average position 10.8 on 21 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
@@ -1787,22 +1675,80 @@
       "confidence": "medium",
       "relevance": "strategic",
       "metrics": {
-        "position": 18.83,
+        "position": 18.89,
+        "impressions": 19.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 17,
+        "position_improvement": 3.01,
+        "impressions_change_pct": -9.5
+      },
+      "evidence": "Average position 18.9 on 19 impressions in the current 28-day window.",
+      "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
+      "relevance_weight": 2,
+      "score": 100.2,
+      "signals": [
+        {
+          "type": "striking_distance",
+          "evidence": "Average position 18.9 on 19 impressions in the current 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "ranking_decline",
+      "subject": "airbnb turnover service",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "discovered",
+      "metrics": {
+        "position": 12.84,
+        "impressions": 32.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 17,
+        "position_improvement": -5.13,
+        "impressions_change_pct": 52.4
+      },
+      "evidence": "Average position declined 5.1 places versus the previous 28-day window. Average position 12.8 on 32 impressions in the current 28-day window.",
+      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
+      "relevance_weight": 1,
+      "score": 100.0,
+      "signals": [
+        {
+          "type": "ranking_decline",
+          "evidence": "Average position declined 5.1 places versus the previous 28-day window."
+        },
+        {
+          "type": "striking_distance",
+          "evidence": "Average position 12.8 on 32 impressions in the current 28-day window."
+        }
+      ],
+      "signal_count": 2
+    },
+    {
+      "type": "striking_distance",
+      "subject": "commercial cleaning near me",
+      "priority": "medium",
+      "confidence": "medium",
+      "relevance": "strategic",
+      "metrics": {
+        "position": 15.28,
         "impressions": 18.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 16,
-        "position_improvement": 3.9,
-        "impressions_change_pct": -18.2
+        "position_improvement": -2.28,
+        "impressions_change_pct": 12.5
       },
-      "evidence": "Average position 18.8 on 18 impressions in the current 28-day window.",
+      "evidence": "Average position 15.3 on 18 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 2,
       "score": 100.0,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 18.8 on 18 impressions in the current 28-day window."
+          "evidence": "Average position 15.3 on 18 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
@@ -1814,49 +1760,22 @@
       "confidence": "medium",
       "relevance": "strategic",
       "metrics": {
-        "position": 7.12,
-        "impressions": 17.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 6,
-        "position_improvement": -0.17,
-        "impressions_change_pct": -19.0
-      },
-      "evidence": "Average position 7.1 on 17 impressions in the current 28-day window.",
-      "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
-      "relevance_weight": 2,
-      "score": 99.8,
-      "signals": [
-        {
-          "type": "striking_distance",
-          "evidence": "Average position 7.1 on 17 impressions in the current 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "striking_distance",
-      "subject": "commercial cleaning near me",
-      "priority": "medium",
-      "confidence": "medium",
-      "relevance": "strategic",
-      "metrics": {
-        "position": 15.5,
+        "position": 7.31,
         "impressions": 16.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 15,
-        "position_improvement": -1.83,
-        "impressions_change_pct": -11.1
+        "observed_days": 5,
+        "position_improvement": -0.49,
+        "impressions_change_pct": -27.3
       },
-      "evidence": "Average position 15.5 on 16 impressions in the current 28-day window.",
+      "evidence": "Average position 7.3 on 16 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 2,
       "score": 99.6,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 15.5 on 16 impressions in the current 28-day window."
+          "evidence": "Average position 7.3 on 16 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
@@ -1895,22 +1814,22 @@
       "confidence": "high",
       "relevance": "discovered",
       "metrics": {
-        "position": 25.47,
-        "impressions": 49.0,
+        "position": 25.16,
+        "impressions": 50.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 15,
-        "position_improvement": -12.23,
-        "impressions_change_pct": -2.0
+        "observed_days": 16,
+        "position_improvement": -11.88,
+        "impressions_change_pct": 6.4
       },
-      "evidence": "Average position declined 12.2 places versus the previous 28-day window.",
+      "evidence": "Average position declined 11.9 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 1,
-      "score": 98.5,
+      "score": 98.6,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 12.2 places versus the previous 28-day window."
+          "evidence": "Average position declined 11.9 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -1949,22 +1868,22 @@
       "confidence": "medium",
       "relevance": "strategic",
       "metrics": {
-        "position": 16.2,
+        "position": 16.5,
         "impressions": 10.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 6,
-        "position_improvement": -1.42,
-        "impressions_change_pct": 11.1
+        "position_improvement": -2.0,
+        "impressions_change_pct": 0.0
       },
-      "evidence": "Average position 16.2 on 10 impressions in the current 28-day window.",
+      "evidence": "Average position 16.5 on 10 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 2,
       "score": 98.0,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 16.2 on 10 impressions in the current 28-day window."
+          "evidence": "Average position 16.5 on 10 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
@@ -1998,27 +1917,54 @@
     },
     {
       "type": "ranking_decline",
-      "subject": "home cleaning apollo beach fl",
+      "subject": "event center cleaning service",
       "priority": "medium",
-      "confidence": "medium",
+      "confidence": "high",
       "relevance": "discovered",
       "metrics": {
-        "position": 55.38,
-        "impressions": 29.0,
+        "position": 66.28,
+        "impressions": 39.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 25,
-        "position_improvement": -17.28,
-        "impressions_change_pct": -3.3
+        "observed_days": 23,
+        "position_improvement": -27.88,
+        "impressions_change_pct": 290.0
       },
-      "evidence": "Average position declined 17.3 places versus the previous 28-day window.",
+      "evidence": "Average position declined 27.9 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 1,
-      "score": 96.7,
+      "score": 97.7,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 17.3 places versus the previous 28-day window."
+          "evidence": "Average position declined 27.9 places versus the previous 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "ranking_decline",
+      "subject": "home cleaning apollo beach fl",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "discovered",
+      "metrics": {
+        "position": 54.67,
+        "impressions": 30.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 26,
+        "position_improvement": -16.12,
+        "impressions_change_pct": 3.4
+      },
+      "evidence": "Average position declined 16.1 places versus the previous 28-day window.",
+      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
+      "relevance_weight": 1,
+      "score": 96.8,
+      "signals": [
+        {
+          "type": "ranking_decline",
+          "evidence": "Average position declined 16.1 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -2030,22 +1976,22 @@
       "confidence": "medium",
       "relevance": "discovered",
       "metrics": {
-        "position": 48.88,
-        "impressions": 25.0,
+        "position": 48.77,
+        "impressions": 26.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 17,
-        "position_improvement": -5.88,
-        "impressions_change_pct": 4.2
+        "observed_days": 18,
+        "position_improvement": -5.77,
+        "impressions_change_pct": 8.3
       },
-      "evidence": "Average position declined 5.9 places versus the previous 28-day window.",
+      "evidence": "Average position declined 5.8 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 1,
-      "score": 96.2,
+      "score": 96.3,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 5.9 places versus the previous 28-day window."
+          "evidence": "Average position declined 5.8 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -2057,22 +2003,22 @@
       "confidence": "medium",
       "relevance": "discovered",
       "metrics": {
-        "position": 20.68,
-        "impressions": 25.0,
+        "position": 20.58,
+        "impressions": 26.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 12,
-        "position_improvement": -6.56,
-        "impressions_change_pct": 56.2
+        "position_improvement": -6.19,
+        "impressions_change_pct": 44.4
       },
-      "evidence": "Average position declined 6.6 places versus the previous 28-day window.",
+      "evidence": "Average position declined 6.2 places versus the previous 28-day window.",
       "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
       "relevance_weight": 1,
-      "score": 96.2,
+      "score": 96.3,
       "signals": [
         {
           "type": "ranking_decline",
-          "evidence": "Average position declined 6.6 places versus the previous 28-day window."
+          "evidence": "Average position declined 6.2 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -2084,22 +2030,49 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 47.06,
-        "impressions": 85.0,
+        "position": 46.82,
+        "impressions": 87.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 25,
-        "position_improvement": 9.86,
-        "impressions_change_pct": 11.8
+        "position_improvement": 9.07,
+        "impressions_change_pct": 16.0
       },
-      "evidence": "Average position improved 9.9 places versus the previous 28-day window.",
+      "evidence": "Average position improved 9.1 places versus the previous 28-day window.",
       "recommended_action": "Protect the gain and verify the intended page is ranking.",
       "relevance_weight": 2,
-      "score": 95.4,
+      "score": 95.5,
       "signals": [
         {
           "type": "ranking_momentum",
-          "evidence": "Average position improved 9.9 places versus the previous 28-day window."
+          "evidence": "Average position improved 9.1 places versus the previous 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "ranking_decline",
+      "subject": "post construction cleaning",
+      "priority": "medium",
+      "confidence": "medium",
+      "relevance": "discovered",
+      "metrics": {
+        "position": 19.45,
+        "impressions": 20.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 12,
+        "position_improvement": -6.57,
+        "impressions_change_pct": -20.0
+      },
+      "evidence": "Average position declined 6.6 places versus the previous 28-day window.",
+      "recommended_action": "Inspect query-to-page alignment, recent SEO events, competing pages, and snippet/content changes before a targeted correction.",
+      "relevance_weight": 1,
+      "score": 95.4,
+      "signals": [
+        {
+          "type": "ranking_decline",
+          "evidence": "Average position declined 6.6 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -2111,22 +2084,22 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 58.78,
-        "impressions": 49.0,
+        "position": 57.2,
+        "impressions": 46.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 12,
-        "position_improvement": 8.29,
-        "impressions_change_pct": -46.2
+        "position_improvement": 10.27,
+        "impressions_change_pct": -52.1
       },
-      "evidence": "Average position improved 8.3 places versus the previous 28-day window.",
+      "evidence": "Average position improved 10.3 places versus the previous 28-day window.",
       "recommended_action": "Protect the gain and verify the intended page is ranking.",
       "relevance_weight": 2,
-      "score": 93.5,
+      "score": 93.3,
       "signals": [
         {
           "type": "ranking_momentum",
-          "evidence": "Average position improved 8.3 places versus the previous 28-day window."
+          "evidence": "Average position improved 10.3 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -2138,22 +2111,22 @@
       "confidence": "high",
       "relevance": "strategic",
       "metrics": {
-        "position": 40.27,
-        "impressions": 45.0,
+        "position": 40.2,
+        "impressions": 46.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 24,
-        "position_improvement": 9.35,
-        "impressions_change_pct": 32.4
+        "observed_days": 25,
+        "position_improvement": 9.68,
+        "impressions_change_pct": 39.4
       },
-      "evidence": "Average position improved 9.3 places versus the previous 28-day window.",
+      "evidence": "Average position improved 9.7 places versus the previous 28-day window.",
       "recommended_action": "Protect the gain and verify the intended page is ranking.",
       "relevance_weight": 2,
-      "score": 93.2,
+      "score": 93.3,
       "signals": [
         {
           "type": "ranking_momentum",
-          "evidence": "Average position improved 9.3 places versus the previous 28-day window."
+          "evidence": "Average position improved 9.7 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -2165,22 +2138,76 @@
       "confidence": "medium",
       "relevance": "discovered",
       "metrics": {
-        "position": 12.24,
-        "impressions": 159.0,
+        "position": 12.23,
+        "impressions": 155.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 8,
-        "position_improvement": -2.67,
-        "impressions_change_pct": -23.6
+        "observed_days": 7,
+        "position_improvement": -2.75,
+        "impressions_change_pct": -24.8
       },
-      "evidence": "Average position 12.2 on 159 impressions in the current 28-day window.",
+      "evidence": "Average position 12.2 on 155 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 1,
-      "score": 92.6,
+      "score": 92.5,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 12.2 on 159 impressions in the current 28-day window."
+          "evidence": "Average position 12.2 on 155 impressions in the current 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "ranking_momentum",
+      "subject": "office cleaning services in tampa fl",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "strategic",
+      "metrics": {
+        "position": 60.94,
+        "impressions": 34.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 21,
+        "position_improvement": 5.34,
+        "impressions_change_pct": 36.0
+      },
+      "evidence": "Average position improved 5.3 places versus the previous 28-day window.",
+      "recommended_action": "Protect the gain and verify the intended page is ranking.",
+      "relevance_weight": 2,
+      "score": 92.3,
+      "signals": [
+        {
+          "type": "ranking_momentum",
+          "evidence": "Average position improved 5.3 places versus the previous 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "ranking_momentum",
+      "subject": "office cleaning service tampa fl",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "strategic",
+      "metrics": {
+        "position": 64.23,
+        "impressions": 30.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 19,
+        "position_improvement": 7.81,
+        "impressions_change_pct": 15.4
+      },
+      "evidence": "Average position improved 7.8 places versus the previous 28-day window.",
+      "recommended_action": "Protect the gain and verify the intended page is ranking.",
+      "relevance_weight": 2,
+      "score": 91.8,
+      "signals": [
+        {
+          "type": "ranking_momentum",
+          "evidence": "Average position improved 7.8 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -2192,22 +2219,22 @@
       "confidence": "medium",
       "relevance": "strategic",
       "metrics": {
-        "position": 57.96,
-        "impressions": 24.0,
+        "position": 58.54,
+        "impressions": 26.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 19,
-        "position_improvement": 9.36,
-        "impressions_change_pct": 9.1
+        "observed_days": 20,
+        "position_improvement": 8.46,
+        "impressions_change_pct": 23.8
       },
-      "evidence": "Average position improved 9.4 places versus the previous 28-day window.",
+      "evidence": "Average position improved 8.5 places versus the previous 28-day window.",
       "recommended_action": "Protect the gain and verify the intended page is ranking.",
       "relevance_weight": 2,
-      "score": 91.0,
+      "score": 91.3,
       "signals": [
         {
           "type": "ranking_momentum",
-          "evidence": "Average position improved 9.4 places versus the previous 28-day window."
+          "evidence": "Average position improved 8.5 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -2219,22 +2246,22 @@
       "confidence": "medium",
       "relevance": "strategic",
       "metrics": {
-        "position": 54.33,
-        "impressions": 24.0,
+        "position": 53.95,
+        "impressions": 22.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 12,
-        "position_improvement": 6.11,
-        "impressions_change_pct": -38.5
+        "observed_days": 11,
+        "position_improvement": 5.55,
+        "impressions_change_pct": -42.1
       },
-      "evidence": "Average position improved 6.1 places versus the previous 28-day window.",
+      "evidence": "Average position improved 5.5 places versus the previous 28-day window.",
       "recommended_action": "Protect the gain and verify the intended page is ranking.",
       "relevance_weight": 2,
-      "score": 91.0,
+      "score": 90.7,
       "signals": [
         {
           "type": "ranking_momentum",
-          "evidence": "Average position improved 6.1 places versus the previous 28-day window."
+          "evidence": "Average position improved 5.5 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
@@ -2246,22 +2273,22 @@
       "confidence": "high",
       "relevance": "discovered",
       "metrics": {
-        "position": 13.21,
-        "impressions": 70.0,
+        "position": 14.07,
+        "impressions": 72.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 23,
-        "position_improvement": 1.76,
+        "position_improvement": 0.62,
         "impressions_change_pct": 100.0
       },
-      "evidence": "Average position 13.2 on 70 impressions in the current 28-day window.",
+      "evidence": "Average position 14.1 on 72 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 1,
-      "score": 89.8,
+      "score": 89.9,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 13.2 on 70 impressions in the current 28-day window."
+          "evidence": "Average position 14.1 on 72 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
@@ -2273,22 +2300,22 @@
       "confidence": "high",
       "relevance": "discovered",
       "metrics": {
-        "position": 15.49,
-        "impressions": 51.0,
+        "position": 15.66,
+        "impressions": 53.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 21,
-        "position_improvement": 2.48,
-        "impressions_change_pct": 54.5
+        "observed_days": 22,
+        "position_improvement": 1.11,
+        "impressions_change_pct": 71.0
       },
-      "evidence": "Average position 15.5 on 51 impressions in the current 28-day window.",
+      "evidence": "Average position 15.7 on 53 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 1,
-      "score": 88.7,
+      "score": 88.8,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 15.5 on 51 impressions in the current 28-day window."
+          "evidence": "Average position 15.7 on 53 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
@@ -2305,8 +2332,8 @@
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 24,
-        "position_improvement": 0.05,
-        "impressions_change_pct": 29.7
+        "position_improvement": -0.13,
+        "impressions_change_pct": 37.1
       },
       "evidence": "Average position 12.9 on 48 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
@@ -2327,22 +2354,49 @@
       "confidence": "high",
       "relevance": "discovered",
       "metrics": {
-        "position": 15.52,
-        "impressions": 46.0,
+        "position": 15.7,
+        "impressions": 47.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 27,
-        "position_improvement": -1.56,
-        "impressions_change_pct": -6.1
+        "position_improvement": -1.87,
+        "impressions_change_pct": -2.1
       },
-      "evidence": "Average position 15.5 on 46 impressions in the current 28-day window.",
+      "evidence": "Average position 15.7 on 47 impressions in the current 28-day window.",
+      "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
+      "relevance_weight": 1,
+      "score": 88.4,
+      "signals": [
+        {
+          "type": "striking_distance",
+          "evidence": "Average position 15.7 on 47 impressions in the current 28-day window."
+        }
+      ],
+      "signal_count": 1
+    },
+    {
+      "type": "striking_distance",
+      "subject": "property management cleaning services",
+      "priority": "medium",
+      "confidence": "high",
+      "relevance": "discovered",
+      "metrics": {
+        "position": 11.33,
+        "impressions": 46.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "observed_days": 18,
+        "position_improvement": -4.48,
+        "impressions_change_pct": 0.0
+      },
+      "evidence": "Average position 11.3 on 46 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 1,
       "score": 88.3,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 15.5 on 46 impressions in the current 28-day window."
+          "evidence": "Average position 11.3 on 46 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
@@ -2354,13 +2408,13 @@
       "confidence": "high",
       "relevance": "discovered",
       "metrics": {
-        "position": 12.21,
+        "position": 12.23,
         "impressions": 43.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
         "observed_days": 28,
-        "position_improvement": 1.47,
-        "impressions_change_pct": -23.2
+        "position_improvement": 0.81,
+        "impressions_change_pct": -18.9
       },
       "evidence": "Average position 12.2 on 43 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
@@ -2376,27 +2430,27 @@
     },
     {
       "type": "striking_distance",
-      "subject": "property management cleaning services",
+      "subject": "property management cleaning",
       "priority": "medium",
       "confidence": "high",
       "relevance": "discovered",
       "metrics": {
-        "position": 9.3,
-        "impressions": 43.0,
+        "position": 17.86,
+        "impressions": 36.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 17,
-        "position_improvement": -1.98,
-        "impressions_change_pct": -8.5
+        "observed_days": 15,
+        "position_improvement": -2.19,
+        "impressions_change_pct": 500.0
       },
-      "evidence": "Average position 9.3 on 43 impressions in the current 28-day window.",
+      "evidence": "Average position 17.9 on 36 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 1,
-      "score": 88.1,
+      "score": 87.5,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 9.3 on 43 impressions in the current 28-day window."
+          "evidence": "Average position 17.9 on 36 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
@@ -2408,76 +2462,49 @@
       "confidence": "high",
       "relevance": "discovered",
       "metrics": {
-        "position": 8.87,
-        "impressions": 39.0,
+        "position": 8.62,
+        "impressions": 37.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 22,
-        "position_improvement": 1.13,
-        "impressions_change_pct": 200.0
+        "observed_days": 21,
+        "position_improvement": 2.52,
+        "impressions_change_pct": 164.3
       },
-      "evidence": "Average position 8.9 on 39 impressions in the current 28-day window.",
-      "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
-      "relevance_weight": 1,
-      "score": 87.7,
-      "signals": [
-        {
-          "type": "striking_distance",
-          "evidence": "Average position 8.9 on 39 impressions in the current 28-day window."
-        }
-      ],
-      "signal_count": 1
-    },
-    {
-      "type": "striking_distance",
-      "subject": "property management cleaning",
-      "priority": "medium",
-      "confidence": "high",
-      "relevance": "discovered",
-      "metrics": {
-        "position": 18.97,
-        "impressions": 36.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "observed_days": 15,
-        "position_improvement": -15.97,
-        "impressions_change_pct": 3500.0
-      },
-      "evidence": "Average position 19.0 on 36 impressions in the current 28-day window.",
+      "evidence": "Average position 8.6 on 37 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 1,
       "score": 87.5,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 19.0 on 36 impressions in the current 28-day window."
+          "evidence": "Average position 8.6 on 37 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
     },
     {
       "type": "striking_distance",
-      "subject": "airbnb turnover service",
+      "subject": "floor stripping and waxing services",
       "priority": "medium",
       "confidence": "high",
       "relevance": "discovered",
       "metrics": {
-        "position": 12.19,
-        "impressions": 31.0,
+        "position": 7.73,
+        "impressions": 33.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 16,
-        "position_improvement": -4.48,
-        "impressions_change_pct": 47.6
+        "observed_days": 14,
+        "position_improvement": 23.27,
+        "impressions_change_pct": 3200.0
       },
-      "evidence": "Average position 12.2 on 31 impressions in the current 28-day window.",
+      "evidence": "Average position 7.7 on 33 impressions in the current 28-day window.",
       "recommended_action": "Strengthen the existing ranking page for this intent: snippet alignment, on-page coverage, proof, and relevant internal links. Do not create an overlapping URL.",
       "relevance_weight": 1,
-      "score": 86.9,
+      "score": 87.1,
       "signals": [
         {
           "type": "striking_distance",
-          "evidence": "Average position 12.2 on 31 impressions in the current 28-day window."
+          "evidence": "Average position 7.7 on 33 impressions in the current 28-day window."
         }
       ],
       "signal_count": 1
@@ -2489,22 +2516,22 @@
       "confidence": "medium",
       "relevance": "discovered",
       "metrics": {
-        "position": 25.86,
-        "impressions": 21.0,
+        "position": 25.59,
+        "impressions": 22.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "observed_days": 15,
-        "position_improvement": 5.4,
-        "impressions_change_pct": 10.5
+        "observed_days": 16,
+        "position_improvement": 5.24,
+        "impressions_change_pct": 22.2
       },
-      "evidence": "Average position improved 5.4 places versus the previous 28-day window.",
+      "evidence": "Average position improved 5.2 places versus the previous 28-day window.",
       "recommended_action": "Protect the gain and verify the intended page is ranking.",
       "relevance_weight": 1,
-      "score": 75.6,
+      "score": 75.7,
       "signals": [
         {
           "type": "ranking_momentum",
-          "evidence": "Average position improved 5.4 places versus the previous 28-day window."
+          "evidence": "Average position improved 5.2 places versus the previous 28-day window."
         }
       ],
       "signal_count": 1
