@@ -141,3 +141,83 @@
   aspect-ratio: 3 / 2;
   object-fit: cover;
 }
+
+/* TBS_PHASE8D2_BREADCRUMB_SEMANTICS_20261205 */
+.blog-crumbs .tbs-crumb-list {display:flex;align-items:center;flex-wrap:wrap;gap:0;list-style:none;margin:0;padding:0;min-width:0}
+.blog-crumbs .tbs-crumb-list li {display:inline-flex;align-items:center;min-width:0}
+.blog-crumbs .tbs-crumb-list li+li::before {content:"›";color:#64748b;margin:0 9px}
+.blog-crumbs .tbs-crumb-list [aria-current="page"] {color:#334155;font-weight:700;overflow-wrap:anywhere}
+.blog-crumbs .tbs-crumb-list a:focus-visible {outline:3px solid #f4c613;outline-offset:3px}
+/* END TBS_PHASE8D2_BREADCRUMB_SEMANTICS_20261205 */
+
+/* TBS_PHASE8D2_BREADCRUMB_VISUAL_UNIFY_20261205 */
+/* Keep blog breadcrumb content within the same 1150px rail as student pages.
+   The pseudo-element supplies the full-bleed pale background and bottom border. */
+.blog-page > .blog-crumbs.site-shell {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  display: block;
+  width: min(1150px, calc(100% - 40px));
+  margin-inline: auto;
+  padding: 12px 0;
+  background: transparent;
+  color: #234264;
+  font-size: .88rem;
+  line-height: 1.55;
+  min-width: 0;
+}
+.blog-page > .blog-crumbs.site-shell::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  background: #f3f7fc;
+  border-bottom: 1px solid #dbe6f3;
+  pointer-events: none;
+}
+.blog-page > .blog-crumbs.site-shell a {
+  color: #0950a4;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.blog-page > .blog-crumbs.site-shell .tbs-crumb-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 0;
+}
+.blog-page > .blog-crumbs.site-shell .tbs-crumb-list li {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+}
+.blog-page > .blog-crumbs.site-shell .tbs-crumb-list li + li::before {
+  content: "›";
+  color: #64748b;
+  margin: 0 9px;
+}
+.blog-page > .blog-crumbs.site-shell [aria-current="page"] {
+  color: #234264;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 850px) {
+  .blog-page > .blog-crumbs.site-shell {font-size: .83rem;}
+}
+@media (max-width: 480px) {
+  .blog-page > .blog-crumbs.site-shell {
+    width: calc(100% - 28px);
+    padding: 10px 0;
+    line-height: 1.5;
+  }
+}
+/* END TBS_PHASE8D2_BREADCRUMB_VISUAL_UNIFY_20261205 */

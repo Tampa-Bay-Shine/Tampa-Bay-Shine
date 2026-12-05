@@ -143,3 +143,67 @@
   }
 }
 /* END TBS_STUDENT_BREADCRUMB_TOP_V1 */
+
+/* TBS_PHASE8D2_BREADCRUMB_SEMANTICS_20261205 */
+.student-breadcrumb .tbs-crumb-list {display:flex;align-items:center;flex-wrap:wrap;gap:0;list-style:none;margin:0;padding:0;min-width:0}
+.student-breadcrumb .tbs-crumb-list li {display:inline-flex;align-items:center;min-width:0}
+.student-breadcrumb .tbs-crumb-list li+li::before {content:"/";color:#64748b;margin:0 9px}
+.student-breadcrumb .tbs-crumb-list [aria-current="page"] {color:#234264;font-weight:700;overflow-wrap:anywhere}
+/* END TBS_PHASE8D2_BREADCRUMB_SEMANTICS_20261205 */
+
+/* TBS_PHASE8D2_BREADCRUMB_VISUAL_UNIFY_20261205 */
+/* Same breadcrumb typography, color, spacing and separators as blog guides. */
+.student-page > .student-breadcrumb-top {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 12px max(20px, calc((100% - 1150px) / 2));
+  background: #f3f7fc;
+  border-bottom: 1px solid #dbe6f3;
+  color: #234264;
+  font-size: .88rem;
+  line-height: 1.55;
+}
+.student-page > .student-breadcrumb-top a {
+  color: #0950a4;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.student-page > .student-breadcrumb-top .tbs-crumb-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 0;
+}
+.student-page > .student-breadcrumb-top .tbs-crumb-list li {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+}
+.student-page > .student-breadcrumb-top .tbs-crumb-list li + li::before {
+  content: "›";
+  color: #64748b;
+  margin: 0 9px;
+}
+.student-page > .student-breadcrumb-top [aria-current="page"] {
+  color: #234264;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 850px) {
+  .student-page > .student-breadcrumb-top {
+    padding: 12px 20px;
+    font-size: .83rem;
+  }
+}
+@media (max-width: 480px) {
+  .student-page > .student-breadcrumb-top {
+    padding: 10px 14px;
+    line-height: 1.5;
+  }
+}
+/* END TBS_PHASE8D2_BREADCRUMB_VISUAL_UNIFY_20261205 */
