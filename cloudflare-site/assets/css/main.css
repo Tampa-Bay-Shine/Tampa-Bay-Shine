@@ -508,3 +508,38 @@
   .tbs-mobile-sticky-cta a:focus-visible{outline:3px solid #17218c;outline-offset:2px;}
 }
 @media print{.tbs-mobile-sticky-cta{display:none!important;}}
+
+/* TBS_PHASE8D11_SHARED_ACCESSIBILITY_BEGIN */
+/* Shared touch-target improvements; avoid resizing inline content links. */
+@media (max-width: 980px) {
+  .site-header .nav-toggle {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+/* Keep the standalone header login target usable without altering inline links. */
+.site-header .site-login {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+/* Preserve native <summary> marker and disclosure functionality. */
+details.faq > summary,
+details.tbs-more-faqs > summary {
+  min-height: 44px;
+  box-sizing: border-box;
+  padding-block: max(10px, 0.625rem);
+}
+/* Make keyboard navigation visibly apparent in the shared components. */
+.site-header .nav-toggle:focus-visible,
+.site-header .site-login:focus-visible,
+details.faq > summary:focus-visible,
+details.tbs-more-faqs > summary:focus-visible {
+  outline: 3px solid #f4c613;
+  outline-offset: 3px;
+}
+/* TBS_PHASE8D11_SHARED_ACCESSIBILITY_END */
