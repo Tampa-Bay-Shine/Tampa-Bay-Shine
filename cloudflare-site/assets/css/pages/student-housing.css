@@ -207,3 +207,16 @@
   }
 }
 /* END TBS_PHASE8D2_BREADCRUMB_VISUAL_UNIFY_20261205 */
+
+/* TBS_PHASE8D4_STUDENT_TOUCH_TARGETS_20261205
+   Align the existing student coupon Copy code control to the 44px QA target.
+   Preserve current colors, labels, JS click handlers and layout. */
+.student-page .student-copy-code {
+  min-height: 44px;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
+}
+/* END TBS_PHASE8D4_STUDENT_TOUCH_TARGETS_20261205 */
