@@ -647,3 +647,37 @@ body.booking-page .booking-footer-bottom{
     text-align:center;
   }
 }
+
+/* TBS_BOOK_TOP_POLICY_OFFERS_CSS_20261207 */
+#tbs-booking-experience .booking-top-details{max-width:1100px;margin:0 auto 26px;color:#17243f;font-family:Arial,Helvetica,sans-serif}
+#tbs-booking-experience .booking-top-lead{text-align:center;margin:0 auto 20px;max-width:780px}
+#tbs-booking-experience .booking-top-lead>strong{display:block;color:#0b0876;font-size:clamp(1.26rem,2.8vw,1.75rem);line-height:1.25}
+#tbs-booking-experience .booking-top-lead p{margin:8px 0 0;color:#4a5772;line-height:1.55;font-size:1rem}
+#tbs-booking-experience .booking-top-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
+#tbs-booking-experience .booking-top-card{padding:23px 25px 21px;background:#fff;border:1px solid #dce5f3;border-radius:17px;box-shadow:0 10px 25px rgba(16,28,76,.055)}
+#tbs-booking-experience .booking-top-payment{border-top:5px solid #12108a}
+#tbs-booking-experience .booking-top-offers{border-top:5px solid #f4c613}
+#tbs-booking-experience .booking-top-label{font-size:.74rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#191089}
+#tbs-booking-experience .booking-top-card h2{margin:7px 0 13px;font-size:clamp(1.18rem,2.1vw,1.45rem);color:#141048;line-height:1.2}
+#tbs-booking-experience .booking-top-payment ul{margin:0;padding-left:21px;display:grid;gap:9px;line-height:1.46;font-size:.94rem}
+#tbs-booking-experience .booking-top-payment li::marker{color:#0b0b83}
+#tbs-booking-experience .booking-top-note{margin:15px 0 0;padding:11px 13px;background:#f1f5fc;border-radius:9px;color:#43516e;font-size:.84rem;line-height:1.5}
+#tbs-booking-experience .booking-top-offer{display:flex;align-items:center;gap:14px;margin-top:10px}
+#tbs-booking-experience .booking-top-discount{flex:0 0 auto;min-width:92px;text-align:center;padding:11px 8px;background:#fbe58a;color:#1d2461;border-radius:9px;font-weight:900;font-size:1.04rem;white-space:nowrap}
+#tbs-booking-experience .booking-top-offer-secondary .booking-top-discount{background:#e9eaff;color:#111089}
+#tbs-booking-experience .booking-top-offer strong{display:block;font-size:.99rem;color:#17213b}
+#tbs-booking-experience .booking-top-offer p{margin:4px 0 0;font-size:.9rem;color:#42516d}
+#tbs-booking-experience .booking-top-offer code{font-size:.95em;font-weight:800;color:#0b0878;white-space:nowrap;background:#f1f3ff;border-radius:4px;padding:2px 5px}
+#tbs-booking-experience .booking-top-terms{margin:10px 0 14px;color:#57657e;font-size:.8rem;line-height:1.48}
+#tbs-booking-experience .booking-top-coupons{font-size:.9rem;font-weight:700;color:#100c85;text-underline-offset:3px}
+#tbs-booking-experience .booking-top-help{margin:17px 0 0;text-align:center;color:#42516d;font-size:.96rem;line-height:1.5}
+#tbs-booking-experience .booking-top-help a{color:#100c83;text-underline-offset:3px}
+@media(max-width:760px){
+#tbs-booking-experience .booking-top-grid{grid-template-columns:1fr;gap:14px}
+#tbs-booking-experience .booking-top-card{padding:19px 17px}
+#tbs-booking-experience .booking-top-details{margin-bottom:20px}
+#tbs-booking-experience .booking-top-lead{margin-bottom:17px}
+#tbs-booking-experience .booking-top-payment ul{font-size:.91rem}
+#tbs-booking-experience .booking-top-offer{gap:11px}
+#tbs-booking-experience .booking-top-discount{min-width:78px;font-size:.9rem}
+}
