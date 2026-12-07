@@ -1,0 +1,85 @@
+/* TBS CINEMATIC V3 — Realtor clarity refinements; original copy is unchanged */
+#realtor-partners .tbs-hero .frame{
+  border-radius:22px !important;box-shadow:0 26px 70px rgba(3,8,34,.30) !important;
+}
+#realtor-partners .tbs-hero .overlay h1{max-width:17ch !important}
+#realtor-partners .tbs-hero .cta-row{row-gap:12px}
+#realtor-partners .panel{border-radius:21px !important}
+#realtor-partners #real-estate-services .grid.cols-2 > div{
+  padding:20px;border-radius:15px;background:#fff;
+  border:1px solid #e2e7f3;
+  box-shadow:0 9px 20px rgba(20,34,68,.035);
+}
+#realtor-partners #real-estate-services .grid.cols-2 h3{
+  padding-top:6px;border-top:3px solid #e4c446;
+}
+#realtor-partners #real-estate-services .grid.cols-2 h3:not(:first-child){
+  margin-top:20px;
+}
+#realtor-partners #resources .mini-card{min-height:180px}
+#realtor-partners #resources .mini-card .title{font-size:1.08rem}
+#realtor-partners #resources .grid{gap:18px}
+#realtor-partners .panel .cta-row .btn.accent,
+#realtor-partners .tbs-hero .cta-row .btn.accent{font-weight:900}
+@media(max-width:640px){
+  #realtor-partners #real-estate-services .grid.cols-2 > div{padding:17px}
+  #realtor-partners #resources .mini-card{min-height:0}
+  #realtor-partners .tbs-hero .overlay h1{max-width:none !important}
+}
+
+/* TBS_CINEMATIC_V3_1_LAPTOP_FOLD_FIX_20261207
+   Remove oversized fixed-height impression on laptop viewports.
+   Preserve full hero heading, paragraph and partnership CTAs.
+*/
+@media (min-width: 861px) {
+  #realtor-partners .tbs-hero {padding-block: 18px 28px !important}
+  #realtor-partners .tbs-hero .frame {
+    min-height: clamp(440px, 54svh, 560px) !important;
+    height: auto !important;
+  }
+  #realtor-partners .tbs-hero .overlay {
+    min-height: clamp(440px, 54svh, 560px) !important;
+    padding: clamp(28px, 3.5svh, 44px) clamp(30px, 5vw, 68px) !important;
+  }
+  #realtor-partners .tbs-hero .overlay h1 {
+    font-size: clamp(2.6rem, 3.3vw, 3.7rem) !important;
+    line-height: 1.09 !important;
+    margin-bottom: 15px !important;
+    max-width: 19ch !important;
+  }
+  #realtor-partners .tbs-hero .overlay p.lead {
+    font-size: clamp(1rem, 1.13vw, 1.12rem) !important;
+    line-height: 1.54 !important;
+    max-width: 67ch !important;
+    margin-bottom: 13px !important;
+  }
+  #realtor-partners .tbs-hero .cta-row {
+    margin-top: 13px !important;
+    gap: 10px !important;
+  }
+  #realtor-partners .tbs-hero .cta-row .btn {
+    min-height: 45px !important;
+    padding: 9px 15px !important;
+  }
+}
+@media (min-width: 861px) and (max-height: 800px) {
+  #realtor-partners .tbs-hero .frame,
+  #realtor-partners .tbs-hero .overlay {
+    min-height: 430px !important;
+  }
+  #realtor-partners .tbs-hero .overlay h1 {
+    font-size: clamp(2.4rem, 3vw, 3.35rem) !important;
+  }
+}
+@media (min-width: 641px) and (max-width: 860px) {
+  #realtor-partners .tbs-hero .frame {min-height: 490px !important}
+  #realtor-partners .tbs-hero .overlay {
+    min-height: 490px !important;
+    padding: 34px 28px !important;
+  }
+  #realtor-partners .tbs-hero .overlay h1 {font-size:clamp(2.3rem,5vw,3rem) !important}
+}
+@media (max-width: 640px) {
+  #realtor-partners .tbs-hero .overlay {padding: 32px 20px 25px !important}
+}
+/* END TBS_CINEMATIC_V3_1_LAPTOP_FOLD_FIX_20261207 */

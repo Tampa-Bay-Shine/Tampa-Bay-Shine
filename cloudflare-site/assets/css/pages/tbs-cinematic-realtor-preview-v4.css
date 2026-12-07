@@ -1,0 +1,189 @@
+/* ==========================================================
+   Tampa Bay Shine Realtor Partners | Cinematic V4
+   Isolated: #realtor-partners, preserves all original content.
+   ========================================================== */
+#realtor-partners{background:#fff;color:#14203d}
+/* Match /services: 14px white strip, unboxed inline breadcrumb. */
+#realtor-partners > .wrap:first-child {
+  width:min(1160px,calc(100% - 40px));max-width:none;
+  padding:0 !important;margin:0 auto;
+}
+#realtor-partners .breadcrumbs {
+  margin:0 !important;padding:12px 0 !important;
+  background:#fff !important;border:0 !important;
+  box-shadow:none !important;border-radius:0 !important;
+}
+#realtor-partners .breadcrumbs ol {
+  gap:8px;align-items:center;font-size:.83rem;
+  line-height:1.4;color:#667085;font-weight:400;
+}
+#realtor-partners .breadcrumbs a{color:#0f0889 !important;font-weight:800 !important}
+#realtor-partners .breadcrumbs li[aria-hidden="true"]{color:#98a2b3}
+/* Reduce isolated navy paddings that previously consumed the laptop fold. */
+#realtor-partners .tbs-hero{padding-block:12px 23px !important}
+#realtor-partners .tbs-hero .frame{border-radius:19px}
+#realtor-partners .tbs-hero .cta-row .btn{font-weight:900}
+/* Purposeful section navigation instead of a long unstructured scroll. */
+#realtor-partners .tbs-realtor-jumpnav {
+  background:#fff;border-bottom:1px solid #e2e8f2;
+  box-shadow:0 6px 20px rgba(21,32,77,.035);
+}
+#realtor-partners .tbs-realtor-jumpnav-inner{
+  width:min(1160px,calc(100% - 40px));margin-inline:auto;
+  display:flex;align-items:center;flex-wrap:wrap;gap:8px 11px;
+  padding:14px 0;
+}
+#realtor-partners .tbs-realtor-jumpnav-label{
+  font-size:.7rem;text-transform:uppercase;letter-spacing:.13em;
+  font-weight:900;color:#63738e;margin-right:12px;
+}
+#realtor-partners .tbs-realtor-jumpnav a{
+  color:#14245b;text-decoration:none;border:1px solid #e2e8f4;
+  background:#f8faff;border-radius:999px;
+  padding:8px 12px;font-size:.84rem;line-height:1.2;
+  font-weight:800;min-height:37px;display:inline-flex;align-items:center;
+}
+#realtor-partners .tbs-realtor-jumpnav a:hover,
+#realtor-partners .tbs-realtor-jumpnav a:focus-visible{
+  color:#100b80;background:#edf0ff;border-color:#b8c4e7;
+}
+#realtor-partners .tbs-realtor-jumpnav .tbs-realtor-jumpnav-cta{
+  margin-left:auto;background:#f4c613;color:#151221;
+  border-color:#f4c613;font-weight:900;
+}
+#realtor-partners [id]{scroll-margin-top:125px}
+/* Editorial organization: less box-on-box, clearer section starts. */
+#realtor-partners > .wrap{max-width:1160px}
+#realtor-partners .panel{
+  border-radius:16px !important;margin:0 !important;
+  padding:clamp(25px,3vw,42px) clamp(22px,3vw,38px) !important;
+  box-shadow:none !important;
+  border:0 !important;background:#fff !important;
+}
+#realtor-partners .panel + .panel{border-top:1px solid #e9eef5 !important}
+#realtor-partners .panel.soft{
+  background:#f5f7fd !important;
+  border:1px solid #edf0f8 !important;
+  margin:12px 0 !important;
+}
+#realtor-partners .panel h2{
+  font-size:clamp(1.6rem,2.3vw,2.2rem) !important;
+  line-height:1.17;letter-spacing:-.035em;
+  color:#101944 !important;margin:0 0 20px;
+}
+#realtor-partners .panel h2::before{
+  display:block;font-size:.67rem;font-weight:900;
+  letter-spacing:.14em;text-transform:uppercase;color:#3345a5;
+  margin:0 0 7px;line-height:1.4;
+}
+#realtor-partners #service h2::before{content:"The partnership"}
+#realtor-partners #real-estate-services h2::before{content:"Cleaning throughout the transaction"}
+#realtor-partners #resources h2::before{content:"Ready-to-share tools"}
+#realtor-partners #how-it-works h2::before{content:"Simple agent workflow"}
+#realtor-partners #benefits h2::before{content:"Why it helps"}
+#realtor-partners #service-areas h2::before{content:"Local coverage"}
+#realtor-partners #faq h2::before{content:"Common questions"}
+#realtor-partners #final-cta h2::before{content:"Your next step";color:#f4c613}
+#realtor-partners .panel p,#realtor-partners .panel li{
+  line-height:1.69;color:#41506a;
+}
+#realtor-partners .panel a:not(.btn):not(.chip){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+#realtor-partners #service{padding-top:37px !important;padding-bottom:38px !important}
+#realtor-partners #service p{max-width:85ch}
+/* Four scannable service-stage cards. Original h3/p pairs remain unchanged. */
+#realtor-partners #real-estate-services .grid.cols-2,
+#realtor-partners #how-it-works .grid.cols-2{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:15px;
+}
+#realtor-partners #real-estate-services .grid.cols-2>div,
+#realtor-partners #how-it-works .grid.cols-2>div{display:contents}
+#realtor-partners .tbs-realtor-stage{
+  background:#fff;padding:22px;border:1px solid #e3e9f4;
+  border-top:3px solid #f4c613;border-radius:13px;
+  box-shadow:0 9px 24px rgba(16,27,69,.055);
+  min-width:0;
+}
+#realtor-partners #real-estate-services .tbs-realtor-stage:nth-child(even){border-top-color:#344bc2}
+#realtor-partners .tbs-realtor-stage h3{
+  margin:0 0 9px;font-size:1.08rem;line-height:1.3;
+  color:#14265c;font-weight:900;
+}
+#realtor-partners .tbs-realtor-stage p{margin:0 !important;font-size:.96rem}
+#realtor-partners #how-it-works .tbs-realtor-stage{
+  border-top:0;border-left:4px solid #f4c613;
+  box-shadow:none;background:#f8faff;
+}
+#realtor-partners #how-it-works .tbs-realtor-stage h3{font-size:1.04rem}
+/* Resource hierarchy: large hit targets, strong action labels. */
+#realtor-partners #resources .grid.cols-3{gap:14px}
+#realtor-partners #resources .mini-card{
+  display:flex;flex-direction:column;gap:12px;
+  border:1px solid #dce4f2 !important;
+  border-top:4px solid #f4c613 !important;
+  border-radius:14px !important;padding:22px !important;
+  box-shadow:0 10px 24px rgba(19,32,72,.06) !important;
+  min-width:0;
+}
+#realtor-partners #resources .mini-card:nth-child(2){border-top-color:#293bb0 !important}
+#realtor-partners #resources .mini-card:nth-child(3){border-top-color:#637cae !important}
+#realtor-partners #resources .mini-card .title{
+  font-size:1.1rem;line-height:1.25;font-weight:900;color:#132364;
+}
+#realtor-partners #resources .mini-card p{margin:0 !important;flex:1}
+#realtor-partners #resources .mini-card .btn{min-height:43px;white-space:normal;text-align:center}
+#realtor-partners #resources .mini-card .cta-row{margin-top:auto !important}
+#realtor-partners #benefits .grid.cols-2{gap:20px}
+#realtor-partners #benefits .grid.cols-2>div{
+  padding:22px 24px;border-radius:13px;background:#f8faff;
+  border:1px solid #e4eafa;
+}
+#realtor-partners #benefits h3{font-size:1.13rem;margin-bottom:14px;color:#142b70}
+#realtor-partners #benefits li{margin-bottom:9px;padding-left:4px}
+#realtor-partners #service-areas .chips{gap:9px}
+#realtor-partners #service-areas .chip{font-size:.86rem;line-height:1.25;background:#fff}
+#realtor-partners #faq details{border-radius:11px;margin-bottom:8px}
+#realtor-partners #faq summary{padding:3px 0;font-size:.96rem}
+#realtor-partners #faq details[open]{background:#f7f9ff;border-color:#c8d3ec}
+#realtor-partners #final-cta{
+  background:linear-gradient(115deg,#0c0c51,#242aa1) !important;
+  border:0 !important;color:white !important;
+  padding:37px clamp(20px,4vw,46px) !important;
+  margin:18px 0 26px !important;
+  border-radius:18px !important;
+}
+#realtor-partners #final-cta h2,
+#realtor-partners #final-cta p{color:#fff !important}
+#realtor-partners #final-cta .btn.accent{color:#141414 !important}
+#realtor-partners #final-cta .btn.royal{background:#fff !important;color:#120c7a !important}
+#realtor-partners #final-cta .btn.ghost{
+  background:transparent !important;color:#fff !important;border:1px solid rgba(255,255,255,.8) !important;
+}
+@media(max-width:920px){
+ #realtor-partners .tbs-realtor-jumpnav-inner{gap:7px}
+ #realtor-partners .tbs-realtor-jumpnav-label{width:100%;margin:0 0 3px}
+ #realtor-partners .tbs-realtor-jumpnav .tbs-realtor-jumpnav-cta{margin-left:0}
+}
+@media(max-width:680px){
+ #realtor-partners > .wrap:first-child{width:calc(100% - 30px)}
+ #realtor-partners .breadcrumbs{padding:10px 0 !important}
+ #realtor-partners .breadcrumbs ol{font-size:.79rem}
+ #realtor-partners .tbs-realtor-jumpnav-inner{
+   width:calc(100% - 30px);display:flex;flex-wrap:nowrap;
+   overflow-x:auto;scrollbar-width:thin;scroll-snap-type:x proximity;
+   padding:11px 0;
+ }
+ #realtor-partners .tbs-realtor-jumpnav-label{display:none}
+ #realtor-partners .tbs-realtor-jumpnav a{flex:0 0 auto;scroll-snap-align:start}
+ #realtor-partners .panel{padding:25px 17px !important}
+ #realtor-partners #real-estate-services .grid.cols-2,
+ #realtor-partners #how-it-works .grid.cols-2{grid-template-columns:1fr;gap:11px}
+ #realtor-partners .tbs-realtor-stage{padding:19px}
+ #realtor-partners #benefits .grid.cols-2>div{padding:18px}
+ #realtor-partners #resources .mini-card{padding:19px !important}
+ #realtor-partners #final-cta .cta-row{display:grid;grid-template-columns:1fr}
+ #realtor-partners #final-cta .cta-row .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+ #realtor-partners *{scroll-behavior:auto !important}
+}
