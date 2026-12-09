@@ -105,3 +105,53 @@ body.tbs-b2b-refresh.tbs-b2b-hoa-polish #common-area-cleaning .hoa-related{
     margin-top:15px;padding:12px 14px;
   }
 }
+
+/* TBS_REALTOR_FINAL_CTA_REFINED_20261209
+   Keep the navy conversion area simple, readable, and aligned with the page grid.
+   The repeated heavy-buildup advisory remains in the service introduction. */
+body.tbs-b2b-refresh #realtor-partners #final-cta{
+  padding:clamp(24px,3.2vw,38px)!important;
+  margin-top:26px!important;
+  margin-bottom:24px!important;
+  border-radius:18px!important;
+}
+body.tbs-b2b-refresh #realtor-partners #final-cta h2{
+  max-width:850px;
+  margin:0 0 12px!important;
+  line-height:1.2!important;
+}
+body.tbs-b2b-refresh #realtor-partners #final-cta > p.muted{
+  max-width:850px;
+  margin:0 0 20px!important;
+  line-height:1.65!important;
+}
+body.tbs-b2b-refresh #realtor-partners #final-cta .cta-row{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:12px;
+  margin-top:0!important;
+  margin-bottom:0!important;
+}
+body.tbs-b2b-refresh #realtor-partners #final-cta .cta-row .btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  min-height:46px;
+  padding:12px 18px;
+  line-height:1.35;
+  font-weight:800;
+}
+@media(max-width:600px){
+  body.tbs-b2b-refresh #realtor-partners #final-cta{
+    padding:23px 19px!important;
+    margin-top:22px!important;
+  }
+  body.tbs-b2b-refresh #realtor-partners #final-cta .cta-row{
+    gap:10px;
+  }
+  body.tbs-b2b-refresh #realtor-partners #final-cta .cta-row .btn{
+    width:100%;
+  }
+}
