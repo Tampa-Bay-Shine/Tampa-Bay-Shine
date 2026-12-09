@@ -40,3 +40,46 @@ body.tbs-b2b-refresh #common-area-cleaning .hoa-button{font-weight:800}
 @media(max-width:800px){body.tbs-b2b-refresh .tbs-b2b-section{padding:23px 19px}body.tbs-b2b-refresh .tbs-b2b-cards{grid-template-columns:1fr;gap:11px}body.tbs-b2b-refresh .tbs-b2b-card{padding:16px}body.tbs-b2b-refresh .tbs-b2b-actions{align-items:stretch}body.tbs-b2b-refresh .tbs-b2b-btn{flex:1 1 240px}}
 @media(max-width:480px){body.tbs-b2b-refresh .tbs-b2b-section{width:calc(100% - 24px);padding:20px 15px;border-radius:14px}body.tbs-b2b-refresh .tbs-b2b-breadcrumb ol{padding:11px 12px!important}body.tbs-b2b-refresh .tbs-b2b-btn{width:100%;flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){body.tbs-b2b-refresh .tbs-b2b-btn{transition:none}}
+
+/* TBS_B2B_CRUMB_ALIGNMENT_20261209 — one continuous, edge-to-edge breadcrumb
+   band; link text follows each page's existing hero/section content grid. */
+body.tbs-b2b-refresh .tbs-b2b-breadcrumb{
+  position:relative;isolation:isolate;display:block;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+  border-radius:0!important;max-width:none!important;width:100%!important;
+  margin:0!important;padding:0!important;
+}
+body.tbs-b2b-refresh .tbs-b2b-breadcrumb::before{
+  content:"";position:absolute;z-index:-1;top:0;bottom:0;
+  left:50%;width:100vw;transform:translateX(-50%);
+  background:#f3f6fb;border-top:1px solid #e3e9f3;border-bottom:1px solid #e3e9f3;
+  pointer-events:none;
+}
+body.tbs-b2b-refresh .tbs-b2b-breadcrumb ol{
+  box-sizing:border-box;display:flex;align-items:center;justify-content:flex-start;
+  width:min(1160px,calc(100% - 40px))!important;max-width:1160px!important;
+  padding:15px 0!important;margin:0 auto!important;
+  background:transparent!important;border:0!important;border-radius:0!important;
+}
+body.tbs-b2b-refresh #realtor-partners > .wrap:first-child .tbs-b2b-breadcrumb ol{
+  width:100%!important;max-width:none!important;margin:0!important;padding:15px 0!important;
+}
+body.tbs-b2b-refresh #common-area-cleaning.hoa-clean .tbs-b2b-breadcrumb ol{
+  width:100%!important;max-width:1120px!important;margin-inline:auto!important;
+  padding:15px 24px!important;
+}
+body.tbs-b2b-refresh .tbs-b2b-breadcrumb a{
+  color:#142c85!important;text-decoration:none!important;font-weight:700!important;
+}
+body.tbs-b2b-refresh .tbs-b2b-breadcrumb [aria-current="page"]{
+  color:#182653!important;font-weight:800!important;
+}
+@media(max-width:800px){
+  body.tbs-b2b-refresh .tbs-b2b-breadcrumb ol{width:calc(100% - 32px)!important;padding:12px 0!important}
+  body.tbs-b2b-refresh #realtor-partners > .wrap:first-child .tbs-b2b-breadcrumb ol{padding:12px 0!important}
+  body.tbs-b2b-refresh #common-area-cleaning.hoa-clean .tbs-b2b-breadcrumb ol{padding:12px 20px!important}
+}
+@media(max-width:480px){
+  body.tbs-b2b-refresh .tbs-b2b-breadcrumb ol{width:calc(100% - 32px)!important;padding:12px 0!important}
+  body.tbs-b2b-refresh #common-area-cleaning.hoa-clean .tbs-b2b-breadcrumb ol{padding:12px 16px!important}
+}
