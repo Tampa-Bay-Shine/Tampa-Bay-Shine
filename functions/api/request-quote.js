@@ -6,7 +6,7 @@ const clean = (value, max = 200) => typeof value === "string"
   : "";
 const emailValid = (email) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && email.length <= 254;
 const services = new Set(["Standard House Cleaning","Deep Cleaning","Move-In / Move-Out Cleaning","Airbnb / Vacation Rental Turnover","Office / Commercial Cleaning","Window Cleaning","Floor Cleaning / Floor Care","Other Cleaning Service"]);
-const frequencies = new Set(["One-time","Weekly","Biweekly","Monthly","Not sure yet"]);
+const frequencies = new Set(["One-time","Weekly","Biweekly","Monthly","2 days per week","3 days per week","4 days per week","5 days per week","6 days per week","Daily / 7 days per week","Not sure yet"]);
 const escapeHtml = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 const expectedOrigin = "https://tampabayshine.com";
 export async function onRequestPost({ request, env }) {
@@ -23,7 +23,7 @@ export async function onRequestPost({ request, env }) {
   if (clean(b.website)) return json({ ok: true });
   const d = {
     name: clean(b.name, 120), email: clean(b.email, 254), phone: clean(b.phone, 35),
-    zip: clean(b.zip, 5), service: clean(b.service, 80),
+    zip: clean(b.zip, 5), street_address: clean(b.street_address, 180), unit: clean(b.unit, 60), city: clean(b.city, 100), service: clean(b.service, 80),
     frequency: clean(b.frequency, 40), property_type: clean(b.property_type, 80),
     start_date: clean(b.start_date, 20), details: clean(b.details, 2000),
     contact_method: clean(b.contact_method, 30)
@@ -49,7 +49,9 @@ export async function onRequestPost({ request, env }) {
   const attribution = Object.fromEntries(["utm_source","utm_medium","utm_campaign","utm_content"].map(k => [k,clean(source[k],100)]));
   const fields = [
     ["Name",d.name],["Email",d.email],["Phone",d.phone],["Preferred contact",d.contact_method],
-    ["ZIP code",d.zip],["Service",d.service],["Frequency",d.frequency],
+    ["ZIP code",d.zip],["Property street address",d.street_address || "Not provided"],
+    ["Suite / unit",d.unit || "Not provided"],["Property city",d.city || "Not provided"],
+    ["Service",d.service],["Frequency",d.frequency],
     ["Property type",d.property_type || "Not provided"],
     ["Preferred start",d.start_date || "Not provided"],
     ["Details",d.details || "Not provided"],
