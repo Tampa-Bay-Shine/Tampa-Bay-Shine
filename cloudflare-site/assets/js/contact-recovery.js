@@ -33,7 +33,7 @@ dialog.addEventListener('click',e=>{if(e.target===dialog)close();});
 const desktop=matchMedia('(hover:hover) and (pointer:fine)').matches;
 const started=Date.now();let asked=false;
 function maybeExit(trigger){
- if(asked || Date.now()-started<25000 || dialog.open || document.visibilityState!=='visible')return;
+ if(asked || Date.now()-started<15000 || dialog.open || document.visibilityState!=='visible')return;
  let already=false;try{already=sessionStorage.getItem('tbs_booking_prompt_shown')==='1';}catch{}
  if(already)return;
  asked=true;open(trigger);
