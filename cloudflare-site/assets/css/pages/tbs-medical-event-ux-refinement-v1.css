@@ -1,0 +1,72 @@
+/* Scoped readability and accessible links for Medical Office and Event Cleaning. */
+#medical-office-cleaning-tampa-page .wrap a:not(.btn),
+#medical-office-cleaning-tampa-page .card a:not(.btn),
+#medical-office-cleaning-tampa-page .section-note a,
+#medical-office-cleaning-tampa-page .citylinks a{
+  color:#133578;
+  text-decoration:underline;
+  text-underline-offset:3px;
+  text-decoration-thickness:1px;
+}
+#medical-office-cleaning-tampa-page .wrap a:not(.btn):hover,
+#medical-office-cleaning-tampa-page .card a:not(.btn):hover,
+#medical-office-cleaning-tampa-page .citylinks a:hover{color:#081c53;text-decoration-thickness:2px}
+#medical-office-cleaning-tampa-page .cta-band a:not(.btn){
+  color:#ffe27a!important;
+  text-decoration:underline;
+  text-underline-offset:3px;
+  text-decoration-thickness:1px;
+}
+#medical-office-cleaning-tampa-page .cta-band a:not(.btn):hover{
+  color:#fff6cb!important;
+  text-decoration-thickness:2px;
+}
+#medical-office-cleaning-tampa-page .cta-band .btn.ghost{
+  color:#fff!important;
+  border:2px solid #dee8ff!important;
+  background:rgba(255,255,255,.13)!important;
+  font-weight:800;
+}
+#medical-office-cleaning-tampa-page .cta-band .btn.primary{
+  color:#10156c!important;
+  background:#fff!important;
+  border:2px solid #fff!important;
+}
+#medical-office-cleaning-tampa-page a:focus-visible,
+#post-event-cleaning a:focus-visible{
+  outline:3px solid #e3ac00!important;
+  outline-offset:3px;
+}
+#post-event-cleaning .wrap a:not(.btn):not(.svc-card):not(.chip),
+#post-event-cleaning .tbs-event-feature-copy a{
+  color:#153878;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+#post-event-cleaning .wrap a:not(.btn):not(.svc-card):not(.chip):hover,
+#post-event-cleaning .tbs-event-feature-copy a:hover{color:#071b4f;text-decoration-thickness:2px}
+#post-event-cleaning .tbs-ai-answer-card{
+  max-width:980px;
+  margin-inline:auto;
+}
+#post-event-cleaning .tbs-ai-answer-card h2{
+  max-width:34ch;
+  text-wrap:balance;
+}
+#post-event-cleaning .tbs-ai-answer-card p{max-width:78ch}
+#post-event-cleaning .tbs-ai-answer-links a{
+  min-height:44px;
+  color:#111a69!important;
+  border:2px solid #b3c2e6;
+}
+#post-event-cleaning .tbs-ai-answer-links a:first-child{
+  color:#111827!important;
+  border-color:#f4c613;
+  background:#f4c613!important;
+}
+#post-event-cleaning .tbs-ai-answer-links a:first-child:hover{background:#ffdf54!important}
+#post-event-cleaning #related-services p{max-width:78ch;line-height:1.65}
+@media(max-width:640px){
+  #post-event-cleaning .tbs-ai-answer-card h2{font-size:clamp(1.3rem,6vw,1.7rem)}
+  #post-event-cleaning .tbs-ai-answer-links a{width:100%;justify-content:center}
+}
