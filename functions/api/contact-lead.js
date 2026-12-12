@@ -57,8 +57,8 @@ export async function onRequestPost({request, env}) {
     ['Original UTM campaign',attr.first_utm_campaign||'Not supplied'],
     ['Original UTM content',attr.first_utm_content||'Not supplied']
   ];
-  const heading=d.type==='contact'?'New Website Contact Message':'Booking Assistance Lead';
-  const html=`<div style="font:15px/1.5 Arial,sans-serif;max-width:680px;color:#14283c"><h1 style="color:#0f0889">Tampa Bay Shine — ${heading}</h1><p>This message was sent directly through the Tampa Bay Shine website. Existing-customer messages are accepted.</p><table style="border-collapse:collapse;width:100%">${entries.map(([k,v])=>`<tr><th align="left" style="padding:9px;border-bottom:1px solid #ddd;width:36%">${esc(k)}</th><td style="padding:9px;border-bottom:1px solid #ddd;white-space:pre-wrap">${esc(v)}</td></tr>`).join('')}</table></div>`;
+  const heading=d.type==='contact'?'Website Contact Message':'Booking Assistance Lead';
+  const html=`<div style="font:15px/1.5 Arial,sans-serif;max-width:680px;color:#14283c"><h1 style="color:#0f0889">Tampa Bay Shine — ${heading}</h1><table style="border-collapse:collapse;width:100%">${entries.map(([k,v])=>`<tr><th align="left" style="padding:9px;border-bottom:1px solid #ddd;width:36%">${esc(k)}</th><td style="padding:9px;border-bottom:1px solid #ddd;white-space:pre-wrap">${esc(v)}</td></tr>`).join('')}</table></div>`;
   const payload={from:'Tampa Bay Shine Support <seo@updates.tampabayshine.com>',to:['sales@tampabayshine.com'],
     subject:`${d.type==='contact'?'Website message':'Booking help'}: ${d.reason} — ${d.name}`,
     html,text:entries.map(([k,v])=>`${k}: ${v}`).join('\n')};
