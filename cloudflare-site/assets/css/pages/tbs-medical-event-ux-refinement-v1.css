@@ -70,3 +70,90 @@
   #post-event-cleaning .tbs-ai-answer-card h2{font-size:clamp(1.3rem,6vw,1.7rem)}
   #post-event-cleaning .tbs-ai-answer-links a{width:100%;justify-content:center}
 }
+
+/* TBS_POST_EVENT_ANSWER_LAYOUT_V2 */
+/* A balanced, full-width response panel rather than an isolated narrow card. */
+#post-event-cleaning .tbs-ai-service-answer {
+  padding: 24px 0 26px;
+}
+#post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-inner {
+  box-sizing: border-box;
+  width: min(1180px, calc(100% - 40px));
+  max-width: none;
+  margin-inline: auto;
+}
+#post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-card {
+  box-sizing: border-box;
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.25fr);
+  column-gap: clamp(24px, 4vw, 58px);
+  row-gap: 8px;
+  align-items: start;
+  padding: clamp(24px, 3.1vw, 36px);
+}
+#post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-label {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0;
+}
+#post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-card h2 {
+  grid-column: 1;
+  grid-row: 2 / 5;
+  max-width: 24ch;
+  margin: 0;
+  font-size: clamp(23px, 2.4vw, 31px);
+  line-height: 1.17;
+  text-wrap: balance;
+}
+#post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-card p {
+  grid-column: 2;
+  margin: 0;
+  max-width: 65ch;
+  line-height: 1.58;
+}
+#post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-card p:first-of-type {
+  grid-row: 1;
+}
+#post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-card p:nth-of-type(2) {
+  grid-row: 2;
+}
+#post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-links {
+  grid-column: 2;
+  grid-row: 3;
+  margin-top: 9px;
+}
+#post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-links a {
+  min-height: 46px;
+  padding-inline: 18px;
+}
+@media (max-width: 760px) {
+  #post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-inner {
+    width: calc(100% - 28px);
+  }
+  #post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 22px 20px;
+  }
+  #post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-card h2 {
+    max-width: 34ch;
+    font-size: clamp(22px, 5.1vw, 28px);
+    margin: 0;
+  }
+  #post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-card p {
+    max-width: none;
+    line-height: 1.65;
+  }
+  #post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-links {
+    margin-top: 5px;
+    width: 100%;
+  }
+  #post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-links a {
+    width: 100%;
+    justify-content: center;
+  }
+}
