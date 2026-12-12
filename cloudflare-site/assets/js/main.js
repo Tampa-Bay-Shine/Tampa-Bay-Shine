@@ -32,7 +32,7 @@ if(frame)frame.addEventListener('load',()=>{if(started&&started.value==='yes')sh
     try{url=new URL(a.getAttribute('href'),location.href)}catch(_){return null}
     if (url.origin!==location.origin) return null;
     const book=/^\/(?:book|booknow)\/?$/.test(url.pathname);
-    const contact=/^\/contact-us\/?$/.test(url.pathname);
+    const contact=/^\/(?:contact-us|request-quote)\/?$/.test(url.pathname);
     if(!book&&!contact) return null;
     if(!/(?:book|price|pricing|quote|walkthrough|estimate|contact us|schedule|consultation)/i.test(label)) return null;
     const button=a.matches('[class*="btn"],[class*="button"],[class*="cta"],.site-book');
