@@ -16,7 +16,7 @@ form.addEventListener('submit',async e=>{e.preventDefault();if(!form.reportValid
 if(form._tbsWidget===undefined){status.textContent='Verification is still loading. Please try again.';return;}
 const token=window.turnstile.getResponse(form._tbsWidget);if(!token){status.textContent='Please complete the spam verification.';status.dataset.state='error';return;}
 const payload=Object.fromEntries(new FormData(form).entries());payload.consent=form.elements.consent.checked;payload.type=form.dataset.tbsLeadForm;payload.page=location.pathname;payload.turnstileToken=token;payload.source=source();btn.disabled=true;const old=btn.textContent;btn.textContent='Sending…';
-try{const r=await fetch('/api/contact-lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const result=await r.json().catch(()=>({}));if(!r.ok)throw Error(result.error||'Unable to send your request');status.textContent='Your message has been sent to Tampa Bay Shine. We will follow up using the contact details you provided.';status.dataset.state='success';const type=payload.type==='contact'?'contact_form_submit':'booking_help_submit';emit(type,{customer_type:payload.customer_type||'Not sure',inquiry_reason:payload.reason||''});form.reset();if(sel)sel.value=getService();window.turnstile.reset(form._tbsWidget);}catch(err){status.textContent=err.message||'Please try again.';status.dataset.state='error';window.turnstile.reset(form._tbsWidget);}finally{btn.disabled=false;btn.textContent=old;}
+try{const r=await fetch('/api/contact-lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const result=await r.json().catch(()=>({}));if(!r.ok || !result.ok)throw Error(result.error||'The server could not confirm your request. Please call us or try again.');status.textContent='Your request was accepted for email delivery. We will follow up using the contact details you provided.'+(result.emailId?' Reference: '+result.emailId:'');status.dataset.state='success';const type=payload.type==='contact'?'contact_form_submit':'booking_help_submit';emit(type,{customer_type:payload.customer_type||'Not sure',inquiry_reason:payload.reason||''});form.reset();if(sel)sel.value=getService();window.turnstile.reset(form._tbsWidget);}catch(err){status.textContent=err.message||'Please try again.';status.dataset.state='error';window.turnstile.reset(form._tbsWidget);}finally{btn.disabled=false;btn.textContent=old;}
 });}
 setup();
 const dialog=document.getElementById('tbs-book-assist-dialog');if(!dialog)return;
@@ -26,12 +26,28 @@ function open(reason){if(dialog.open)return;dialog.showModal();emit('booking_hel
 openButtons.forEach(b=>b.addEventListener('click',()=>open('manual')));
 dialog.querySelectorAll('[data-tbs-close-assist]').forEach(b=>b.addEventListener('click',close));
 dialog.addEventListener('click',e=>{if(e.target===dialog)close();});
-// Desktop-only exit intent. Show at most once per session after 25 seconds.
+// Desktop-only: detects movement INTO our own header/top edge as well as
+// mouse leaving the viewport. Mouse events inside BookingKoala's iframe do
+// not bubble to this page, so the previous mouseout-only handler missed exits.
+// A prompt only opens once per tab/session and never interrupts an open dialog.
 const desktop=matchMedia('(hover:hover) and (pointer:fine)').matches;
 const started=Date.now();let asked=false;
-if(desktop)document.addEventListener('mouseout',e=>{
- if(asked || e.relatedTarget || e.clientY>12 || Date.now()-started<25000 || dialog.open)return;
+function maybeExit(trigger){
+ if(asked || Date.now()-started<25000 || dialog.open || document.visibilityState!=='visible')return;
  let already=false;try{already=sessionStorage.getItem('tbs_booking_prompt_shown')==='1';}catch{}
- if(already)return;asked=true;open('exit_intent');
-});
+ if(already)return;
+ asked=true;open(trigger);
+}
+if(desktop){
+ document.addEventListener('mouseout',e=>{
+   if(!e.relatedTarget && e.clientY>=0 && e.clientY<=20)maybeExit('exit_intent');
+ },{passive:true});
+ // Moving from the iframe to the address bar crosses our own header.
+ const header=document.querySelector('.booking-checkout-header');
+ if(header)header.addEventListener('pointerenter',()=>maybeExit('header_exit_intent'),{passive:true});
+ document.addEventListener('pointermove',e=>{
+   if(e.pointerType!=='mouse' || e.clientY>14)return;
+   maybeExit('top_edge_exit_intent');
+ },{passive:true});
+}
 })();

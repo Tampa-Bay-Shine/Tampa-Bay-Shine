@@ -66,7 +66,14 @@ export async function onRequestPost({request, env}) {
   let result;
   try {result=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:`Bearer ${env.RESEND_API_KEY}`,'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)});}
   catch {return response({error:'Your message could not be sent. Please try again or call us.'},502);}
-  if (!result.ok) {console.error('Contact lead Resend delivery API failed',result.status);return response({error:'Your message could not be sent. Please try again or call us.'},502);}
-  return response({ok:true});
+  if (!result.ok) {console.error('Contact lead Resend API rejected request',result.status);return response({error:'Email provider rejected the request. Please call us or try again.'},502);}
+  let receipt={};
+  try {receipt=await result.json();} catch {console.error('Contact lead Resend API returned an unreadable receipt');return response({error:'Email provider did not confirm acceptance. Please call us.'},502);}
+  if (!receipt || typeof receipt.id!=='string' || !receipt.id) {
+    console.error('Contact lead Resend API did not return a message ID');
+    return response({error:'Email provider did not provide a confirmation ID. Please call us.'},502);
+  }
+  console.log('Contact lead accepted by Resend; message ID:',receipt.id);
+  return response({ok:true,emailId:receipt.id});
 }
 export function onRequestGet() {return response({error:'Method not allowed'},405);}
