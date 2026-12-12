@@ -157,3 +157,42 @@
     justify-content: center;
   }
 }
+
+/* TBS_POST_EVENT_FINAL_POLISH_V3 */
+/* Only Post-Event page: give answer heading more horizontal room. */
+@media (min-width:761px) {
+  #post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-card {
+    grid-template-columns:minmax(0,1.08fr) minmax(0,1.18fr);
+    column-gap:clamp(22px,3vw,44px);
+  }
+  #post-event-cleaning .tbs-ai-service-answer .tbs-ai-answer-card h2 {
+    max-width:35ch;
+    font-size:clamp(22px,2.1vw,29px);
+    line-height:1.22;
+  }
+}
+/* More legible card details without changing the main headings. */
+#post-event-cleaning .tbs-event-feature-copy p,
+#post-event-cleaning .tbs-event-feature-copy a,
+#post-event-cleaning #included-services .card li,
+#post-event-cleaning #service-areas .card p,
+#post-event-cleaning #service-areas .card a,
+#post-event-cleaning #service-areas > p,
+#post-event-cleaning #party-plan .card p,
+#post-event-cleaning #party-plan .card li,
+#post-event-cleaning #party-plan .card summary {
+  font-size:clamp(14px,1.12vw,16px);
+  line-height:1.55;
+}
+#post-event-cleaning .tbs-event-feature-copy a,
+#post-event-cleaning #service-areas .card a {
+  font-weight:700;
+  text-underline-offset:3px;
+}
+@media(max-width:760px){
+  #post-event-cleaning .tbs-event-feature-copy p,
+  #post-event-cleaning #included-services .card li,
+  #post-event-cleaning #service-areas .card p {
+    font-size:15px;
+  }
+}
