@@ -205,3 +205,39 @@
 #post-event-cleaning .tbs-event-city-footer a {color:#143979;font-weight:800;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){#post-event-cleaning .tbs-event-city-row{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){#post-event-cleaning .tbs-event-city-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#post-event-cleaning .tbs-event-city-row li:last-child:nth-child(odd){grid-column:1/-1}}
+
+/* TBS_POST_EVENT_FINAL_UX_V5 */
+/* Full-width event location description, natural line wrapping. */
+#post-event-cleaning #service-areas.tbs-event-area-compact > p.muted {
+ max-width:none; width:100%; box-sizing:border-box; margin:12px 0 20px;
+ line-height:1.65; text-wrap:pretty;
+}
+#post-event-cleaning #service-areas .tbs-event-city-row {margin-top:12px}
+#post-event-cleaning #service-areas .tbs-event-city-footer {
+ max-width:none; width:100%; margin:18px 0 0; text-wrap:pretty;
+}
+/* Replace the repeated audience-card layout with one concise description. */
+#post-event-cleaning #who-we-serve.tbs-event-audience {padding-block:24px}
+#post-event-cleaning #who-we-serve.tbs-event-audience p {
+ max-width:none; margin:12px 0 0; color:#34445f;
+ font-size:clamp(15px,1.24vw,17px); line-height:1.65; text-wrap:pretty;
+}
+#post-event-cleaning #who-we-serve.tbs-event-audience strong {color:#14245a}
+/* Keep the checklist's quote panel content-sized, not vertically stretched. */
+#post-event-cleaning #party-plan .grid.cols-2 {align-items:start}
+#post-event-cleaning #party-plan .tbs-event-quote-card {align-self:start}
+#post-event-cleaning #party-plan .tbs-event-quote-card > p {
+ font-size:clamp(14px,1.2vw,16px); line-height:1.6; margin:6px 0 12px;
+}
+#post-event-cleaning #party-plan .tbs-event-quote-details {
+ margin:0 0 18px 19px; padding:0; color:#24334f;
+ font-size:clamp(14px,1.18vw,16px); line-height:1.65;
+}
+#post-event-cleaning #party-plan .tbs-event-quote-card .cta-row {margin-top:12px}
+#post-event-cleaning #howto .card .muted {
+ font-size:clamp(14px,1.18vw,16px); line-height:1.65;
+}
+@media(max-width:760px){
+ #post-event-cleaning #who-we-serve.tbs-event-audience {padding-block:18px}
+ #post-event-cleaning #party-plan .tbs-event-quote-card .cta-row .btn {min-height:46px}
+}
