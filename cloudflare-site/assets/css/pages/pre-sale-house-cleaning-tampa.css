@@ -95,3 +95,43 @@
 @media(max-width:900px){.tbs-presale .tbs-presale-hero-grid{grid-template-columns:1fr}.tbs-presale .tbs-presale-hero-copy h1{max-width:none}}
 @media(max-width:650px){.tbs-presale .tbs-presale-crumb ol{font-size:13px}.tbs-presale .tbs-presale-hero-grid{padding:22px 18px}.tbs-presale .tbs-presale-hero-media,.tbs-presale .tbs-presale-hero-media img{aspect-ratio:16/10}}
 @media(prefers-reduced-motion:reduce){.tbs-presale-btn{transition:none}}
+
+/* TBS_PRESALE_REFINEMENTS_V3 */
+/* Better readability without changing the /services/-aligned visual system. */
+.tbs-presale .tbs-presale-card p {
+  font-size:clamp(15px,1.18vw,17px);
+  line-height:1.68;
+}
+.tbs-presale .tbs-presale-card a {
+  font-size:clamp(14px,1.12vw,16px);
+  line-height:1.55;
+}
+.tbs-presale .tbs-presale-checklist li,
+.tbs-presale .tbs-presale-tip li {
+  font-size:clamp(15px,1.16vw,16px);
+  line-height:1.68;
+}
+.tbs-presale .tbs-presale-section-head p,
+.tbs-presale .tbs-presale-light-card p,
+.tbs-presale .tbs-presale-related p {
+  font-size:clamp(15px,1.18vw,17px);
+  line-height:1.66;
+}
+.tbs-presale .tbs-presale-handoff-note {
+  margin:20px 0 0;
+  max-width:95ch;
+  padding:16px 20px;
+  border-left:4px solid #f4c613;
+  border-radius:0 12px 12px 0;
+  background:#f4f7ff;
+  color:#24334f;
+  font-size:clamp(15px,1.18vw,17px);
+  line-height:1.7;
+}
+.tbs-presale .tbs-presale-handoff-note strong {color:#111b59}
+@media(max-width:650px) {
+  .tbs-presale .tbs-presale-handoff-note {padding:15px 16px}
+  .tbs-presale .tbs-presale-card p,
+  .tbs-presale .tbs-presale-checklist li,
+  .tbs-presale .tbs-presale-tip li {font-size:15px}
+}
