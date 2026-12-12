@@ -1,0 +1,26 @@
+/* First-party contact and booking recovery v1; scoped to new components. */
+.tbs-lead-form{padding:23px 28px 30px;max-width:960px;margin:auto;color:#192338}
+.tbs-lead-form .tbs-lead-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.tbs-lead-form label{display:block;font-size:.92rem;font-weight:700;margin:0 0 15px}
+.tbs-lead-form input:not([type=checkbox]),.tbs-lead-form select,.tbs-lead-form textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:1rem;min-height:46px;padding:11px;border:1px solid #aebccc;border-radius:8px;background:white;color:#18283b}
+.tbs-lead-form textarea{resize:vertical;min-height:100px}
+.tbs-lead-form input:focus-visible,.tbs-lead-form textarea:focus-visible,.tbs-lead-form select:focus-visible{outline:3px solid #80bafb;outline-offset:2px}
+.tbs-lead-form .tbs-lead-check{display:flex;gap:9px;align-items:flex-start;font-size:.87rem;font-weight:400}
+.tbs-lead-form .tbs-lead-check input{margin-top:5px;flex-shrink:0}
+.tbs-lead-form .tbs-lead-submit,.tbs-book-assist-action{min-height:46px;border:0;border-radius:9px;background:#f4c613;color:#101529;font-weight:900;padding:12px 18px;cursor:pointer}
+.tbs-lead-form .tbs-lead-submit:disabled{opacity:.6;cursor:wait}
+.tbs-lead-status{font-weight:700;margin:10px 0;min-height:1.2em}
+.tbs-lead-status[data-state=success]{color:#12613d}.tbs-lead-status[data-state=error]{color:#a12430}
+.tbs-lead-hp{position:absolute!important;left:-99999px!important;width:1px;height:1px;opacity:0}
+.tbs-support-note{border-left:5px solid #f4c613;background:#fff9e0;padding:15px 18px;border-radius:8px;margin:12px 20px 18px;font-size:.95rem}
+.tbs-book-assist-float{position:fixed;bottom:22px;right:18px;z-index:2500;border:2px solid #fff;border-radius:999px;background:#0f0889;color:white;box-shadow:0 6px 20px #0005;padding:13px 17px;font-weight:800;cursor:pointer}
+.tbs-assist-dialog{border:0;padding:0;max-width:570px;width:calc(100% - 26px);max-height:min(92vh,790px);overflow:auto;border-radius:16px;box-shadow:0 22px 70px #0005}
+.tbs-assist-dialog::backdrop{background:rgba(6,14,38,.55)}
+.tbs-assist-dialog .tbs-assist-head{background:#0f0889;color:white;padding:17px 23px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.tbs-assist-dialog .tbs-assist-head h2{font-size:1.35rem;line-height:1.3;color:#fff;margin:0}
+.tbs-assist-dialog .tbs-assist-close{border:1px solid white;color:white;background:transparent;border-radius:8px;font-size:1.15rem;min-height:36px;min-width:36px;cursor:pointer}
+.tbs-assist-dialog .tbs-assist-intro{padding:17px 24px 0;margin:0}
+.tbs-assist-dialog .tbs-lead-form{padding-top:12px;padding-bottom:18px}
+.tbs-assist-footer{padding:0 24px 24px;display:flex;flex-wrap:wrap;gap:12px}
+.tbs-assist-footer a{color:#0f0889;font-weight:800}
+@media(max-width:650px){.tbs-lead-form .tbs-lead-grid{grid-template-columns:1fr;gap:0}.tbs-lead-form{padding:16px}.tbs-book-assist-float{bottom:12px;right:12px}.tbs-assist-dialog .tbs-lead-form{padding:14px}}

@@ -26,6 +26,7 @@
 <link href="/assets/css/pages/contact-experience.css?v=20261202-customer-notice-v1" rel="stylesheet"/>
 <link href="/assets/css/pages/contact-commercial-inquiry-v1.css?v=20261123-phase7b-v1" rel="stylesheet"/>
 <link href="/assets/css/main.css?v=20261124-mobile-cta-v2" rel="stylesheet"/>
+<link href="/assets/css/pages/contact-recovery.css?v=20261212" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","@id":"https://tampabayshine.com/contact-us/#webpage","url":"https://tampabayshine.com/contact-us/","name":"Contact Tampa Bay Shine | Cleaning Service Questions","description":"Contact Tampa Bay Shine for residential or commercial cleaning questions, appointment help, custom cleaning needs, pricing and booking assistance.","inLanguage":"en-US","dateModified":"2026-10-21","isPartOf":{"@id":"https://tampabayshine.com/#website"},"about":{"@id":"https://tampabayshine.com/#organization"},"publisher":{"@id":"https://tampabayshine.com/#organization"}}</script>
 <!-- TBS_GOOGLE_TAG_START -->
 <script>
@@ -59,8 +60,8 @@
 
       <p class="contact-lead">
         New to Tampa Bay Shine? Ask us about cleaning services and custom
-        quotes. Existing customers should email us about appointments,
-        scheduling, or any other questions.
+        quotes. Existing customers can also contact us using the new
+        website form below, or email us about appointments and scheduling.
       </p>
 
       <div class="contact-trust">
@@ -139,49 +140,31 @@
           <p>
             New to Tampa Bay Shine? Use the form below for residential or
             commercial cleaning questions and quote requests. If you are
-            already a customer or your contact information is on file,
-            please email us instead using the option below.
+            already a customer, you may use this new form as well. Messages go
+            directly to our team instead of the BookingKoala contact system.
           </p>
         </div>
 
       </div>
-
-      <!-- TBS_CONTACT_EXISTING_CUSTOMER_NOTICE_20261202 -->
-      <aside class="contact-customer-notice" aria-labelledby="contact-customer-notice-title">
-        <div class="contact-customer-notice-copy">
-          <h3 id="contact-customer-notice-title">Already a customer? Please email us instead.</h3>
-          <p>If you are an existing Tampa Bay Shine customer, or your email address or phone number is already on file, <strong>do not use the form below.</strong> Your message may not be delivered to our team.</p>
-          <p>For appointment questions, changes, or any other message, email <a href="mailto:sales@tampabayshine.com">sales@tampabayshine.com</a>.</p>
-          <p class="contact-customer-notice-new">The form below is for new inquiries from people whose contact information is not already on file.</p>
-        </div>
-        <a class="contact-customer-notice-action" href="mailto:sales@tampabayshine.com">Email Tampa Bay Shine</a>
-      </aside>
-      <!-- /TBS_CONTACT_EXISTING_CUSTOMER_NOTICE_20261202 -->
-
-      <div class="contact-embed">
-
-        <iframe
-          src="https://tampabayshine.bookingkoala.com/contact-us?embed=true"
-          title="Contact Tampa Bay Shine"
-          style="border:none;height:1000px;"
-          width="100%"
-          scrolling="no">
-        </iframe>
-
-        <script
-          src="https://tampabayshine.bookingkoala.com/resources/embed.js"
-          defer>
-        </script>
-
-        <noscript>
-          <p>
-            JavaScript is required for the embedded contact form.
-            <a href="https://tampabayshine.bookingkoala.com/contact-us">
-              Open the Tampa Bay Shine contact form.
-            </a>
-          </p>
-        </noscript>
-
+      <aside class="tbs-support-note"><strong>Existing customers can use this form too.</strong> Requests are emailed directly to Tampa Bay Shine, including messages from email addresses and phone numbers already in our customer records. For urgent appointment changes, please call <a href="tel:+17273511779">727-351-1779</a>.</aside>
+      <div class="tbs-firstparty-contact">
+<form class="tbs-lead-form" data-tbs-lead-form="contact" novalidate>
+      <div class="tbs-lead-hp" aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="tbs-lead-grid">
+       <label>Your name *<input name="name" autocomplete="name" maxlength="120" required></label>
+       <label>Are you already a customer? *<select name="customer_type" required><option value="">Select an option</option><option>New customer</option><option>Existing customer</option><option>Not sure</option></select></label>
+       <label>Email address<input type="email" name="email" autocomplete="email" maxlength="254" placeholder="Email or phone required"></label>
+       <label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="35" placeholder="Email or phone required"></label>
+       <label>What do you need help with? *<select name="reason" required><option value="">Choose a topic</option><option>General question</option><option>Booking assistance</option><option>Schedule or appointment</option><option>Commercial inquiry</option><option>Other</option></select></label>
+       <label>Cleaning service (optional)<select name="service"><option value="">Not sure / other</option><option>Standard Cleaning</option><option>Deep Cleaning</option><option>Move-Out Cleaning</option><option>Deep Move-In / Move-Out Cleaning</option><option>Office / Commercial Cleaning</option><option>Airbnb Turnover</option><option>Other</option></select></label>
+      </div>
+      <label>Your question or message *<textarea name="message" required minlength="5" maxlength="2000" rows="5" placeholder="Tell us what you need help with..."></textarea></label>
+      <label class="tbs-lead-check"><input type="checkbox" name="consent" required><span>I agree to be contacted by Tampa Bay Shine about my request using the information provided. * <a href="/privacy-policy/">Privacy Policy</a></span></label>
+      <div data-tbs-turnstile aria-label="Spam protection"></div>
+      <p class="tbs-lead-status" data-tbs-status role="status" aria-live="polite"></p>
+      <button type="submit" class="tbs-lead-submit">Send Message to Tampa Bay Shine</button>
+      <p style="font-size:.8rem;color:#586375">This form sends directly to our team. Existing customer messages are welcome. No booking is created.</p>
+    </form>
       </div>
 
     </div>
@@ -216,6 +199,7 @@
 
   </section>
 
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
   <!-- TBS_COMMERCIAL_INQUIRY_ROUTING_PHASE7B_V1 -->
   <script>
   (function () {
@@ -244,6 +228,7 @@
   <!-- /TBS_COMMERCIAL_INQUIRY_ROUTING_PHASE7B_V1 -->
 </main>
 <footer class="site-footer"><div class="site-shell site-footer-grid"><div class="site-footer-brand"><strong>Tampa Bay Shine</strong><p>Professional residential and commercial cleaning across Tampa Bay.</p><p><a href="tel:+17273511779">727.351.1779</a><br/><a href="mailto:sales@tampabayshine.com">sales@tampabayshine.com</a></p></div><div class="site-footer-links"><strong>Explore</strong><a href="/services/">Services</a><a href="/locations/">Locations</a><a href="/blog/">Cleaning Guides</a><a href="/coupons/">Coupons</a></div><div class="site-footer-links"><strong>Company</strong><a href="/about/">About</a><a href="/contact-us/">Contact Us</a><a href="/careers/">Careers</a><a href="/realtor-partners/">Realtor Partners</a><!-- TBS_LOCAL_SERVICE_PARTNERS_FOOTER_20261207 --><a href="/partners/">Local Service Partners</a></div><div class="site-footer-links"><strong>Customer</strong><a href="/book/">See My Price</a><a href="/login/">Customer Login</a><a href="/gift-card/">Gift Cards</a></div></div><div class="site-shell site-footer-bottom"><span>&copy; Tampa Bay Shine, LLC</span><div class="site-footer-legal"><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/sms-opt-in/">SMS Opt-In / Opt-Out</a></div></div></footer>
+<script defer src="/assets/js/contact-recovery.js?v=20261212"></script>
 <script defer src="/assets/js/main.js?v=20261124-mobile-cta-v2"></script>
 </body>
 </html>

@@ -68,3 +68,6 @@ if(frame)frame.addEventListener('load',()=>{if(started&&started.value==='yes')sh
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});
   else init();
 })();
+
+/* TBS_FIRST_TOUCH_CAMPAIGN_20261212: session-level attribution only; no PII stored. */
+(()=>{try{const p=new URLSearchParams(location.search);const keys=['utm_source','utm_medium','utm_campaign','utm_content'];if(sessionStorage.getItem('tbs_first_utm'))return;const first={};let found=false;for(const k of keys){first[k]=(p.get(k)||'').slice(0,110);if(first[k])found=true;}if(found)sessionStorage.setItem('tbs_first_utm',JSON.stringify(first));}catch(_){}})();

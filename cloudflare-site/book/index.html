@@ -20,6 +20,7 @@
 <meta property="og:type" content="website"/>
 <link href="/assets/css/pages/booking-experience.css?v=20261207-booking-polish-v2" rel="stylesheet"/>
 <link href="/assets/css/main.css?v=20261124-mobile-cta-v2" rel="stylesheet"/>
+<link href="/assets/css/pages/contact-recovery.css?v=20261212" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://tampabayshine.com/book/#webpage","url":"https://tampabayshine.com/book/","name":"Book Your Cleaning | Tampa Bay Shine","description":"Get your Tampa Bay Shine residential cleaning price, customize your service, choose an available appointment and book securely online.","inLanguage":"en-US","isPartOf":{"@id":"https://tampabayshine.com/#website"},"about":{"@id":"https://tampabayshine.com/#organization"}}</script>
 <!-- TBS_GOOGLE_TAG_START -->
 <script>
@@ -768,10 +769,35 @@
 <section class="booking-help">
   <div class="site-shell booking-help-inner">
     <div><span class="booking-eyebrow">Need Help?</span><h2>We're Here if You Need Us</h2><p>Questions about your cleaning or the booking process? Call Tampa Bay Shine or send us a message.</p></div>
-    <div class="booking-help-actions"><a class="booking-btn booking-btn-primary" href="tel:+17273511779">Call 727.351.1779</a><a class="booking-btn booking-btn-secondary" href="/contact-us/">Contact Us</a></div>
+    <div class="booking-help-actions"><button type="button" class="booking-btn booking-btn-secondary" data-tbs-open-assist>Ask a Question</button><a class="booking-btn booking-btn-primary" href="tel:+17273511779">Call 727.351.1779</a><a class="booking-btn booking-btn-secondary" href="/contact-us/">Contact Us</a></div>
   </div>
 </section>
 </div>
+
+<button type="button" class="tbs-book-assist-float" data-tbs-open-assist aria-haspopup="dialog">Questions? Ask Us</button>
+<dialog class="tbs-assist-dialog" id="tbs-book-assist-dialog" aria-labelledby="tbs-assist-title">
+  <div class="tbs-assist-head"><h2 id="tbs-assist-title">Questions Before Booking?</h2><button type="button" class="tbs-assist-close" aria-label="Close help dialog" data-tbs-close-assist>&times;</button></div>
+  <p class="tbs-assist-intro">Need help with pricing, availability or the cleaning process? Send us a question, or continue your booking.</p>
+<form class="tbs-lead-form" data-tbs-lead-form="booking_assistance" novalidate>
+      <div class="tbs-lead-hp" aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="tbs-lead-grid">
+       <label>Your name *<input name="name" autocomplete="name" maxlength="120" required></label>
+       <label>Are you already a customer? *<select name="customer_type" required><option value="">Select an option</option><option>New customer</option><option>Existing customer</option><option>Not sure</option></select></label>
+       <label>Email address<input type="email" name="email" autocomplete="email" maxlength="254" placeholder="Email or phone required"></label>
+       <label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="35" placeholder="Email or phone required"></label>
+       <label>What do you need help with? *<select name="reason" required><option value="">Choose a topic</option><option>General question</option><option>Booking assistance</option><option>Schedule or appointment</option><option>Commercial inquiry</option><option>Other</option></select></label>
+       <label>Cleaning service (optional)<select name="service"><option value="">Not sure / other</option><option>Standard Cleaning</option><option>Deep Cleaning</option><option>Move-Out Cleaning</option><option>Deep Move-In / Move-Out Cleaning</option><option>Office / Commercial Cleaning</option><option>Airbnb Turnover</option><option>Other</option></select></label>
+      </div>
+      <label>Your question or message *<textarea name="message" required minlength="5" maxlength="2000" rows="3" placeholder="Tell us what you need help with..."></textarea></label>
+      <label class="tbs-lead-check"><input type="checkbox" name="consent" required><span>I agree to be contacted by Tampa Bay Shine about my request using the information provided. * <a href="/privacy-policy/">Privacy Policy</a></span></label>
+      <div data-tbs-turnstile aria-label="Spam protection"></div>
+      <p class="tbs-lead-status" data-tbs-status role="status" aria-live="polite"></p>
+      <button type="submit" class="tbs-lead-submit">Send My Question</button>
+      <p style="font-size:.8rem;color:#586375">This form sends directly to our team. Existing customer messages are welcome. No booking is created.</p>
+    </form>
+  <div class="tbs-assist-footer"><a href="/request-quote/?utm_source=website&amp;utm_medium=booking_help&amp;utm_campaign=booking_recovery">Request a Custom Quote</a><button type="button" class="tbs-book-assist-action" data-tbs-close-assist>Continue Booking</button></div>
+</dialog>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 </main>
 <footer class="site-footer booking-checkout-footer">
   <div class="site-shell booking-footer-inner">
@@ -793,6 +819,7 @@
     <span>&copy; Tampa Bay Shine, LLC</span>
   </div>
 </footer>
+<script defer src="/assets/js/contact-recovery.js?v=20261212"></script>
 <script defer src="/assets/js/main.js?v=20261124-mobile-cta-v2"></script>
 </body>
 </html>
