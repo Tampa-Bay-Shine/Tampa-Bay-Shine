@@ -5,7 +5,7 @@ const clean = (value, max = 200) => typeof value === "string"
   ? value.trim().replace(/[\u0000-\u001f\u007f]/g, " ").slice(0, max)
   : "";
 const emailValid = (email) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && email.length <= 254;
-const services = new Set(["Standard House Cleaning","Deep Cleaning","Move-In / Move-Out Cleaning","Airbnb / Vacation Rental Turnover","Office / Commercial Cleaning","Window Cleaning","Floor Cleaning / Floor Care","Other Cleaning Service"]);
+const services = new Set(["Standard House Cleaning","Deep Cleaning","Move-In / Move-Out Cleaning","Airbnb / Vacation Rental Turnover","Office / Commercial Cleaning","Window Cleaning","Other Cleaning Service"]);
 const frequencies = new Set(["One-time","Weekly","Biweekly","Monthly","2 days per week","3 days per week","4 days per week","5 days per week","6 days per week","Daily / 7 days per week","Not sure yet"]);
 const escapeHtml = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 const expectedOrigin = "https://tampabayshine.com";
