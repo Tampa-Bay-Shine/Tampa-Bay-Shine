@@ -1,4 +1,4 @@
-/* Tampa Bay Shine independent SEO decision review v2. No paid GSC Wizard calls. */
+/* Tampa Bay Shine SEO decision review v2. Uses the dashboard's generated Google and inspection data. */
 (()=>{'use strict';
 const root=document.getElementById('tbs-decision-review');if(!root)return;
 const $=id=>document.getElementById(id);
@@ -43,6 +43,6 @@ Promise.all(sourceFiles.map(x=>fetch(x,{cache:'no-store'}).then(r=>{if(!r.ok)thr
  valid.sort((a,b)=>{const priority=x=>num(x.evidence?.impressions)*(1+Math.min(1,num(x.evidence?.clicks)/5))*(num(x.evidence?.position)<=15?1.2:1);return priority(b)-priority(a)});
  for(const item of valid){const topic=canonicalTopic(item);if(used.has(topic))continue;used.add(topic);focused.push(item);if(focused.length===5)break}
  $('tbs-dr-actions').innerHTML=`<p class="tbs-dr-note">${fmt(valid.length)} observations meet the review threshold (40+ impressions, positions 4–25, high confidence); showing up to five distinct query themes. These are <b>candidates</b>, not promises of more traffic.</p>${focused.length?`<ol class="tbs-dr-action-list">${focused.map((x,i)=>`<li><div class="tbs-dr-rank">Review ${i+1} · ${fmt(x.evidence?.impressions)} impressions · position ${esc(x.evidence?.position??'—')}</div><strong>${esc(x.subject||x.query||x.page||'SEO opportunity')}</strong><p>${fmt(x.evidence?.clicks)} clicks in the current 28-day period. ${esc(x.why_flagged||'Search visibility merits investigation.')}</p><details><summary>Recommended check and measurement</summary><p>${esc(x.recommended_action||'Confirm the ranking URL and intent before editing.')}</p><p>${esc(x.measurement?.['30_days']||'Compare subsequent performance after changes.')}</p></details><button type="button" class="tbs-dr-evidence" data-tbs-evidence-id="${esc(x.id||'')}">View supporting evidence</button></li>`).join('')}</ol>`:'<p class="tbs-dr-note">No actions meet the current evidence threshold. Use the full Opportunity Intelligence view for research.</p>'}`;
- $('tbs-dr-status').textContent='GSC, GA4, and existing inspection data — independent of GSC Wizard.';
+ $('tbs-dr-status').textContent='Google Search Console, GA4, and Google URL Inspection data.';
 }).catch(err=>{$('tbs-dr-status').textContent='Decision review could not load: '+err.message;});
 })();

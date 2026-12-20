@@ -23,6 +23,14 @@ The dashboard deploys separately from the public website.
 
 ## Data architecture
 
+The dashboard does not require a paid SEO platform subscription. Its Google
+performance and URL inspection data are collected directly through Google's
+Search Console APIs using Google OAuth; GA4 reporting uses Google's Analytics
+Data API. The browser reads generated JSON rather than using API credentials.
+Competitor observations and optional AI visibility benchmarks have their own
+independent sources; unavailable observations must remain unavailable rather
+than being estimated or inferred.
+
 **GSC** measures Google visibility: impressions, clicks, CTR, average
 position, queries, pages, query/page combinations, and tracked-keyword
 trends. GSC does not report BookingKoala bookings and cannot reliably

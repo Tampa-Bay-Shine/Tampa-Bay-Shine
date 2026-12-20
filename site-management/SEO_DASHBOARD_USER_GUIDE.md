@@ -7,7 +7,8 @@ dashboard for Google Search and website conversion activity.
 
 **Dashboard:** https://seo.tampabayshine.com/
 
-It combines Google Search Console and Google Analytics 4 to answer:
+It combines Google Search Console and Google Analytics 4, plus direct Google URL
+Inspection results, without requiring a paid SEO platform subscription, to answer:
 
 1.  Are more potential customers finding Tampa Bay Shine in Google?
 2.  Are those visitors taking actions that can become customers?
