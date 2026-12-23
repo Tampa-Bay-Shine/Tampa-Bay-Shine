@@ -3,7 +3,7 @@ import argparse
 
 GA4="G-XK4CTL9KWM"
 ADS="AW-17001979579"
-EVENTS=["booknow_click","phone_click","contact_click","commercial_quote_start","coupon_click","review_click"]
+EVENTS=["booknow_click","phone_click","contact_click","commercial_quote_start","quote_request_click","coupon_click","review_click"]
 DOMAINS=["tampabayshine.com","tampabayshine.bookingkoala.com","booking.tampabayshine.com"]
 
 def main():
