@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T19:09:19.402753+00:00",
+  "generated_at": "2026-12-26T17:55:43.538873+00:00",
   "period": {
-    "start": "2026-11-25",
-    "end": "2026-12-22",
+    "start": "2026-11-26",
+    "end": "2026-12-23",
     "days": 28
   },
   "counts": {
     "total": 27,
-    "high": 7,
-    "medium": 19,
-    "low": 1
+    "high": 8,
+    "medium": 17,
+    "low": 2
   },
   "methodology": {
     "purpose": "Evidence-based weekly SEO/AEO opportunity queue using existing dashboard datasets.",
@@ -46,25 +46,25 @@
       "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
+          "start": "2026-11-26",
+          "end": "2026-12-23",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 49.0,
+        "impressions": 48.0,
         "ctr_percent": 0.0,
-        "position": 12.61,
-        "position_change": -0.38
+        "position": 12.65,
+        "position_change": -0.18
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 28,
-        "impressions": 56.0,
+        "observed_days": 29,
+        "impressions": 57.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 12.57
+        "position": 12.65
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -101,25 +101,25 @@
       "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
+          "start": "2026-11-26",
+          "end": "2026-12-23",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 163.0,
+        "impressions": 164.0,
         "ctr_percent": 0.0,
-        "position": 13.8,
-        "position_change": -1.62
+        "position": 13.84,
+        "position_change": -1.69
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 34,
-        "impressions": 496.0,
+        "observed_days": 35,
+        "impressions": 497.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 11.51
+        "position": 11.53
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -156,25 +156,25 @@
       "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
+          "start": "2026-11-26",
+          "end": "2026-12-23",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 60.0,
+        "impressions": 61.0,
         "ctr_percent": 0.0,
-        "position": 13.85,
-        "position_change": -4.35
+        "position": 13.87,
+        "position_change": -4.44
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 78,
-        "impressions": 125.0,
+        "observed_days": 79,
+        "impressions": 127.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 11.21
+        "position": 11.2
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -201,6 +201,93 @@
       "seo_events": []
     },
     {
+      "id": "opp-abe0f3b3dae16f38",
+      "type": "gsc_action",
+      "priority": "high",
+      "confidence": "high",
+      "subject": "dental office cleaning services",
+      "query": "dental office cleaning services",
+      "page": "https://tampabayshine.com/medical-office-cleaning-tampa",
+      "why_flagged": "The existing deterministic GSC Action Center classified this as Striking distance.",
+      "evidence": {
+        "category": "Striking distance",
+        "gsc_evidence": "Position 19.95; 77 impressions; impressions +54; position improvement +4.18.",
+        "data_level": "high"
+      },
+      "post_change_evidence": {
+        "boundary": "2026-10-05",
+        "history_end": "2026-12-23",
+        "status": "post_boundary_evidence_available",
+        "observed_days": 61,
+        "impressions": 137.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "position": 22.04
+      },
+      "decision_status": "actionable",
+      "business_priority": {
+        "status": "active",
+        "matched_term": null,
+        "reason": null
+      },
+      "conversion_context": {
+        "scope": "organic_sitewide",
+        "path": "/medical-office-cleaning-tampa",
+        "sessions": 95.0,
+        "booking_starts": 15.0,
+        "confirmed_bookings": 1.0,
+        "booking_start_rate": 15.79,
+        "confirmed_booking_rate": 1.05,
+        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
+      },
+      "recommended_action": "Review the ranking landing page for search-intent alignment. Strengthen relevant internal links and improve the section that most directly answers this query while preserving content already earning visibility.",
+      "measurement": {
+        "30_days": "Recheck impressions, clicks, CTR, and average position for dental office cleaning services. Confirm that Google is still selecting the intended landing page.",
+        "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
+        "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
+      },
+      "seo_events": []
+    },
+    {
+      "id": "opp-4a707020b9a1ed95",
+      "type": "gsc_action",
+      "priority": "high",
+      "confidence": "high",
+      "subject": "https://tampabayshine.com/bathroom-cleaning-services",
+      "query": null,
+      "page": "https://tampabayshine.com/bathroom-cleaning-services",
+      "why_flagged": "The existing deterministic GSC Action Center classified this as Page visibility decline.",
+      "evidence": {
+        "category": "Page visibility decline",
+        "gsc_evidence": "Page impressions fell from 76 to 22 (-54, 71% decline).",
+        "data_level": "high"
+      },
+      "post_change_evidence": null,
+      "decision_status": "actionable",
+      "business_priority": {
+        "status": "active",
+        "matched_term": null,
+        "reason": null
+      },
+      "conversion_context": {
+        "scope": "organic_sitewide",
+        "path": "/bathroom-cleaning-services",
+        "sessions": 95.0,
+        "booking_starts": 15.0,
+        "confirmed_bookings": 1.0,
+        "booking_start_rate": 15.79,
+        "confirmed_booking_rate": 1.05,
+        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
+      },
+      "recommended_action": "Review the queries that previously generated visibility for this URL. Check indexing, canonical status, internal links, recent content changes, and competing pages before rewriting it.",
+      "measurement": {
+        "30_days": "Recheck impressions, clicks, CTR, and average position for https://tampabayshine.com/bathroom-cleaning-services. Confirm that Google is still selecting the intended landing page.",
+        "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
+        "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
+      },
+      "seo_events": []
+    },
+    {
       "id": "opp-63d04ac9363fdb41",
       "type": "gsc_action",
       "priority": "high",
@@ -211,7 +298,7 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Page visibility decline.",
       "evidence": {
         "category": "Page visibility decline",
-        "gsc_evidence": "Page impressions fell from 258 to 159 (-99, 38% decline).",
+        "gsc_evidence": "Page impressions fell from 257 to 151 (-106, 41% decline).",
         "data_level": "high"
       },
       "post_change_evidence": null,
@@ -250,12 +337,12 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Visibility decline.",
       "evidence": {
         "category": "Visibility decline",
-        "gsc_evidence": "Impressions fell from 68 to 27 (-41, 60% decline); position change +12.05. Current landing page: https://tampabayshine.com/move-out-cleaning-checklist.",
+        "gsc_evidence": "Impressions fell from 71 to 24 (-47, 66% decline); position change +12.28. Current landing page: https://tampabayshine.com/move-out-cleaning-checklist.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
         "observed_days": 32,
         "impressions": 89.0,
@@ -298,18 +385,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Striking distance.",
       "evidence": {
         "category": "Striking distance",
-        "gsc_evidence": "Position 18.59; 66 impressions; impressions +45; position improvement +8.60.",
+        "gsc_evidence": "Position 17.72; 69 impressions; impressions +46; position improvement +10.28.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 58,
-        "impressions": 111.0,
+        "observed_days": 59,
+        "impressions": 116.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 19.32
+        "position": 19.08
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -336,54 +423,6 @@
       "seo_events": []
     },
     {
-      "id": "opp-3af62915e1084b65",
-      "type": "gsc_action",
-      "priority": "high",
-      "confidence": "high",
-      "subject": "property management cleaning",
-      "query": "property management cleaning",
-      "page": "https://tampabayshine.com/property-management-cleaning-tampa",
-      "why_flagged": "The existing deterministic GSC Action Center classified this as Striking distance.",
-      "evidence": {
-        "category": "Striking distance",
-        "gsc_evidence": "Position 14.89; 36 impressions; impressions +5; position improvement +5.92.",
-        "data_level": "high"
-      },
-      "post_change_evidence": {
-        "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
-        "status": "post_boundary_evidence_available",
-        "observed_days": 31,
-        "impressions": 66.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "position": 17.83
-      },
-      "decision_status": "actionable",
-      "business_priority": {
-        "status": "active",
-        "matched_term": null,
-        "reason": null
-      },
-      "conversion_context": {
-        "scope": "landing_page",
-        "path": "/property-management-cleaning-tampa",
-        "sessions": 1.0,
-        "booking_starts": 0.0,
-        "confirmed_bookings": 0.0,
-        "booking_start_rate": 0.0,
-        "confirmed_booking_rate": 0.0,
-        "note": "GA4 Organic Search landing-page evidence for the ranking URL. Event counts are not unique-user probabilities."
-      },
-      "recommended_action": "Review the ranking landing page for search-intent alignment. Strengthen relevant internal links and improve the section that most directly answers this query while preserving content already earning visibility.",
-      "measurement": {
-        "30_days": "Recheck impressions, clicks, CTR, and average position for property management cleaning. Confirm that Google is still selecting the intended landing page.",
-        "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
-        "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
-      },
-      "seo_events": []
-    },
-    {
       "id": "opp-76eea33629cb0275",
       "type": "commercial_striking_distance",
       "priority": "medium",
@@ -394,25 +433,25 @@
       "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
+          "start": "2026-11-26",
+          "end": "2026-12-23",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 54.0,
+        "impressions": 58.0,
         "ctr_percent": 0.0,
-        "position": 18.94,
-        "position_change": -6.94
+        "position": 18.93,
+        "position_change": -6.93
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 44,
-        "impressions": 90.0,
+        "observed_days": 45,
+        "impressions": 95.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 19.04
+        "position": 18.96
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -449,25 +488,25 @@
       "why_flagged": "Commercial cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
+          "start": "2026-11-26",
+          "end": "2026-12-23",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 40.0,
+        "impressions": 38.0,
         "ctr_percent": 0.0,
-        "position": 17.23,
-        "position_change": -9.11
+        "position": 18.11,
+        "position_change": -9.97
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 75,
-        "impressions": 113.0,
+        "observed_days": 76,
+        "impressions": 114.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 11.83
+        "position": 11.94
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -504,18 +543,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Emerging opportunity.",
       "evidence": {
         "category": "Emerging opportunity",
-        "gsc_evidence": "Position 26.35; 101 impressions; impressions +89.",
+        "gsc_evidence": "Position 26.31; 107 impressions; impressions +95.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 37,
-        "impressions": 116.0,
+        "observed_days": 38,
+        "impressions": 122.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 27.71
+        "position": 27.61
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -552,18 +591,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Emerging opportunity.",
       "evidence": {
         "category": "Emerging opportunity",
-        "gsc_evidence": "Position 22.54; 70 impressions; impressions +55.",
+        "gsc_evidence": "Position 22.21; 73 impressions; impressions +58.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 24,
-        "impressions": 66.0,
+        "observed_days": 25,
+        "impressions": 70.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 22.62
+        "position": 22.33
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -600,18 +639,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Emerging opportunity.",
       "evidence": {
         "category": "Emerging opportunity",
-        "gsc_evidence": "Position 28.15; 72 impressions; impressions +72.",
+        "gsc_evidence": "Position 27.40; 75 impressions; impressions +75.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 19,
-        "impressions": 72.0,
+        "observed_days": 20,
+        "impressions": 75.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 28.15
+        "position": 27.4
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -648,18 +687,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Emerging opportunity.",
       "evidence": {
         "category": "Emerging opportunity",
-        "gsc_evidence": "Position 37.66; 152 impressions; impressions +100.",
+        "gsc_evidence": "Position 38.01; 152 impressions; impressions +97.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 61,
-        "impressions": 280.0,
+        "observed_days": 62,
+        "impressions": 284.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 36.93
+        "position": 37.08
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -696,18 +735,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Emerging opportunity.",
       "evidence": {
         "category": "Emerging opportunity",
-        "gsc_evidence": "Position 48.75; 55 impressions; impressions +33.",
+        "gsc_evidence": "Position 48.88; 58 impressions; impressions +36.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 19,
-        "impressions": 49.0,
+        "observed_days": 20,
+        "impressions": 53.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 48.78
+        "position": 48.81
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -734,54 +773,6 @@
       "seo_events": []
     },
     {
-      "id": "opp-abe0f3b3dae16f38",
-      "type": "gsc_action",
-      "priority": "medium",
-      "confidence": "high",
-      "subject": "dental office cleaning services",
-      "query": "dental office cleaning services",
-      "page": "https://tampabayshine.com/medical-office-cleaning-tampa",
-      "why_flagged": "The existing deterministic GSC Action Center classified this as Emerging opportunity.",
-      "evidence": {
-        "category": "Emerging opportunity",
-        "gsc_evidence": "Position 20.29; 75 impressions; impressions +53.",
-        "data_level": "high"
-      },
-      "post_change_evidence": {
-        "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
-        "status": "post_boundary_evidence_available",
-        "observed_days": 60,
-        "impressions": 133.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "position": 22.29
-      },
-      "decision_status": "actionable",
-      "business_priority": {
-        "status": "active",
-        "matched_term": null,
-        "reason": null
-      },
-      "conversion_context": {
-        "scope": "organic_sitewide",
-        "path": "/medical-office-cleaning-tampa",
-        "sessions": 95.0,
-        "booking_starts": 15.0,
-        "confirmed_bookings": 1.0,
-        "booking_start_rate": 15.79,
-        "confirmed_booking_rate": 1.05,
-        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
-      },
-      "recommended_action": "Confirm that the best existing service or location page targets this search intent. Strengthen relevant supporting content and internal links. Create a new page only if the search intent is materially different from existing coverage.",
-      "measurement": {
-        "30_days": "Recheck impressions, clicks, CTR, and average position for dental office cleaning services. Confirm that Google is still selecting the intended landing page.",
-        "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
-        "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
-      },
-      "seo_events": []
-    },
-    {
       "id": "opp-4284aab6f528b0e6",
       "type": "gsc_action",
       "priority": "medium",
@@ -792,7 +783,7 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Page visibility decline.",
       "evidence": {
         "category": "Page visibility decline",
-        "gsc_evidence": "Page impressions fell from 50 to 12 (-38, 76% decline).",
+        "gsc_evidence": "Page impressions fell from 49 to 12 (-37, 76% decline).",
         "data_level": "high"
       },
       "post_change_evidence": null,
@@ -831,18 +822,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Emerging opportunity.",
       "evidence": {
         "category": "Emerging opportunity",
-        "gsc_evidence": "Position 40.75; 248 impressions; impressions +135.",
+        "gsc_evidence": "Position 41.52; 246 impressions; impressions +120.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 73,
-        "impressions": 432.0,
+        "observed_days": 74,
+        "impressions": 444.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 39.59
+        "position": 39.98
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -879,18 +870,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Emerging opportunity.",
       "evidence": {
         "category": "Emerging opportunity",
-        "gsc_evidence": "Position 48.35; 183 impressions; impressions +117.",
+        "gsc_evidence": "Position 47.47; 179 impressions; impressions +106.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 67,
-        "impressions": 318.0,
+        "observed_days": 68,
+        "impressions": 322.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 44.84
+        "position": 44.53
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -927,25 +918,25 @@
       "why_flagged": "Broad Local cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
+          "start": "2026-11-26",
+          "end": "2026-12-23",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 52.0,
+        "impressions": 48.0,
         "ctr_percent": 0.0,
-        "position": 17.08,
-        "position_change": -6.62
+        "position": 17.33,
+        "position_change": -6.33
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 74,
-        "impressions": 168.0,
+        "observed_days": 75,
+        "impressions": 169.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 13.35
+        "position": 13.38
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -982,19 +973,19 @@
       "why_flagged": "Broad Local cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
+          "start": "2026-11-26",
+          "end": "2026-12-23",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 60.0,
+        "impressions": 59.0,
         "ctr_percent": 0.0,
-        "position": 15.17,
-        "position_change": -1.24
+        "position": 15.03,
+        "position_change": -0.98
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
         "observed_days": 36,
         "impressions": 157.0,
@@ -1037,19 +1028,19 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
+          "start": "2026-11-26",
+          "end": "2026-12-23",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 58.0,
+        "impressions": 56.0,
         "ctr_percent": 0.0,
-        "position": 17.81,
-        "position_change": -7.04
+        "position": 17.96,
+        "position_change": -6.72
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
         "observed_days": 77,
         "impressions": 148.0,
@@ -1092,25 +1083,25 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
+          "start": "2026-11-26",
+          "end": "2026-12-23",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 66.0,
+        "impressions": 65.0,
         "ctr_percent": 0.0,
-        "position": 18.64,
-        "position_change": -5.54
+        "position": 18.71,
+        "position_change": -5.11
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 76,
-        "impressions": 196.0,
+        "observed_days": 77,
+        "impressions": 198.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 15.4
+        "position": 15.51
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1147,25 +1138,25 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
+          "start": "2026-11-26",
+          "end": "2026-12-23",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 52.0,
+        "impressions": 53.0,
         "ctr_percent": 0.0,
-        "position": 19.65,
-        "position_change": -3.9
+        "position": 19.98,
+        "position_change": -4.13
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 76,
-        "impressions": 148.0,
+        "observed_days": 77,
+        "impressions": 150.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 16.71
+        "position": 16.81
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1202,25 +1193,25 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
+          "start": "2026-11-26",
+          "end": "2026-12-23",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 48.0,
+        "impressions": 47.0,
         "ctr_percent": 0.0,
-        "position": 18.1,
-        "position_change": -8.41
+        "position": 18.38,
+        "position_change": -8.6
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 71,
-        "impressions": 148.0,
+        "observed_days": 72,
+        "impressions": 149.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 14.64
+        "position": 14.68
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1257,25 +1248,25 @@
       "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
       "evidence": {
         "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
+          "start": "2026-11-26",
+          "end": "2026-12-23",
           "days": 28
         },
         "clicks": 0.0,
-        "impressions": 66.0,
+        "impressions": 67.0,
         "ctr_percent": 0.0,
-        "position": 17.89,
-        "position_change": -1.49
+        "position": 18.12,
+        "position_change": -1.77
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 62,
-        "impressions": 134.0,
+        "observed_days": 63,
+        "impressions": 136.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 17.1
+        "position": 17.2
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1302,61 +1293,6 @@
       "seo_events": []
     },
     {
-      "id": "opp-ae4c56eda6ec14cf",
-      "type": "residential_striking_distance",
-      "priority": "medium",
-      "confidence": "high",
-      "subject": "residential cleaning service near me",
-      "query": "residential cleaning service near me",
-      "page": null,
-      "why_flagged": "Residential cleaning-intent query is within positions 4-20 and has enough current impressions to justify focused optimization.",
-      "evidence": {
-        "gsc_period": {
-          "start": "2026-11-25",
-          "end": "2026-12-22",
-          "days": 28
-        },
-        "clicks": 0.0,
-        "impressions": 58.0,
-        "ctr_percent": 0.0,
-        "position": 19.97,
-        "position_change": -5.6
-      },
-      "post_change_evidence": {
-        "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
-        "status": "post_boundary_evidence_available",
-        "observed_days": 77,
-        "impressions": 147.0,
-        "clicks": 0.0,
-        "ctr_percent": 0.0,
-        "position": 16.61
-      },
-      "decision_status": "actionable",
-      "business_priority": {
-        "status": "active",
-        "matched_term": null,
-        "reason": null
-      },
-      "conversion_context": {
-        "scope": "organic_sitewide",
-        "path": null,
-        "sessions": 95.0,
-        "booking_starts": 15.0,
-        "confirmed_bookings": 1.0,
-        "booking_start_rate": 15.79,
-        "confirmed_booking_rate": 1.05,
-        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
-      },
-      "recommended_action": "Inspect the ranking page for exact intent coverage, title/snippet alignment, service proof, and relevant internal links. Strengthen the existing page before creating another URL for the same intent.",
-      "measurement": {
-        "30_days": "Recheck impressions, clicks, CTR, and average position for residential cleaning service near me. Confirm that Google is still selecting the intended landing page.",
-        "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
-        "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
-      },
-      "seo_events": []
-    },
-    {
       "id": "opp-9a11aef55ce447fe",
       "type": "gsc_action",
       "priority": "low",
@@ -1367,18 +1303,18 @@
       "why_flagged": "The existing deterministic GSC Action Center classified this as Emerging opportunity.",
       "evidence": {
         "category": "Emerging opportunity",
-        "gsc_evidence": "Position 21.44; 48 impressions; impressions +45.",
+        "gsc_evidence": "Position 21.73; 49 impressions; impressions +45.",
         "data_level": "high"
       },
       "post_change_evidence": {
         "boundary": "2026-10-05",
-        "history_end": "2026-12-22",
+        "history_end": "2026-12-23",
         "status": "post_boundary_evidence_available",
-        "observed_days": 28,
-        "impressions": 65.0,
+        "observed_days": 29,
+        "impressions": 67.0,
         "clicks": 0.0,
         "ctr_percent": 0.0,
-        "position": 22.17
+        "position": 22.21
       },
       "decision_status": "actionable",
       "business_priority": {
@@ -1399,6 +1335,54 @@
       "recommended_action": "Retain measurement, but do not optimize this query while the service is not a current business focus.",
       "measurement": {
         "30_days": "Recheck impressions, clicks, CTR, and average position for commercial floor cleaning. Confirm that Google is still selecting the intended landing page.",
+        "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
+        "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
+      },
+      "seo_events": []
+    },
+    {
+      "id": "opp-6b44ff0554582b44",
+      "type": "gsc_action",
+      "priority": "low",
+      "confidence": "low",
+      "subject": "commercial floor maintenance",
+      "query": "commercial floor maintenance",
+      "page": "https://tampabayshine.com/floor-cleaning",
+      "why_flagged": "The existing deterministic GSC Action Center classified this as Striking distance.",
+      "evidence": {
+        "category": "Striking distance",
+        "gsc_evidence": "Position 19.53; 59 impressions; impressions +18; position improvement +4.25.",
+        "data_level": "high"
+      },
+      "post_change_evidence": {
+        "boundary": "2026-10-05",
+        "history_end": "2026-12-23",
+        "status": "post_boundary_evidence_available",
+        "observed_days": 63,
+        "impressions": 144.0,
+        "clicks": 0.0,
+        "ctr_percent": 0.0,
+        "position": 18.7
+      },
+      "decision_status": "actionable",
+      "business_priority": {
+        "status": "deprioritized",
+        "matched_term": "floor cleaning",
+        "reason": "Service is not a current business focus."
+      },
+      "conversion_context": {
+        "scope": "organic_sitewide",
+        "path": "/floor-cleaning",
+        "sessions": 95.0,
+        "booking_starts": 15.0,
+        "confirmed_bookings": 1.0,
+        "booking_start_rate": 15.79,
+        "confirmed_booking_rate": 1.05,
+        "note": "No matching GA4 Organic Search landing-page row was available, so this is sitewide Organic Search context rather than page attribution."
+      },
+      "recommended_action": "Retain measurement, but do not optimize this query while the service is not a current business focus.",
+      "measurement": {
+        "30_days": "Recheck impressions, clicks, CTR, and average position for commercial floor maintenance. Confirm that Google is still selecting the intended landing page.",
         "60_days": "Compare the next 28-day period with the prior period. Review Organic Search landing-page sessions and booking-start intent without treating a small sample as proof of causation.",
         "90_days": "Evaluate sustained search visibility plus Organic Search booking starts and confirmed bookings. Keep, refine, or reverse the change based on the combined evidence."
       },
