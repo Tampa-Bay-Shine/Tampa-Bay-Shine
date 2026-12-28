@@ -1,5 +1,6 @@
 from pathlib import Path
-import json, re, sys
+import html, json, re, sys
+from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 
 PRIORITY_PAGES = [
@@ -70,6 +71,71 @@ def check_page(site, label, rel, issues, warnings):
         if not skip or skip.get("href") != "#main-content" or not target:
             issues.append("homepage: skip-to-content link/target missing")
 
+# Only first-party marketing URLs are permitted. BookingKoala is a transaction
+# and review provider, not a second marketing website. Hostnames in analytics
+# linker settings are not URLs and intentionally do not trigger this check.
+BOOKING_PROVIDER = "tampabayshine.bookingkoala.com"
+BOOKING_PATHS = {
+    "/booknow", "/login", "/gift-cards/send", "/live-reviews",
+    "/resources/embed.js",
+}
+BOOKING_URL = re.compile(
+    r"(?<![\w.:/])(?:https?://|//)"
+    r"(?:booking\.tampabayshine\.com|tampabayshine\.bookingkoala\.com)"
+    r"(?=$|[/:?#\s\"'<>)]|&quot;)"
+    r"[^\s\"'<>\x60)\]{}\\,;]*", re.I
+)
+PUBLIC_TEXT_SUFFIXES = {".html", ".htm", ".js", ".mjs", ".ts", ".json", ".xml",
+                        ".txt", ".md", ".css", ".svg", ".webmanifest"}
+
+RETIRED_PATHS = {"/floor-calculator", "/referrals"}
+RETIRED_LINK = re.compile(
+    r"(?<![\w./-])(?:https?://(?:www\.)?tampabayshine\.com)?"
+    r"/(?:floor-calculator|referrals)(?=$|[/?#\s\"'<>)]|&quot;)", re.I
+)
+
+def check_booking_links(site, issues, overrides=None):
+    overrides = overrides or {}
+    for route in RETIRED_PATHS:
+        for path in (site / route.lstrip("/"), site / (route.lstrip("/") + ".html")):
+            if path.exists():
+                issues.append(f"retired route still has a physical path: {path.relative_to(site)}")
+    checked = 0
+    allowed = 0
+    for p in sorted(site.rglob("*")):
+        if not p.is_file() or (p.suffix.lower() not in PUBLIC_TEXT_SUFFIXES
+                               and p.name not in {"_redirects", "_headers"}):
+            continue
+        rel = p.relative_to(site).as_posix()
+        if rel in overrides and overrides[rel] is None:
+            continue
+        checked += 1
+        try:
+            raw = overrides[rel] if rel in overrides else p.read_text(encoding="utf-8-sig")
+        except (OSError, UnicodeError) as exc:
+            issues.append(f"{rel}: cannot audit BookingKoala links: {exc}")
+            continue
+        for lineno, raw_line in enumerate(raw.splitlines(), 1):
+            line = html.unescape(raw_line).replace(r"\/", "/")
+            for match in RETIRED_LINK.finditer(line):
+                issues.append(f"{rel}:{lineno}: retired route referenced: {match.group()}")
+            for match in BOOKING_URL.finditer(line):
+                url = match.group()
+                try:
+                    u = urlsplit("https:" + url if url.startswith("//") else url)
+                    path = u.path.rstrip("/") or "/"
+                    valid_origin = (u.scheme == "https" and
+                                    u.netloc.lower() == BOOKING_PROVIDER)
+                except ValueError:
+                    valid_origin = False
+                    path = ""
+                permitted = valid_origin and path in BOOKING_PATHS
+                if permitted:
+                    allowed += 1
+                else:
+                    issues.append(f"{rel}:{lineno}: unapproved BookingKoala URL: {url}")
+    print(f"BookingKoala link guard: {checked} files scanned; {allowed} allowed URLs")
+
 def main():
     repo = Path(sys.argv[1] if len(sys.argv)>1 else ".").resolve()
     site = repo / "cloudflare-site"
@@ -90,6 +156,7 @@ def main():
         else:
             for part in REQUIRED_CSP_PARTS:
                 if part not in csp.group(1): issues.append(f"CSP missing directive: {part}")
+    check_booking_links(site, issues)
     print("TAMPA BAY SHINE SEO REGRESSION")
     print("="*36)
     print("Priority pages:", len(PRIORITY_PAGES))
