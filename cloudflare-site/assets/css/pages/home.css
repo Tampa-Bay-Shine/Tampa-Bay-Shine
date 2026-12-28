@@ -2663,3 +2663,33 @@ html:has(#tbs-home-promo-sticky-root) {
   #tbs-home-promo-sticky-root .tbs-holiday-promo-slide {min-height:54px;}
 }
 /* /TBS_HOME_FINAL_UX_POLISH_20261202 */
+
+/* TBS_RECUR30_BANNER_20261228 */
+#tbs-home-promo-sticky-root .tbs-recurring-promo {
+  display: flex; align-items: center; justify-content: center;
+  box-sizing: border-box; gap: 18px; min-height: 64px; padding: 8px 16px;
+  background: #f4c613; color: #100d6d; text-decoration: none; line-height: 1.2;
+}
+#tbs-home-promo-sticky-root .tbs-recurring-promo-discount {
+  font-size: clamp(1.2rem, 3vw, 1.9rem); font-weight: 800; white-space: nowrap;
+}
+#tbs-home-promo-sticky-root .tbs-recurring-promo-copy { display: grid; gap: 3px; min-width: 0; }
+#tbs-home-promo-sticky-root .tbs-recurring-promo-copy strong { font-size: 1.05rem; }
+#tbs-home-promo-sticky-root .tbs-recurring-promo-copy > span { font-size: .85rem; font-weight: 600; }
+#tbs-home-promo-sticky-root .tbs-recurring-promo-cta {
+  display: inline-flex; justify-content: center; align-items: center; gap: 5px;
+  min-height: 44px; padding: 5px 14px; border-radius: 8px;
+  background: #100d6d; color: #fff; font-weight: 700; white-space: nowrap;
+}
+#tbs-home-promo-sticky-root .tbs-recurring-promo:hover .tbs-recurring-promo-cta { background: #25218a; }
+#tbs-home-promo-sticky-root .tbs-recurring-promo:focus-visible { outline: 3px solid #100d6d; outline-offset: -4px; }
+@media (max-width: 620px) {
+  #tbs-home-promo-sticky-root .tbs-recurring-promo { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 7px; padding: 8px; }
+  html:has(#tbs-home-promo-sticky-root) { scroll-padding-top: 170px; }
+  #tbs-home-v2 .tbs-service-directory-group { scroll-margin-top: 170px; }
+  #tbs-home-promo-sticky-root .tbs-recurring-promo-discount { font-size: 1.1rem; }
+  #tbs-home-promo-sticky-root .tbs-recurring-promo-copy strong { font-size: .82rem; }
+  #tbs-home-promo-sticky-root .tbs-recurring-promo-copy > span { font-size: .72rem; }
+  #tbs-home-promo-sticky-root .tbs-recurring-promo-cta { font-size: .76rem; padding: 5px 8px; }
+}
+/* /TBS_RECUR30_BANNER_20261228 */

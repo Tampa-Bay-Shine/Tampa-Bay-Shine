@@ -539,3 +539,14 @@
             font-size:.84rem;
           }
         }
+
+/* TBS_RECUR30_BOOKING_20261228 */
+#tbs-coupons-v2 #recur30 { scroll-margin-top: 120px; }
+#tbs-coupons-v2 #recur30 .tbs-recur30-checkout-note { margin: 14px 0 8px; font-size: .95rem; line-height: 1.5; }
+#tbs-coupons-v2 #recur30 .tbs-recur30-booking {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  text-align: center; width: 100%; min-height: 52px; font-size: 1.05rem; font-weight: 800;
+}
+#tbs-coupons-v2 #recur30 .tbs-recur30-booking:focus-visible { outline: 3px solid currentColor; outline-offset: -5px; }
+@media (max-width: 980px) { #tbs-coupons-v2 #recur30 { scroll-margin-top: 100px; } }
+/* /TBS_RECUR30_BOOKING_20261228 */
